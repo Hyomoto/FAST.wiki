@@ -1,7 +1,7 @@
 ## Contents
-* [File](#file-)
-* [FileText](#filetext-)
-* [FileBinary](#filebinary-)
+* [File](#file-read_only-)
+* [FileText](#filetext-filename-read_only-new-)
+* [FileBinary](#filebinary-filename-read_only-new-)
 
 The File interface is designed to open a file, read its contents into an internal data structure, and then close the file.  This allows for files read into the game to be manipulated more easily, and provides a consistent interface no matter what format the file that is being read from may be written in.
 ## Structures
@@ -54,7 +54,7 @@ Provides a file wrapper for reading from, and writing to, plain text files.
 * save( append ) - If the file is writable, will save the file to disk.  If append is true, it will append to the existing file.
 #### Variables
 * name - the name of the file.
-### FileText( filename, read_only?, new? )
+### FileBinary( filename, read_only?, new? )
 * filename - the name of the file on disk
 * read only? - default: false, whether or not this file is allowed to be written to
 * new? - default: false, if true the file will be blank, otherwise its contents will be read from disk (if it exists)
