@@ -7,7 +7,7 @@ var _file = new File( false );
 
 _file.write( "Hello World!" );
 ```
-Implements Core:GenericOutput.
+*Implements Core:GenericOutput.*
 
 
 The File interface provides a common framework to seek, open, write to, and save files.  It serves as a "virtual" file.  Other file types implement it for purposes of writing to the disk.
@@ -42,7 +42,7 @@ var _file = new FileText( "hello.txt", false, true );
 
 _file.write( "Hello World!" );
 ```
-Implements File Handling: File.
+*Implements File Handling: File.*
 
 Provides a file wrapper for reading from, and writing to, plain text files.
 #### Methods
@@ -60,7 +60,7 @@ _file.write( "Hello World!" );
 _file.write( 10 );
 _file.write( [ 10, "bigby" ] );
 ```
-Implements File Handling: File.
+*Implements File Handling: File.*
 
 Provides a file wrapper for reading from, and writing to, binary files. Accepts strings, reals as well as arrays containing strings and reals.
 #### Methods
