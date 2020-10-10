@@ -35,7 +35,8 @@ _gamepad.lstick = new _gamepad.inputAxis( gp_axislh, gp_axislv, _gamepad );
 
 if ( _gamepad.dpad_left.held() || _gamepad.lstick.left() ) {
   show_debug_message( "Left pressed!" );
-}```
+}
+```
 *Controller connects and disconnect listening is handled by __FASTtool*
 
 #### Methods
@@ -45,14 +46,15 @@ set_deadzone( a ) - sets the dead zone for this gamepad to a
 #### Variables
 padIndex - the gamepad id this Gamepad is using
 port - the virtual port this gamepad is connected to
-#### GamepadXbox()
+### GamepadXbox()
 Provides a preconfigured Gamepad for an Xbox controller.
 ```GML
 var _gamepad = new GamepadXbox();
 
 if ( _gamepad.x.pressed() ) {
   show_debug_message( "X pressed!" );
-}```
+}
+```
 *Implements [Input Handling: Gamepad](#gamepad).*
 #### Variables
 * left - left on the directional pad
@@ -73,14 +75,15 @@ if ( _gamepad.x.pressed() ) {
 * menu - the menu button
 * lstick - axis: the left stick
 * rstick - axis: the right stick
-#### GamepadPlaystation()
+### GamepadPlaystation()
 Provides a preconfigured Gamepad for an Playstation controller.
 ```GML
 var _gamepad = new GamepadTriangle();
 
 if ( _gamepad.triangle.pressed() ) {
   show_debug_message( "Triangle pressed!" );
-}```
+}
+```
 *Implements [Input Handling: Gamepad](#gamepad).*
 #### Variables
 * left - left on the directional pad
