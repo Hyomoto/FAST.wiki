@@ -5,7 +5,7 @@ FileFAST( filename, \*read_only?, \*new? )
 * read_only - default: false
 * new - default: false, creates a new, blank FAST database file
 ```GML
-var _file = new FileFAST( "database.db", true );
+var _file = new FileFAST( "database.db", true, false );
 ```
 Implements File Handling: File.
 
