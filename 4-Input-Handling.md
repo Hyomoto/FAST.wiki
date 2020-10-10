@@ -3,7 +3,22 @@ The Input Handling module is concerned with combining and consolidating inputs. 
 * [InputDevice](#inputdevice)
 * [Inputs](#inputs)
 ## InputDevice
+* [InputDevice](#inputdevice-inputs-)
+* [GenericInput](#inputdevice-inputs-)
+### InputDevice( inputs )
+InputDevice is a generic consolidator of GenericInputs. You define the "shape" of your input device, and then bind GenericInputs to it. Because of how this feature works, the names is, inputs, input, and add_input are reserved and can not be input names.
+* inputs - the names of the inputs you would like to be able to bind to this device
+```GML
+var _input = new InputDevice( "jump", "shoot" );
 
+_input.jump.bind( new KeyboardKey( vk_space ) );
+_input.shoot.bind( new MouseButton( mb_left ) );
+```
+#### Methods
+input( a ) - constructor: returns a new input named a, has the following methods: bind, pressed, held, released, raw
+add_input( a ) - adds a new input source, a, to this device
+#### Variables
+inputs - the array of inputs that have been added to this device
 ## Inputs
 * [Gamepad](#gamepad)
 * [Keyboard](#keyboard)
