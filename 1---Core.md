@@ -9,24 +9,28 @@ The Core module of FAST is what all other modules build on top of.  It contains 
 ## Data Types
 FAST contains a large number of helpful data types, including wrappers for the built-in data structures to make them easier to work with and interfaces to build new structures from.
 * [Array](#array)
-* [String](#string-string-)
+* [String](#string)
 * [Data Structures](#data-structures)
 * [Pair](#pair-a-b-)
 * [Surface](#surface-w-h-)
 * [Timer](#timer-format-decimal_places-)
 * [Vec2](#vec2-x-y-)
-### Array
-See also
-* [ArrayString](#arraystring)
-* [ArrayNumber](#arraynumber)
-* [ArrayList](#arraylist)
-The Array wrapper provides an expanded interface to interact with arrays.
+## Array
+* [Array](#array-arraysize-default-)
+* [ArrayString](#arraystring-arraysize-default-)
+* [ArrayNumber](#arraynumber-arraysize-default-)
+* [ArrayList](#arraylist-arraysize-default-)
+### Array( array/size, *default )
+Array is a wrapper that provides an expanded interface to interact with arrays.
+* ( array ) - will use the provided array to create Array
+* ( size, *default ) - will create a new Array using the specified size and default value, otherwise undefined is used
 ```GML
 // use an existing array
 myArray = new Array([ 10, 20, 40 ]);
 // create a new array with the given dimensions
-myArray = new Array( 10 );
+myArray = new Array( 10, 0 );
 ```
+#### Methods
 * sort() - An interface to provide sort functionality for arrays.
 * size() - Returns the size of the array.
 * swap( a, b ) - Swaps element a and b in the array.
@@ -39,49 +43,74 @@ myArray = new Array( 10 );
 * get( a ) - Returns index a in the array, or undefined if it doesn't exist.
 * toArray() - Returns the array.
 * toString( a ) - Returns the array as a string with a as the divider.
-#### ArrayString
-Provides an array wrapper with an expanded interface to interact with arrays full of strings. Implements Array.
+#### Variables
+content - the internal array
+### ArrayString( array/size, *default )
+*Implements [Core:Array](#array-arraysize-default-)*
+
+Provides an array wrapper with an expanded interface to interact with arrays full of strings.
 * sort( ascending ) - Uses quicksort algorithm to alphabetically sort-in-place the array from A-Z when ascending is true, or Z-A when false.
-#### ArrayNumber
-Provides an array wrapper with an expanded interface to interact with arrays full of numbers. Implements Array.
+### ArrayNumber( array/size, *default )
+*Implements [Core:Array](#array-arraysize-default-)*
+
+Provides an array wrapper with an expanded interface to interact with arrays full of numbers.
+#### Methods
 * sort( ascending ) - Uses quicksort algorithm to numerically sort-in-place the array in ascending order when ascending is true, or descending when false.
 * sum() - Returns the sum of all values in the array.
 * average() - Returns the average of all values in the array.
 * lowest() - Returns the lowest number in the array.
 * highest() - Returns the highest number in the array.
-#### ArrayList
-Provides an array wrapper with an expanded interface to interact with arrays like they are lists. Implements Array.
+### ArrayList( array/size, *default )
+*Implements [Core:Array](#array-arraysize-default-)*
+
+Provides an array wrapper with an expanded interface to interact with arrays like they are lists.
+#### Methods
 * insert( a, b ) - Inserts a at position b, if it is within array boundaries.
 * remove( a ) - Removes index a.
 * add( a ) - Adds a to the end of the array, resizing it if necessary.
-Parameters
+#### Variables
 * aggressiveness - Default: 1.33. When a resize is triggered, the array will be expand its size by this amount to account for future growth. Values <= 1 will result in the array growing by 1.
-### String( string )
-See also
-* [StringNumber](#stringnumber)
-* [StringTime](#stringtime)
+## String
+* [String](#string-string-)
+* [StringNumber](#stringnumber-string-format-)
+* [StringTime](#stringtime-seconds-decimals-format-)
 
+### String( string )
 The String wrapper provides an expanded interface to interact with strings such as formatting.
 ```GML
 myString = new String( "Hello World!" );
 ```
-* formatter( a ) - An overwrittable interface that can be used to format the string when set() is called.
-* set( a ) - Sets the string to a as returned from formatter().
-* draw( x, y, font, color ) - Draws the string at x, y with the given font and color.
-* draw_ext( x, y, font, color, halign, valign ) - Draws the string at x, y with the given font, color and alignments.
-* width( a ) - Returns the width of the string in font a.
-* height( a ) - Returns the height of the string in font a.
-* toArray() - Returns the string as a character array.
-* toString() - Returns the string.
-#### StringNumber( string, format )
-Implements String.
-#### StringTime( string, decimals, format )
-Formats the string as a time with the given number of decimals and format. Implements String.
-* decimals - The number of decimals to use.
-* format - ex: "$S seconds"
-** $H will be converted into the number of hours
-** $M will be converted into the number of minutes, sans hours if provided
-** $S will be converted into the number of seconds, sans hours and minutes if provided.
+#### Methods
+* size() - returns the length of the string in characters.
+* set( a ) - sets the string to a as returned from formatter().
+* draw( x, y, font, color ) - draws the string at x, y with the given font and color.
+* draw_ext( x, y, font, color, halign, valign ) - draws the string at x, y with the given font, color and alignments.
+* width( a ) - returns the width of the string in font a.
+* height( a ) - returns the height of the string in font a.
+* toArray() - returns the string as a character array.
+* toString() - returns the string.
+#### Variables
+* content -  the contained string
+### StringNumber( string, format )
+*Implements [Core:Array](#string-string-)*
+
+Currently under revision.
+### StringTime( seconds, decimals, format )
+Given a time, in seconds, will output a formatted time string.
+* seconds - the number of seconds in this time
+* decimals - the number of decimals to use
+* format - the display format, $H, $M and $S will be replaced with hours, minutes, and seconds.
+```GML
+var _time = new StringTime( get_timer(), 0, "$H hours, $M minutes, and $seconds" );
+
+show_debug_message( _time );
+```
+*Implements [Core:Array](#string-string-)*
+#### Methods
+* set( a ) - will convert a seconds into a formatted time string
+#### Variables
+* format - the format as provided by the format argument
+* decimals - the decimals as provided by the decimals argument
 ### Pair( a, b )
 A simple garbage-collected, two-value structure. Sets the initial values to a and b.
 ```GML
