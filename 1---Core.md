@@ -1,5 +1,4 @@
-# Core
-The Core module of FAST is what all other modules build on top of.
+The Core module of FAST is what all other modules build on top of.  It contains a series of low-level foundations and common functions such as data structures, a common event system, and a string parser.  The Core module contains the only object used by FAST, __FASTtool.  This object is not required for most features to work, and can be removed/disabled by setting FAST_DISABLE_EVENTS to true.
 # Features
 * [Data Types](#data-types)
 * [Data Structures](#data-structures)
@@ -21,7 +20,6 @@ See also
 * [ArrayString](#arraystring)
 * [ArrayNumber](#arraynumber)
 * [ArrayList](#arraylist)
-
 The Array wrapper provides an expanded interface to interact with arrays.
 ```GML
 // use an existing array
