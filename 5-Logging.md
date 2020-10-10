@@ -8,6 +8,7 @@ The Logger constructor creates a new logging interface that pushes inputs into t
 * write( string ) - Writes the string to the log.
 * close() - Closes the log and removes it from the system.
 * clear() - Clears the connected outputs.  Has no effect on System.
+## Functions
 ### log_debug( id, event, value... )
 When the ERROR_LEVEL is >= ERROR_DEBUG, will write the id (use undefined if called from a source that does not have an id), along with the event, and finally any additional text to System.
 ### log_notify( id, event, value... )
