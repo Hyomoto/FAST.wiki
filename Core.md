@@ -1,13 +1,13 @@
 # Core
 The Core module of FAST is what all other modules build on top of.
-## Features
+# Features
 * [Data Types](#data-types)
 * [Data Structures](#data-structures)
 * [Events](#events)
 * [Parser](#parser)
 * [Functions](#functions)
 * [System](#system)
-### Data Types
+## Data Types
 FAST contains a large number of helpful data types, including wrappers for the built-in data structures to make them easier to work with and interfaces to build new structures from.
 * [Array](#array)
 * [String](#string-string-)
@@ -16,7 +16,7 @@ FAST contains a large number of helpful data types, including wrappers for the b
 * [Surface](#surface-w-h-)
 * [Timer](#timer-format-decimal_places-)
 * [Vec2](#vec2-x-y-)
-#### Array
+### Array
 The Array wrapper provides an expanded interface to interact with arrays.
 ```GML
 // use an existing array
@@ -36,24 +36,24 @@ myArray = new Array( 10 );
 * get( a ) - Returns index a in the array, or undefined if it doesn't exist.
 * toArray() - Returns the array.
 * toString( a ) - Returns the array as a string with a as the divider.
-##### ArrayString
+#### ArrayString
 Provides an array wrapper with an expanded interface to interact with arrays full of strings. Implements Array.
 * sort( ascending ) - Uses quicksort algorithm to alphabetically sort-in-place the array from A-Z when ascending is true, or Z-A when false.
-##### ArrayNumber
+#### ArrayNumber
 Provides an array wrapper with an expanded interface to interact with arrays full of numbers. Implements Array.
 * sort( ascending ) - Uses quicksort algorithm to numerically sort-in-place the array in ascending order when ascending is true, or descending when false.
 * sum() - Returns the sum of all values in the array.
 * average() - Returns the average of all values in the array.
 * lowest() - Returns the lowest number in the array.
 * highest() - Returns the highest number in the array.
-##### ArrayList
+#### ArrayList
 Provides an array wrapper with an expanded interface to interact with arrays like they are lists. Implements Array.
 * insert( a, b ) - Inserts a at position b, if it is within array boundaries.
 * remove( a ) - Removes index a.
 * add( a ) - Adds a to the end of the array, resizing it if necessary.
 Parameters
 * aggressiveness - Default: 1.33. When a resize is triggered, the array will be expand its size by this amount to account for future growth. Values <= 1 will result in the array growing by 1.
-#### String( string )
+### String( string )
 The String wrapper provides an expanded interface to interact with strings such as formatting.
 ```GML
 myString = new String( "Hello World!" );
@@ -66,16 +66,16 @@ myString = new String( "Hello World!" );
 * height( a ) - Returns the height of the string in font a.
 * toArray() - Returns the string as a character array.
 * toString() - Returns the string.
-##### StringNumber( string, format )
+#### StringNumber( string, format )
 Implements String.
-##### StringTime( string, decimals, format )
+#### StringTime( string, decimals, format )
 Formats the string as a time with the given number of decimals and format. Implements String.
 * decimals - The number of decimals to use.
 * format - ex: "$S seconds"
 ** $H will be converted into the number of hours
 ** $M will be converted into the number of minutes, sans hours if provided
 ** $S will be converted into the number of seconds, sans hours and minutes if provided.
-#### Pair( a, b )
+### Pair( a, b )
 A simple garbage-collected, two-value structure. Sets the initial values to a and b.
 ```GML
 myPair = ( "Hello", "World!" );
@@ -84,7 +84,7 @@ myPair = ( "Hello", "World!" );
 * equals( Pair ) - Returns if the provided Pair matches this one.
 * a - the a value.
 * b - the b value.
-#### Surface( w, h )
+### Surface( w, h )
 The Surface wrapper provides an expanded interface for dealing with surfaces. They can be set to redraw periodically, or only on request.  A surface will always redraw if it is flushed from VRAM.
 ```GML
 if ( surface.update() ) {
@@ -100,7 +100,7 @@ surface.draw( 0, 0 );
 * reset() - Pops the surface if it is the current draw target.
 * draw( x, y ) - Draws the surface at x, y.
 * update( force ) - Returns true if the surface should be redrawn, and will recreate the surface if it doesn't exist.
-#### Timer( \*format, \*decimal_places )
+### Timer( \*format, \*decimal_places )
 The Timer provides the difference between two times in your program. It can be used to get the raw time or, if drawn, as a formatted string. If format and decimal_places are defined, they will override the default "$S" and 1 respectively.
 ```GML
 var _timer = new Timer();
@@ -110,7 +110,7 @@ show_debug_message( _timer );
 * reset() - Resets the timer.
 * elapsed() - Returns how much time has elapsed since the timer was last reset().
 * toString() - Returns a StringTime formatted string with the time elapsed.
-#### Vec2( x, y )
+### Vec2( x, y )
 A garbage-collected, two-dimensional vector structure.
 ```GML
 myVec = new Vec2( 2, 5 );
@@ -123,7 +123,7 @@ myVec = new Vec2( 2, 5 );
 * dot( Vec2 ) - Returns the dot product of this vector and Vec2.
 * toArray() - Returns this vector as an array.
 * toString() - Returns this vector as an array as a string.
-### Data Structures
+## Data Structures
 * [DsChain](#dschain)
 * [DsLinkedList](#dslinkedlist-values-)
 * [DsWalkable](#dswalkable-values-)
@@ -133,14 +133,14 @@ myVec = new Vec2( 2, 5 );
 * [DsQueue](#dsqueue-values-)
 * [DsStack](#dsstack-values-)
 * [DsTable](#dstable)
-#### DsChain
+### DsChain
 A linked-list style interface to build garbage-collected data structures.
 * clear() - Clears the data structure.
 * empty() - Returns if the data structure is empty.
 * size() - Returns the size of the data structure.
 * toArray() - Returns the data structure as an array.
 * toString() - Returns the data structure as an array as a string.
-#### DsLinkedList( values... )
+### DsLinkedList( values... )
 A garbage-collected, linear-traversable data structure. Adds the values as provided. Implements DsChain.
 * clear() - Clears all entries.
 * empty() - Returns true if the list is empty.
@@ -153,7 +153,7 @@ A garbage-collected, linear-traversable data structure. Adds the values as provi
 * next( a ) - Returns the next link after link a.  If the end of the list has been reached, will return the first link.
 * toArray() - Returns the links in the list as an array.
 * toString() - Returns the links in the list as an array converted to a string.
-#### DsWalkable( values... )
+### DsWalkable( values... )
 A garbage-collected, linear-traversable data structure with state memory. Adds the values as provided. Implements DsChain.
 * clear() - Clears all entries.
 * empty() - Returns true if the list is empty.
@@ -166,7 +166,7 @@ A garbage-collected, linear-traversable data structure with state memory. Adds t
 * next() - Returns the next entry. If the end has been reached, will return to, and return, the first entry.
 * toArray() - Returns the entries in the linked list as an array.
 * toString() - Returns the linked list as an array converted to a string.
-#### DsList( values... )
+### DsList( values... )
 A wrapper for the built-in ds_list data structure. Adds the values as provided. Must be destroyed with destroy() to prevent memory leak.
 * add( a... ) - Adds the given entries.
 * insert( a, b ) - Inserts a at index b.
@@ -180,7 +180,7 @@ A wrapper for the built-in ds_list data structure. Adds the values as provided. 
 * find_index( a ) - Returns the value found at index a, or undefined if it doesn't exist.
 * destroy() - Destroys the internal ds_list.
 * toString() - Returns the list as a comma-separated string.
-#### DsTree
+### DsTree
 A walkable branching data structure with support for custom data types, symbolic links and deep copying. Must be destroyed with destroy() to prevent memory leak.
 * seek( a ) - Returns the branch at a.
 * lock( a ) - Sets a to be read-only.
@@ -192,7 +192,7 @@ A walkable branching data structure with support for custom data types, symbolic
 * remove( a ) - Removes the branch at a.
 * destroy() - Destroys this branch and all sub-branches, excluding symbolic links.
 * toString() - Returns this branch as a string, used for debug purposes.
-#### DsMap
+### DsMap
 A wrapper for the built-in ds_map data structure. Must be destroyed with destroy() to prevent memory leak.
 * add( a, b ) - Adds key a with value b, will not replace a if it already exists.
 * replace( a, b ) - Replaces key a with value b, will create key a if it does not exist.
@@ -204,7 +204,7 @@ A wrapper for the built-in ds_map data structure. Must be destroyed with destroy
 * next( a ) - Returns the next key after key a in the map.
 * read( a ) - Reads a and converts it into entries in the map.
 * toString() - Returns the map as a string which can be read with read()
-#### DsQueue( values... )
+### DsQueue( values... )
 A garbage-collected queue, operates on a first-in-first-out basis. Enqueues the values as provided. Implements DsChain.
 * enqueue( a... ) - Adds the entries into the queue in order given.
 * enqueue_at_head() - Adds the entries into the head of the queue in the order given.
@@ -216,7 +216,7 @@ A garbage-collected queue, operates on a first-in-first-out basis. Enqueues the 
 * size() - Returns the number of entries in the queue.
 * toArray() - Returns the queue as an array.
 * toString() - Returns the queue as an array as a string.
-#### DsStack( values... )
+### DsStack( values... )
 A garbage-collected stack, operates on a first-in-last-out basis. Pushes the values to the stack as provided. Implements DsChain.
 * push( a... ) - Pushes the entries onto the stack in the order given.
 * pop() - Removes the entry on the top of the stack and returns it.
@@ -226,7 +226,7 @@ A garbage-collected stack, operates on a first-in-last-out basis. Pushes the val
 * size() - Returns the size of the stack.
 * toArray() - Returns the stack as an array.
 * toString() - Returns the stack as an array as a string.
-#### DsTable
+### DsTable
 A data structure that behaves as a map and a list. Must be destroyed with destroy() to prevent memory leak.
 * add( a, b ) - Adds key a with value b to the table.
 * empty() - Returns if the table is empty.
@@ -241,7 +241,7 @@ A data structure that behaves as a map and a list. Must be destroyed with destro
 * destroy() - Destroys the data structures in the table.
 * toArray() - Returns the key value pairs as nested arrays.
 * toString() - Retursn the table as key value pairs as nested arrays as a string.
-## Events
+# Events
 The FAST event system allows for configurable timing events without relying on spawning objects. They can be set with a delay, and discard themselves as needed. The following event would be run once, thirty frames later, during the step event, and print Hello World! to the Output.
 ```GML
 event = new EventOnce( FAST.STEP, 30, self, function() {
@@ -256,17 +256,17 @@ Events can be created for the following times:
 * FAST.STEP - Will run during the step event.
 * FAST.STEP_BEGIN - Will run during the begin step event.
 * FAST.STEP_END - Will run during the end step event.
-### Event( event, frames, parameters, function )
+## Event( event, frames, parameters, function )
 Creates a new event that will be run every number of frames until discard() is called on it.
 * discard() - Discards this event.
 * toString() - Returns this event as a string, used for debugging.
-### EventOnce( event, frames, parameters, function )
+## EventOnce( event, frames, parameters, function )
 Creates a new event that will be run after frames has passed, and then be discarded.
 * discard() - Discards this event.
 * toString() - Returns this event as a string, used for debugging.
-## Parser
+# Parser
 The FAST parser is used to read and format strings. It can perform formatting using the StringFormatter interface, or break them into chunks using the Parser interface.
-### Parser( string )
+## Parser( string )
 Takes the provided string and breaks it into chunks that can be read out similar to a file.
 ```GML
 var _parser = new Parser( "Hello World!" );
@@ -284,9 +284,9 @@ while ( _parser.has_next() ) {
 * next_line() - Returns the rest of the current string.
 * toArray() - Returns the current string processed as an array.
 * toString() - Returns the current string.
-### StringFormatter( format, \*functions )
+## StringFormatter( format, \*functions )
 The StringFormatter interface is a powerful formatting tool that can be used alongside the parser to assist with reading complex, instructional strings. It works by providing a format, which is a comma-separated list of rules, and using them to edit strings provided. However, the formatter can also be provided a structure containing the functions which make up the rules which can be called. The FAST database uses it to remove comments, strip white space, and rearrange code into an easier to parse format, while FAST Scripts utlilze the StringFormatter to swap tabs for spaces. The StringFormatter *must* have destroy() called on it or it will cause a memory leak.
-#### StringFormatter Rules
+### StringFormatter Rules
 Rules utilize the structure of "&:rule" where & is a character, and rule is the action that is taken on that character. While rules can be rewritten as needed, by default the StringFormatter provides these common rules:
 * strip - Removes this character from the string.
 * push - Inserts a \n after this character, continuing on a new line.
@@ -297,18 +297,18 @@ var _formatter = new StringFormatter( " :strip,\t:strip" );
 
 var _string = _formatter.format( "  Hello   World!" );
 ```
-#### StringFormatter Methods
+### StringFormatter Methods
 rules( a ) - Reads a and converts it into new rules.
 format( a ) - Formats a with the current rules and returns it.
 destroy() - Cleans up internal data structures. Must be called before being garbage collected, or will cause a memory leak!
-## Functions
+# Functions
 Lastly, FAST includes general purpose functions to fill in some of the missing features in GML.
 * [Arrays](#array-functions)
 * [File](#file-functions)
 * [Include](#include-functions)
 * [Integer](#integer-functions)
 * [String](#string-functions)
-### Array Functions
+## Array Functions
 * array_concat( a... ) - Returns a concantated array build from the provided arrays.
 * array_contains( a, b ) - Returns the index of array a that contains b, or -1 if it isn't found.
 * array_difference( a, b... ) - Returns array a with b subtracted from it.
@@ -316,13 +316,13 @@ Lastly, FAST includes general purpose functions to fill in some of the missing f
 * array_union( a... ) - Returns an array containing all the unique entires of the provided arrays.
 * array_sort( a, start, end, ascending, pivot, compare ) - See internal documentation, provides a general-purpose quicksort algorithm for sort-in-place operations on arrays.
 * array_to_string( a, b ) - Returns the contents of array separated by b as a string.
-### File Functions
+## File Functions
 * file_get_directory( a, b ) - Returns a DsQueue of all files in directory a.  If b is true, includes all files in sub-directories as well.
-### Include Functions
+## Include Functions
 * include( object ) - Runs the current event from object.
-### Integer Functions
+## Integer Functions
 * integer_wrap( value, a, b ) - Returns value wrapped between a and b.
-### String Functions
+## String Functions
 * string_con( a... ) - Returns a concantated string containing a...
 * string_explode( a, b, trim ) - Returns an array of string broken up by b.  If trim is true, whitespace will be removed from each entry.
 * string_explode_reverse( a, b, trim ) - Returns an array of string broken up by b in reverse order.  If trim is true, whitespace will be removed from each entry.
