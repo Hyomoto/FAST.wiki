@@ -10,7 +10,8 @@ _file.write( "Hello World!" );
 Implements Core:GenericOutput.
 
 
-The File interface provides a common framework to seek, open, write to, and save files.  It serves as a "virtual" file
+The File interface provides a common framework to seek, open, write to, and save files.  It serves as a "virtual" file.  Other file types implement it for purposes of writing to the disk.
+#### Methods
 * reset() - Returns file progress to the start.
 * size() - Returns the number of lines in the file.
 * exists() - Returns if the target file exists.
@@ -26,6 +27,12 @@ The File interface provides a common framework to seek, open, write to, and save
 * clear() - Erases the contents of this file.
 * toArray() - Returns this file as an array.
 * toString() - Returns the name of the source file and lines read, used for debugging.
+#### Variables
+writable - boolean: whether or not this file can be written to
+contents - ds_list: the data structure containing the contents of the file
+next - the line that will next be read from the file
+saveIndex - the line that saving should begin at
+
 ### FileText( filename, read_only?, new? )
 * filename - the name of the file on disk
 * read only? - default: false, whether or not this file is allowed to be written to
@@ -38,7 +45,10 @@ _file.write( "Hello World!" );
 Implements File Handling: File.
 
 Provides a file wrapper for reading from, and writing to, plain text files.
+#### Methods
 * save( append ) - If the file is writable, will save the file to disk.  If append is true, it will append to the existing file.
+#### Variables
+* name - the name of the file.
 ### FileText( filename, read_only?, new? )
 * filename - the name of the file on disk
 * read only? - default: false, whether or not this file is allowed to be written to
@@ -53,4 +63,7 @@ _file.write( [ 10, "bigby" ] );
 Implements File Handling: File.
 
 Provides a file wrapper for reading from, and writing to, binary files. Accepts strings, reals as well as arrays containing strings and reals.
+#### Methods
 * save() - Attempts to write the given data to a binary file, will log any errors encountered while writing the data.
+#### Variables
+name - the name of the file.
