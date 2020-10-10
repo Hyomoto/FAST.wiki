@@ -33,10 +33,10 @@ The File interface provides a common framework to seek, open, write to, and save
 * toArray() - Returns this file as an array.
 * toString() - Returns the name of the source file and lines read, used for debugging.
 #### Variables
-writable - boolean: whether or not this file can be written to
-contents - ds_list: the data structure containing the contents of the file
-next - the line that will next be read from the file
-saveIndex - the line that saving should begin at
+* writable - boolean: whether or not this file can be written to
+* contents - ds_list: the data structure containing the contents of the file
+* next - the line that will next be read from the file
+* saveIndex - the line that saving should begin at
 
 ### FileText( filename, read_only?, new? )
 * filename - the name of the file on disk
@@ -71,4 +71,4 @@ Provides a file wrapper for reading from, and writing to, binary files. Accepts 
 #### Methods
 * save() - Attempts to write the given data to a binary file, will log any errors encountered while writing the data.
 #### Variables
-name - the name of the file.
+* name - the name of the file.
