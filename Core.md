@@ -20,6 +20,7 @@ FAST contains a large number of helpful data types, including wrappers for the b
 * [ArrayString](#arraystring)
 * [ArrayNumber](#arraynumber)
 * [ArrayList](#arraylist)
+
 The Array wrapper provides an expanded interface to interact with arrays.
 ```GML
 // use an existing array
