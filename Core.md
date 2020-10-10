@@ -46,6 +46,13 @@ Provides an array wrapper with an expanded interface to interact with arrays ful
 * average() - Returns the average of all values in the array.
 * lowest() - Returns the lowest number in the array.
 * highest() - Returns the highest number in the array.
+##### ArrayList
+Provides an array wrapper with an expanded interface to interact with arrays like they are lists. Implements Array.
+* insert( a, b ) - Inserts a at position b, if it is within array boundaries.
+* remove( a ) - Removes index a.
+* add( a ) - Adds a to the end of the array, resizing it if necessary.
+Parameters
+* aggressiveness - Default: 1.33. When a resize is triggered, the array will be expand its size by this amount to account for future growth. Values <= 1 will result in the array growing by 1.
 #### String( string )
 The String wrapper provides an expanded interface to interact with strings such as formatting.
 ```GML
