@@ -1,6 +1,6 @@
-# File Handling
 The File interface is designed to open a file, read its contents into an internal data structure, and then close the file.  This allows for files read into the game to be manipulated more easily, and provides a consistent interface no matter what format the file that is being read from may be written in.
-## File( filename, \*read_only )
+## Structures
+### File( filename, \*read_only )
 ```GML
 var _file = new File( "filename" );
 
