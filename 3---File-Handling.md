@@ -1,3 +1,8 @@
+## Contents
+* [File](#file-)
+* [FileText](#filetext-)
+* [FileBinary](#filebinary-)
+
 The File interface is designed to open a file, read its contents into an internal data structure, and then close the file.  This allows for files read into the game to be manipulated more easily, and provides a consistent interface no matter what format the file that is being read from may be written in.
 ## Structures
 ### File( read_only? )
