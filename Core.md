@@ -59,6 +59,10 @@ Provides an array wrapper with an expanded interface to interact with arrays lik
 Parameters
 * aggressiveness - Default: 1.33. When a resize is triggered, the array will be expand its size by this amount to account for future growth. Values <= 1 will result in the array growing by 1.
 ### String( string )
+See also
+* [StringNumber](#stringnumber)
+* [StringTime](#stringtime)
+
 The String wrapper provides an expanded interface to interact with strings such as formatting.
 ```GML
 myString = new String( "Hello World!" );
@@ -249,9 +253,9 @@ A data structure that behaves as a map and a list. Must be destroyed with destro
 # Events
 The FAST event system allows for configurable timing events without relying on spawning objects. They can be set with a delay, and discard themselves as needed. The following event would be run once, thirty frames later, during the step event, and print Hello World! to the Output.
 ```GML
-event = new EventOnce( FAST.STEP, 30, self, function() {
+event = event_create( FAST.STEP, 30, self, function() {
   show_debug_message( "Hello World!" );
-});
+}, true );
 ```
 Events can be created for the following times:
 * FAST.CREATE - Will be run when FAST is created. This event is only run once when the program starts.
@@ -261,12 +265,8 @@ Events can be created for the following times:
 * FAST.STEP - Will run during the step event.
 * FAST.STEP_BEGIN - Will run during the begin step event.
 * FAST.STEP_END - Will run during the end step event.
-## Event( event, frames, parameters, function )
+## FAST_Event( event, frames, parameters, function )
 Creates a new event that will be run every number of frames until discard() is called on it.
-* discard() - Discards this event.
-* toString() - Returns this event as a string, used for debugging.
-## EventOnce( event, frames, parameters, function )
-Creates a new event that will be run after frames has passed, and then be discarded.
 * discard() - Discards this event.
 * toString() - Returns this event as a string, used for debugging.
 # Parser
