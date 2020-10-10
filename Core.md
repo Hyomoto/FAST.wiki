@@ -153,7 +153,7 @@ A garbage-collected, linear-traversable data structure with state memory. Adds t
 * size() - Returns the number of entries.
 * add() - Adds a new entry to the end of the list.
 * remove() - Removes the first matching entry.
-* start() - Returns processing to the start of the list.
+* start( *at ) - Returns processing to the start of the list. Will start at index *at, if provided.
 * first() - Returns the first entry.
 * has_next() - Returns if there are further entries.
 * next() - Returns the next entry. If the end has been reached, will return to, and return, the first entry.
