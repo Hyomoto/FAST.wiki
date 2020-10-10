@@ -1,4 +1,3 @@
-# Description
 FAST provides a general purpose logging system to handle outputs based on the current ERROR_LEVEL. Implements the Logger constructor which can write to anything that implements the GenericOutput interface.
 ## Structures
 ### Logger( name, length, output... )
