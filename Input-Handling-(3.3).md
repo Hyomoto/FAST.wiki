@@ -1,5 +1,8 @@
 The Input Handling module is concerned with combining and consolidating inputs.  It provides an interface for generic input types, a generic input device, as well as wrappers for gamepad, mouse and keyboard inputs.
-# Contents
+
+Dependencies: [Core](https://github.com/Hyomoto/FASTv33/wiki/Core-(3.3)), Logging([Logger](https://github.com/Hyomoto/FASTv33/wiki/Logging-(3.3)#logger-name-length-output-))
+
+## Contents
 * [InputDevice](#inputdevice)
 * [Inputs](#inputs)
 ## InputDevice
