@@ -1,4 +1,7 @@
 Database provides a JSON-like language, fastdb, for writing external files with the addition of many convenience features.  There is support for static values, inheritance and templates, and the ability to specify custom data types easily, thus expanding it to meet your own needs.  The data loads into a DsTree, which allows retrieval via string paths, i.e. `database.get( "enemies.goblin.health" )`.  The module is perfect for large data sets, such as RPGs or strategy games, where tweaking values can be cumbersome. Database can be re-loaded during runtime, allowing you to make persistent changes and see them reflected immediately without recompiling.  Looking values up by string also makes a database a perfect fit for localization and allows users to write their own easily.  Lastly, if you wish to allow modding in your game, databases allow this with no extra effort on your part: simply making them available allows a user to edit them.
+
+Dependencies: [Core](https://github.com/Hyomoto/FASTv33/wiki/Core-(3.3)), File Handling([File](https://github.com/Hyomoto/FASTv33/wiki/File-Handling-(3.3)#file-read_only-)), Logging([Logger](https://github.com/Hyomoto/FASTv33/wiki/Logging-(3.3)#logger-name-length-output-))
+
 # Contents
 * [Getting Started](#getting-started)
 * [Syntax Overview](#syntax-overview)
