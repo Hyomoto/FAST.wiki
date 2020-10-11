@@ -6,11 +6,12 @@
 </p>
 
 Flexible Assistant Toolkit for Gamemaker Studio 2 - GML is a simple language with many built-in features that make it accessible to new and advanced users. However, some tasks are unexpectedly tricky or complex. FAST is a lightweight library that provides easy-to-use tools that empower developers to focus on building their game. There is no genre-specific code or implementation found here.  Instead, FAST focuses powerful, common-use tools that provide general utility to the language rather than box it in. In short, FAST can complement any and every game made with GMS2.3 or later.
-
+<br><br>
 |[![about](https://user-images.githubusercontent.com/6281477/95686659-37f5f800-0bcd-11eb-991b-d44d72cfc2c6.png)](https://github.com/Hyomoto/FASTv33/wiki/About-&-Support)|[![features](https://user-images.githubusercontent.com/6281477/95686661-37f5f800-0bcd-11eb-9c9c-9f19b9382df4.png)](https://github.com/Hyomoto/FASTv33/wiki/Features)|[![resource](https://user-images.githubusercontent.com/6281477/95686658-37f5f800-0bcd-11eb-8e7d-c13d56c3e081.png)](https://github.com/Hyomoto/FASTv33/wiki/Manual)|
 |:---:|:---:|:---:|
 |[About & Support](https://github.com/Hyomoto/FASTv33/wiki/About-&-Support)|[Features](https://github.com/Hyomoto/FASTv33/wiki/Features)|[Manual](https://github.com/Hyomoto/FASTv33/wiki/Manual)|
 |About FAST and where to get help|An overview of what FAST has to offer|Every feature and how to use it|
+
 ## Compatability
 ```
 IDE     2.3.0.529 / 23.1.1.193
