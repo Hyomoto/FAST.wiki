@@ -4,7 +4,7 @@
 
 [Features](https://github.com/Hyomoto/FASTv33/wiki/Features)
 
-Setting Up
+[Setting Up](https://github.com/Hyomoto/FASTv33/wiki/Setting-Up)
 
 [Latest Changes](https://github.com/Hyomoto/FASTv33/wiki/Latest-Changes)
 
