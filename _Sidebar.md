@@ -7,4 +7,4 @@ Features
 Setting Up
 
 ***
-[Modules](https://github.com/Hyomoto/FASTv33/wiki/Modules)
+[Modules](https://github.com/Hyomoto/FASTv33/wiki/Manual)
