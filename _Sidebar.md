@@ -6,7 +6,7 @@
 
 Setting Up
 
-[Version History](https://github.com/Hyomoto/FASTv33/wiki/Latest-Changes)
+[Latest Changes](https://github.com/Hyomoto/FASTv33/wiki/Latest-Changes)
 
 ***
 [Manual](https://github.com/Hyomoto/FASTv33/wiki/Manual)
