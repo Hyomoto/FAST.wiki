@@ -1,6 +1,6 @@
 [Home](https://github.com/Hyomoto/FASTv33/wiki)
 ***
-About & Support
+[About & Support](https://github.com/Hyomoto/FASTv33/wiki/About-&-Support)
 
 Features
 
