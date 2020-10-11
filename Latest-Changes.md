@@ -1,4 +1,4 @@
-The latest revision is h, which contains the following major changes:
+# Revision h
 
 [ArrayDynamic -> ArrayList](https://github.com/Hyomoto/FASTv33/wiki/Core-(3.3)#arraylist-arraysize-default-)
 * This also renames append() to add() to make it more internally consistent with other data structures.
