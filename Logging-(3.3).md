@@ -1,4 +1,7 @@
 FAST provides a general purpose logging system to handle outputs based on the current ERROR_LEVEL. Implements the Logger constructor which can write to anything that implements the GenericOutput interface.
+
+Dependencies: [Core](https://github.com/Hyomoto/FASTv33/wiki/Core-(3.3))
+
 ## Structures
 ### Logger( name, length, output... )
 * name - the name of this Logger, will be appended to the output
