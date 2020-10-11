@@ -14,7 +14,7 @@ FAST consists of nine modules:
 Scroll down to read more about each feature.
 
 ## [Core](https://github.com/Hyomoto/FASTv33/wiki/Core-(3.3))
-The basic component of FAST is Core. It provides a simple event framework, functions designed to fill in notable omissions (such as string_explode), a text parser and string formatter, an a slew of wrappers for native data structures, and garbage-collected data structure replacements.  All other modules rely on Core, and thus it is required to use FAST.
+The basic module for all FAST functionality is Core. It serves to extend GML and provides a simple event framework, functions designed to fill in notable function omissions (such as string_explode), a text parser and string formatter, a slew of wrappers for native data structures, and garbage-collected data structure replacements.  All other modules rely on Core, and thus it is the only module required to use FAST.
 
 ## [Database](https://github.com/Hyomoto/FASTv33/wiki/Database-(3.3))
 Working with external files to get data into GameMaker can be cumbersome and require a lot of code.  Database provides a JSON-like language for writing external files with the addition of many convenience features.  This includes static values, inheritance and templating, as well as the ability to specify custom data types easily, thus expanding it to meet your own needs.  Additionally, the data is loaded into a DsTree which allows seeking the data via string paths, ie: `database.get( "enemies.goblin.health" )`.  Database is written with large data sets in mind, such as RPGs, but it can also be effective for localization systems as strings can be looked up via keys.
