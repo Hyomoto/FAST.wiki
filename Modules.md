@@ -1,15 +1,15 @@
 FAST is a lightweight tool-oriented library designed to augment GameMaker's built-in feature set by simplifying common uses and filling in some notable omissions.  It is designed to work with GML, not replace it, and integrates itself with common GM constants, events and features wherever possible.  It only does as much as you need, and what you need to do it will make simpler.
 
 FAST consists of nine modules:
-* Core
-* Database
-* File Handling
-* Input Handling
-* Logging
-* Pointer
-* Publisher
-* Render
-* Scripting
+* [Core](#core)
+* [Database](#database)
+* [File Handling](#file-handling)
+* [Input Handling](#input-handling)
+* [Logging](#logging)
+* [Pointer](#pointer)
+* [Publisher](#publisher)
+* [Render](#render)
+* [Scripting](#scripting)
 
 Scroll down to read more about each feature.
 
