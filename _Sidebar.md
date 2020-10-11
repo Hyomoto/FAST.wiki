@@ -2,7 +2,7 @@
 ***
 [About & Support](https://github.com/Hyomoto/FASTv33/wiki/About-&-Support)
 
-Features
+[Features](https://github.com/Hyomoto/FASTv33/wiki/Features)
 
 Setting Up
 
