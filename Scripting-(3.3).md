@@ -1,4 +1,7 @@
 The FAST scripting system utilizes external text files to write code which can be executed in game. Scripts can contain commands and logical operations, but also support plain-text parsing for passing information into the game, and wait commands which will halt script processing. Additionally, scripts can be written as functions which behave more like internal functions, and support passing arguments by name.
+
+Dependencies: [Core](https://github.com/Hyomoto/FASTv33/wiki/Core-(3.3)), Logging([Logger](https://github.com/Hyomoto/FASTv33/wiki/Logging-(3.3)#logger-name-length-output-))
+
 ## Structures
 ### ScriptEngine( name, \*filepath, \*debug )
 ```GML
