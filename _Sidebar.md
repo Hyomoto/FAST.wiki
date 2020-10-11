@@ -1,3 +1,3 @@
-HOME
+[Home](/wiki/)
 ***
 NOT HOME
