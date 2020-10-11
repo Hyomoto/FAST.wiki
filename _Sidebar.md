@@ -1,3 +1,7 @@
-[Home](/wiki/)
+[Home](https://github.com/Hyomoto/FASTv33/wiki)
 ***
-NOT HOME
+About & Support
+Features
+Setting Up
+***
+[Modules](https://github.com/Hyomoto/FASTv33/wiki/Modules)
