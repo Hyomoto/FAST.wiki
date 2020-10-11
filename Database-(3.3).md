@@ -2,7 +2,7 @@ Database provides a JSON-like language, fastdb, for writing external files with 
 
 Dependencies: [Core](https://github.com/Hyomoto/FASTv33/wiki/Core-(3.3)), File Handling([File](https://github.com/Hyomoto/FASTv33/wiki/File-Handling-(3.3)#file-read_only-)), Logging([Logger](https://github.com/Hyomoto/FASTv33/wiki/Logging-(3.3)#logger-name-length-output-))
 
-# Contents
+## Contents
 * [Getting Started](#getting-started)
 * [Syntax Overview](#syntax-overview)
 * [Writing a Database](#writing-a-database)
