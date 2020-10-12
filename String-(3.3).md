@@ -11,8 +11,16 @@ var _string = new String( "Hello World!" )
 |string|string|Sets the initial contents of this String|
 
 ## Methods
-|Jump To|[`top`](#Top)|[size](#size)|[width](#width-font-)|[height](#height-font-)|[draw](#draw-x-y-font-color-)|[draw_ext](#drawext-x-y-font-color-halign-valign-)|[toArray](#toarray)|[toString](#toString)|[is](#is)|
-|---|---|---|---|---|---|---|---|---|---|
+|Jump To|[`top`](#Top)|[set](#set-value-)|[size](#size)|[width](#width-font-)|[height](#height-font-)|[draw](#draw-x-y-font-color-)|[draw_ext](#drawext-x-y-font-color-halign-valign-)|[toArray](#toarray)|[toString](#toString)|[is](#is)|
+|---|---|---|---|---|---|---|---|---|---|---|
+>### set( value )
+*Returns:* N/A (`undefined`)
+|Name|Type|Purpose|
+|---|---|---|
+|value|mixed|Sets the string to this value. If it is not a string, GMS will attempt to convert it to one|
+
+Returns the length of the string in characters.
+***
 >### size()
 *Returns:* integer (`0..`)
 |Name|Type|Purpose|
