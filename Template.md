@@ -1,7 +1,7 @@
-|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
-|---|---|---|
->## Structure()
-Description
+|Jump To|[`Go Back`]()|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
+|---|---|---|---|---|
+>## Top
+Description.
 ```GML
 example
 ```
@@ -11,15 +11,15 @@ example
 ||||
 
 ## Methods
-Contains: set, add, subtract, multiply, divide, dot, toArray, toString, is
-
->### set( x, y )
+|Jump To|[`top`](#Top)|
+|---|---|
+>### method()
 *Returns:* N/A (`undefined`)
 |Name|Type|Purpose|
 |---|---|---|
 ||||
 
-Used to set both the x and y coordinates in this vector with a single method.
+Description
 ***
 ## Variables
 * var - description
