@@ -8,8 +8,8 @@ var _vec2 = new Vec2( 32, 20 );
 ## Arguments
 |Name|Type|Purpose|
 |---|---|---|
-|x|real|The x position in this vector|
-|y|real|The y position in this vector|
+|`x`|real|The x position in this vector|
+|`y`|real|The y position in this vector|
 ## Methods
 |Jump To|[`top`](#)|[set](#set-x-y-)|[add](#add-vec2-)|[subtract](#subtract-vec2-)|[multiply](#multiply-vec2-)|[divide](#divide-vec2-)|[dot](#dot-vec2-)|[toArray](#toarray)|[toString](#tostring)|[is](#is-datatype-)|
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -17,72 +17,74 @@ var _vec2 = new Vec2( 32, 20 );
 *Returns:* N/A (`undefined`)
 |Name|Type|Purpose|
 |---|---|---|
-|x|real|The x position to set this vector|
-|y|real|The y position to set this vector|
+|`x`|real|The x position to set this vector|
+|`y`|real|The y position to set this vector|
 
 Used to set both the x and y coordinates in this vector with a single method.
 ***
 > ### add( Vec2 )
-*Returns:* N/A (`undefined`)
+*Returns:* Vec2
 |Name|Type|Purpose|
 |---|---|---|
-|Vec2|Vec2|The vector to add to this one.|
+|`Vec2`|Vec2|The vector to add to this one.|
 
-No description provided.
+Used to sum two Vec2's together.
 ***
 > ### subtract( Vec2 )
-*Returns:* N/A (`undefined`)
+*Returns:* Vec2
 |Name|Type|Purpose|
 |---|---|---|
-|Vec2|Vec2|The vector to subtract from this one.|
+|`Vec2`|Vec2|The vector to subtract from this one.|
 
-No description provided.
+Used to find the difference between two Vec2's.
 ***
 > ### multiply( Vec2 )
-*Returns:* N/A (`undefined`)
+*Returns:* Vec2
 |Name|Type|Purpose|
 |---|---|---|
-|Vec2|undef||
+|`Vec2`|Vec2|The vector to multiply this one with.|
 
-No description provided.
+Used to multiply two Vec2's together.
 ***
 > ### divide( Vec2 )
-*Returns:* N/A (`undefined`)
+*Returns:* Vec2
 |Name|Type|Purpose|
 |---|---|---|
-|Vec2|undef||
+|`Vec2`|Vec2|The vector to divide this one by.|
 
-No description provided.
+Used to divide two Vec2's.
 ***
 > ### dot( Vec2 )
-*Returns:* N/A (`undefined`)
+*Returns:* real (`0.00`)
 |Name|Type|Purpose|
 |---|---|---|
-|Vec2|undef||
+|`Vec2`|Vec2|The vector to get the dot product with.|
 
-No description provided.
+Used to retrieve the dot product two Vec2's together.
 ***
 > ### toArray()
-*Returns:* N/A (`undefined`)
+*Returns:* array(`[ x, y ]`)
 |Name|Type|Purpose|
 |---|---|---|
+|None|||
 
-No description provided.
+Returns this vector as an array.
 ***
 > ### toString()
-*Returns:* N/A (`undefined`)
+*Returns:* string("x, y")
 |Name|Type|Purpose|
 |---|---|---|
+|None|||
 
-No description provided.
+Returns this vector as a comma-separated string value pair.
 ***
 > ### is( datatype )
-*Returns:* N/A (`undefined`)
+*Returns:* string("x, y")
 |Name|Type|Purpose|
 |---|---|---|
-|datatype|undef||
+|`type`|struct id|The structure type to compare this against.|
 
-No description provided.
+Returns `true` if the provided type is Timer.
 ***
 ## Variables
 |Jump To|[`top`](#)|
