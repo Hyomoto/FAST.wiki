@@ -8,80 +8,88 @@ var _vec2 = new Vec2( 32, 20 );
 ## Arguments
 |Name|Type|Purpose|
 |---|---|---|
-|x|real|The x position in this vector|
-|y|real|The y position in this vector|
-
+|`x`|real|The x position in this vector|
+|`y`|real|The y position in this vector|
 ## Methods
-|Jump To|[`top`](#)|[set](#set-x-y-)|[add](#add-vec2-)|[subtract](#subtract-vec2-)|[multiply](#multiply-vec2-)|[divide](#divide-vec2-)|[dot](#dot-vec2-)|[toArray](#toArray)|[toString](#toString)|[is](#is)|
+|Jump To|[`top`](#)|[set](#set-x-y-)|[add](#add-vec2-)|[subtract](#subtract-vec2-)|[multiply](#multiply-vec2-)|[divide](#divide-vec2-)|[dot](#dot-vec2-)|[toArray](#toarray)|[toString](#tostring)|[is](#is-datatype-)|
 |---|---|---|---|---|---|---|---|---|---|---|
->### set( x, y )
+> ### set( x, y )
 *Returns:* N/A (`undefined`)
 |Name|Type|Purpose|
 |---|---|---|
-|x|real|The x position in this vector|
-|y|real|The y position in this vector|
+|`x`|real|The x position to set this vector|
+|`y`|real|The y position to set this vector|
 
 Used to set both the x and y coordinates in this vector with a single method.
 ***
->### add( Vec2 )
+> ### add( Vec2 )
 *Returns:* Vec2
 |Name|Type|Purpose|
 |---|---|---|
-|Vec2|Vec2|The Vec2 to add to this one|
+|`Vec2`|Vec2|The vector to add to this one.|
 
-Used to add two Vec2's together
+Used to sum two Vec2's together.
 ***
->### subtract( Vec2 )
+> ### subtract( Vec2 )
 *Returns:* Vec2
 |Name|Type|Purpose|
 |---|---|---|
-|Vec2|Vec2|The Vec2 to subtract from this one|
+|`Vec2`|Vec2|The vector to subtract from this one.|
 
-Subtracts the provided Vec2 from this one.
+Used to find the difference between two Vec2's.
 ***
->### multiply( Vec2 )
+> ### multiply( Vec2 )
 *Returns:* Vec2
 |Name|Type|Purpose|
 |---|---|---|
-|Vec2|Vec2|The Vec2 to multiple this one by|
+|`Vec2`|Vec2|The vector to multiply this one with.|
 
-Multiplies this Vec2 by the provided one.
+Used to multiply two Vec2's together.
 ***
->### divide( Vec2 )
+> ### divide( Vec2 )
 *Returns:* Vec2
 |Name|Type|Purpose|
 |---|---|---|
-|Vec2|Vec2|The Vec2 to multiple this one by|
+|`Vec2`|Vec2|The vector to divide this one by.|
 
-Divides this Vec2 by the provided one.
+Used to divide two Vec2's.
 ***
-* dot( Vec2 )
->### divide( Vec2 )
-*Returns:* Real
+> ### dot( Vec2 )
+*Returns:* real (`0.00`)
 |Name|Type|Purpose|
 |---|---|---|
-|Vec2|Vec2|The Vec2 to find the dot product of|
+|`Vec2`|Vec2|The vector to get the dot product with.|
 
-Finds the dot product of this vector and the provided one.
+Used to retrieve the dot product two Vec2's together.
 ***
->### toArray()
-*Returns:* array (`[x,y]`)
+> ### toArray()
+*Returns:* array(`[ x, y ]`)
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-Returns this Vec2 as an array.
+Returns this vector as an array.
 ***
->### toString()
-*Returns:* string (`"x, y"`)
+> ### toString()
+*Returns:* string("x, y")
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-Returns this Vec2 as a comma-separated string.
+Returns this vector as a comma-separated string value pair.
 ***
+> ### is( datatype )
+*Returns:* string("x, y")
+|Name|Type|Purpose|
+|---|---|---|
+|`type`|struct id|The structure type to compare this against.|
+
+Returns `true` if the provided type is Timer.
+***
+## Variables
 |Jump To|[`top`](#)|
 |---|---|
-## Variables
+
 * x - the x position of this vector
 * y - the y position of this vector
+
