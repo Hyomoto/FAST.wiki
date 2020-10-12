@@ -34,15 +34,7 @@ show_debug_message( _time );
 #### Variables
 * format - the format as provided by the format argument
 * decimals - the decimals as provided by the decimals argument
-### Pair( a, b )
-A simple garbage-collected, two-value structure. Sets the initial values to a and b.
-```GML
-myPair = ( "Hello", "World!" );
-```
-* equals( a, b ) - Returns if the structure a, b values match a, b.
-* equals( Pair ) - Returns if the provided Pair matches this one.
-* a - the a value.
-* b - the b value.
+
 ### Surface( w, h )
 The Surface wrapper provides an expanded interface for dealing with surfaces. They can be set to redraw periodically, or only on request.  A surface will always redraw if it is flushed from VRAM.
 ```GML
@@ -69,16 +61,3 @@ show_debug_message( _timer );
 * reset() - Resets the timer.
 * elapsed() - Returns how much time has elapsed since the timer was last reset().
 * toString() - Returns a StringTime formatted string with the time elapsed.
-### Vec2( x, y )
-A garbage-collected, two-dimensional vector structure.
-```GML
-myVec = new Vec2( 2, 5 );
-```
-* set( x, y ) - Sets the x and y values of this vector.
-* add( Vec2 ) - Adds Vec2 to this one.
-* subtract( Vec2 ) - Subtracts Vec2 from this one.
-* Multiply( Vec2 ) - Multplies this vectory by Vec2.
-* Divide( Vec2 ) - Divides this vector by Vec2.
-* dot( Vec2 ) - Returns the dot product of this vector and Vec2.
-* toArray() - Returns this vector as an array.
-* toString() - Returns this vector as an array as a string.
