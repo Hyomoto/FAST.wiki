@@ -1,6 +1,6 @@
 |Jump To|[`Go Back`](https://github.com/Hyomoto/FASTv33/wiki/Data-Types-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
->## Vec2( x , y )
+>## Vec2( x, y )
 A simple, garbage-collected two-dimensional vector.
 ```GML
 var _vec2 = new Vec2( 32, 20 );
@@ -13,7 +13,7 @@ var _vec2 = new Vec2( 32, 20 );
 ## Methods
 |Jump To|[`top`](#)|[set](#set-x-y-)|[add](#add-vec2-)|[subtract](#subtract-vec2-)|[multiply](#multiply-vec2-)|[divide](#divide-vec2-)|[dot](#dot-vec2-)|[toArray](#toarray)|[toString](#tostring)|[is](#is-datatype-)|
 |---|---|---|---|---|---|---|---|---|---|---|
-### set( x, y )
+> ### set( x, y )
 *Returns:* N/A (`undefined`)
 |Name|Type|Purpose|
 |---|---|---|
@@ -22,7 +22,7 @@ var _vec2 = new Vec2( 32, 20 );
 
 Used to set both the x and y coordinates in this vector with a single method.
 ***
-### add( Vec2 )
+> ### add( Vec2 )
 *Returns:* N/A (`undefined`)
 |Name|Type|Purpose|
 |---|---|---|
@@ -30,7 +30,7 @@ Used to set both the x and y coordinates in this vector with a single method.
 
 No description provided.
 ***
-### subtract( Vec2 )
+> ### subtract( Vec2 )
 *Returns:* N/A (`undefined`)
 |Name|Type|Purpose|
 |---|---|---|
@@ -38,7 +38,7 @@ No description provided.
 
 No description provided.
 ***
-### multiply( Vec2 )
+> ### multiply( Vec2 )
 *Returns:* N/A (`undefined`)
 |Name|Type|Purpose|
 |---|---|---|
@@ -46,7 +46,7 @@ No description provided.
 
 No description provided.
 ***
-### divide( Vec2 )
+> ### divide( Vec2 )
 *Returns:* N/A (`undefined`)
 |Name|Type|Purpose|
 |---|---|---|
@@ -54,7 +54,7 @@ No description provided.
 
 No description provided.
 ***
-### dot( Vec2 )
+> ### dot( Vec2 )
 *Returns:* N/A (`undefined`)
 |Name|Type|Purpose|
 |---|---|---|
@@ -62,21 +62,21 @@ No description provided.
 
 No description provided.
 ***
-### toArray()
+> ### toArray()
 *Returns:* N/A (`undefined`)
 |Name|Type|Purpose|
 |---|---|---|
 
 No description provided.
 ***
-### toString()
+> ### toString()
 *Returns:* N/A (`undefined`)
 |Name|Type|Purpose|
 |---|---|---|
 
 No description provided.
 ***
-### is( datatype )
+> ### is( datatype )
 *Returns:* N/A (`undefined`)
 |Name|Type|Purpose|
 |---|---|---|
