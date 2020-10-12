@@ -81,6 +81,7 @@ Returns this Vec2 as an array.
 Returns this Vec2 as a comma-separated string.
 ***
 |Jump To|[`top`](#)|
+|---|---|
 ## Variables
 * x - the x position of this vector
 * y - the y position of this vector
