@@ -12,7 +12,7 @@ var _vec2 = new Vec2( 32, 20 );
 |y|real|The y position in this vector|
 
 ## Methods
-|Jump To|[`top`](#vec2-x-y-)|[set](#set-x-y-)|[add](#add-vec2-)|[subtract](#subtract-vec2-)|[multiply](#multiply-vec2-)|[divide](#divide-vec2-)|[dot](#dot-vec2-)|[toArray](#toArray)|[toString](#toString)|[is](#is)|
+|Jump To|[`top`](#)|[set](#set-x-y-)|[add](#add-vec2-)|[subtract](#subtract-vec2-)|[multiply](#multiply-vec2-)|[divide](#divide-vec2-)|[dot](#dot-vec2-)|[toArray](#toArray)|[toString](#toString)|[is](#is)|
 |---|---|---|---|---|---|---|---|---|---|---|
 >### set( x, y )
 *Returns:* N/A (`undefined`)
