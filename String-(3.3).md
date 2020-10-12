@@ -11,8 +11,8 @@ var _string = new String( "Hello World!" )
 |string|string|Sets the initial contents of this String|
 
 ## Methods
-|Jump To|[`top`](#Top)|
-|---|---|
+|Jump To|[`top`](#Top)|[size](#size)|[width](#width-font-)|[height](#height-font-)|[draw](#draw-x-y-font-color-)|[draw_ext](#drawext-x-y-font-color-halign-valign-)|[toArray](#toarray)|[toString](#toString)|[is](#is)|
+|---|---|---|---|---|---|---|---|---|---|
 >### size()
 *Returns:* integer (`0..`)
 |Name|Type|Purpose|
@@ -38,7 +38,7 @@ Returns the width, in pixels, of the string in the given font. If this argument 
 Returns the height, in pixels, of the string in the given font. If this argument is omitted, the current font will be used.
 ***
 >### draw( x, y, font, color )
-*Returns:* integer (`0..`)
+*Returns:* N/A (`undefined`)
 |Name|Type|Purpose|
 |---|---|---|
 |x|integer|the x position to draw the text at|
@@ -49,7 +49,7 @@ Returns the height, in pixels, of the string in the given font. If this argument
 Draws the string at the given location and, if provided, the font and color. If `undefined` is provided for either of these arguments, or they are not provided at all, the current font and/or color will be used.
 ***
 >### draw( x, y, font, color, halign, valign )
-*Returns:* integer (`0..`)
+*Returns:* N/A (`undefined`)
 |Name|Type|Purpose|
 |---|---|---|
 |x|integer|the x position to draw the text at|
@@ -62,7 +62,7 @@ Draws the string at the given location and, if provided, the font and color. If 
 Draws the string at the given location and alignment in the chosen the font and color. If `undefined` is provided for either of those arguments the current font and/or color will be used.
 ***
 >### toArray()
-*Returns:* array(`["a"..]`)
+*Returns:* array (`["a"..]`)
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
