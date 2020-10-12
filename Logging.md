@@ -3,7 +3,7 @@
 ## Module Overview
 FAST provides a general purpose logging system to handle outputs based on the current ERROR_LEVEL. Implements the Logger constructor which can write to anything that implements the GenericOutput interface.
 
-Dependencies: [Core](https://github.com/Hyomoto/FASTv33/wiki/Core-(3.3))
+Dependencies: [Core](https://github.com/Hyomoto/FASTv33/wiki/Core)
 
 ## Contents
 * [Index](https://github.com/Hyomoto/FASTv33/wiki/Logging-Index)
