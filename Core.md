@@ -4,12 +4,7 @@
 The Core module of FAST is what all other modules build on top of.  It contains a series of low-level foundations and common functions such as data structures, a common event system, and a string parser.  The Core module contains the only object used by FAST, `__FASTtool`.  This object is not required for most features to work, and can be removed/disabled by setting `FAST_DISABLE_EVENTS` to `true`.
 
 ## Contents
-* [Data Types](https://github.com/Hyomoto/FASTv33/wiki/Data-Types-Index)
-* [Data Structures](https://github.com/Hyomoto/FASTv33/wiki/Data-Structures-Index)
-* [Events](#events)
-* [Parser](#parser)
-* [Functions](#functions)
-* [System](#system)
+* [Index](https://github.com/Hyomoto/FASTv33/wiki/Core-Index)
 
 ## Macros
 >**__FAST_version**
