@@ -1,6 +1,8 @@
 |Jump To|[`Go Back`]()|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
->## Script( )
+>## Script()
+*Implements:* [DsChain()](https://github.com/Hyomoto/FASTv33/wiki/DsChain)
+
 no description provided
 ```GML
 // no example provided
@@ -10,7 +12,7 @@ no description provided
 |---|---|---|
 
 ## Methods
-|Jump To|[`top`](#)|[execute](#execute-engine-)|[validate](#validate-engine-quiet-)|[toString](#tostring)|[first](#first)|[has_next](#has_next-last-)|[next](#next-last-)|[find](#find-value-)|[add](#add-value-)|[clear](#clear)|[is](#is-datatype-)|
+|Jump To|[`top`](#)|[execute](#execute-engine-)|[validate](#validate-engine-quiet-)|[toString](#tostring)|[first](#first)|[has_next](#has_next-last-)|[next](#next-last-)|[find](#find-value-)|[add](#add-value-)|[clear](#clear)|[is](#is-type-)|
 |---|---|---|---|---|---|---|---|---|---|---|---|
 > ### execute( engine )
 *Returns:* N/A (`undefined`)
@@ -18,7 +20,6 @@ no description provided
 |---|---|---|
 |`engine`|undef||
 
-No description provided.
 ***
 > ### validate( engine, quiet )
 *Returns:* N/A (`undefined`)
@@ -27,15 +28,14 @@ No description provided.
 |`engine`|undef||
 |`quiet`|undef||
 
-No description provided.
 ***
 > ### toString()
-*Returns:* N/A (`undefined`)
+*Returns:* string (`"string"`)
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-No description provided.
+Returns the structure as a string.
 ***
 > ### first()
 *Returns:* N/A (`undefined`)
@@ -43,7 +43,6 @@ No description provided.
 |---|---|---|
 |None|||
 
-No description provided.
 ***
 > ### has_next( last )
 *Returns:* N/A (`undefined`)
@@ -51,7 +50,6 @@ No description provided.
 |---|---|---|
 |`last`|undef||
 
-No description provided.
 ***
 > ### next( last )
 *Returns:* N/A (`undefined`)
@@ -59,7 +57,6 @@ No description provided.
 |---|---|---|
 |`last`|undef||
 
-No description provided.
 ***
 > ### find( value )
 *Returns:* N/A (`undefined`)
@@ -67,7 +64,6 @@ No description provided.
 |---|---|---|
 |`value`|undef||
 
-No description provided.
 ***
 > ### add( value )
 *Returns:* N/A (`undefined`)
@@ -75,7 +71,6 @@ No description provided.
 |---|---|---|
 |`value`|undef||
 
-No description provided.
 ***
 > ### clear()
 *Returns:* N/A (`undefined`)
@@ -83,15 +78,14 @@ No description provided.
 |---|---|---|
 |None|||
 
-No description provided.
 ***
-> ### is( datatype )
-*Returns:* N/A (`undefined`)
+> ### is( type )
+*Returns:* boolean (`true` or `false`)
 |Name|Type|Purpose|
 |---|---|---|
-|`datatype`|undef||
+|`type`|struct id|The structure type to compare this against.|
 
-No description provided.
+Returns `true` if the provided type is Script.
 ***
 ## Variables
 |Jump To|[`top`](#)|

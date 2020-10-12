@@ -1,6 +1,6 @@
 |Jump To|[`Go Back`]()|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
->## DsChain()( )
+>## DsChain()
 no description provided
 ```GML
 // no example provided
@@ -10,7 +10,7 @@ no description provided
 |---|---|---|
 
 ## Methods
-|Jump To|[`top`](#)|[ChainLink](#chainlink-value-)-constructo)|[clear](#clear)|[empty](#empty)|[size](#size)|[is](#is-datatype-)|[toArray](#toarray)|[toString](#tostring)|
+|Jump To|[`top`](#)|[ChainLink](#chainlink-value-)-constructo)|[clear](#clear)|[empty](#empty)|[size](#size)|[is](#is-type-)|[toArray](#toarray)|[toString](#tostring)|
 |---|---|---|---|---|---|---|---|---|
 > ### ChainLink( value ) constructo)
 *Returns:* N/A (`undefined`)
@@ -18,7 +18,6 @@ no description provided
 |---|---|---|
 |`value`|undef|) constructo|
 
-No description provided.
 ***
 > ### clear()
 *Returns:* N/A (`undefined`)
@@ -26,7 +25,6 @@ No description provided.
 |---|---|---|
 |None|||
 
-No description provided.
 ***
 > ### empty()
 *Returns:* N/A (`undefined`)
@@ -34,7 +32,6 @@ No description provided.
 |---|---|---|
 |None|||
 
-No description provided.
 ***
 > ### size()
 *Returns:* N/A (`undefined`)
@@ -42,31 +39,30 @@ No description provided.
 |---|---|---|
 |None|||
 
-No description provided.
 ***
-> ### is( datatype )
-*Returns:* N/A (`undefined`)
+> ### is( type )
+*Returns:* boolean (`true` or `false`)
 |Name|Type|Purpose|
 |---|---|---|
-|`datatype`|undef||
+|`type`|struct id|The structure type to compare this against.|
 
-No description provided.
+Returns `true` if the provided type is DsChain.
 ***
 > ### toArray()
-*Returns:* N/A (`undefined`)
+*Returns:* array (`[values...]`)
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-No description provided.
+Returns the structure as a array.
 ***
 > ### toString()
-*Returns:* N/A (`undefined`)
+*Returns:* string (`"string"`)
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-No description provided.
+Returns the structure as a string.
 ***
 ## Variables
 |Jump To|[`top`](#)|

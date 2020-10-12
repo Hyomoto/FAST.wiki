@@ -1,6 +1,8 @@
 |Jump To|[`Go Back`]()|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## ShapeCircle( x, y, radius )
+*Implements:* [Shape()](https://github.com/Hyomoto/FASTv33/wiki/Shape)
+
 no description provided
 ```GML
 // no example provided
@@ -21,7 +23,6 @@ no description provided
 |`x`|undef||
 |`y`|undef||
 
-No description provided.
 ***
 > ### draw( x, y, outline )
 *Returns:* N/A (`undefined`)
@@ -31,7 +32,6 @@ No description provided.
 |`y`|undef||
 |`outline`|undef||
 
-No description provided.
 ***
 ## Variables
 |Jump To|[`top`](#)|

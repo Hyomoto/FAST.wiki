@@ -10,7 +10,7 @@ no description provided
 |---|---|---|
 |`inputs`|undef||
 ## Methods
-|Jump To|[`top`](#)|[input](#input-name-)-constructo)|[add_input](#add_input-input-index-)|[is](#is-datatype-)|
+|Jump To|[`top`](#)|[input](#input-name-)-constructo)|[add_input](#add_input-input-index-)|[is](#is-type-)|
 |---|---|---|---|---|
 > ### input( name ) constructo)
 *Returns:* N/A (`undefined`)
@@ -18,7 +18,6 @@ no description provided
 |---|---|---|
 |`name`|undef|) constructo|
 
-No description provided.
 ***
 > ### add_input( input, index )
 *Returns:* N/A (`undefined`)
@@ -27,15 +26,14 @@ No description provided.
 |`input`|undef||
 |`index`|undef||
 
-No description provided.
 ***
-> ### is( datatype )
-*Returns:* N/A (`undefined`)
+> ### is( type )
+*Returns:* boolean (`true` or `false`)
 |Name|Type|Purpose|
 |---|---|---|
-|`datatype`|undef||
+|`type`|struct id|The structure type to compare this against.|
 
-No description provided.
+Returns `true` if the provided type is InputDevice.
 ***
 ## Variables
 |Jump To|[`top`](#)|

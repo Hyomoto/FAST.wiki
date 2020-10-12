@@ -1,6 +1,8 @@
 |Jump To|[`Go Back`]()|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## DsTree_Branch( value )
+*Implements:* [DsTree_Value()](https://github.com/Hyomoto/FASTv33/wiki/DsTree_Value)
+
 no description provided
 ```GML
 // no example provided
@@ -18,7 +20,6 @@ no description provided
 |---|---|---|
 |None|||
 
-No description provided.
 ***
 > ### copy( target )
 *Returns:* N/A (`undefined`)
@@ -26,7 +27,6 @@ No description provided.
 |---|---|---|
 |`target`|undef||
 
-No description provided.
 ***
 ## Variables
 |Jump To|[`top`](#)|

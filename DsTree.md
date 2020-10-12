@@ -1,6 +1,6 @@
-|Jump To|[`Go Back`]()|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
+|Jump To|[`Go Back`](https://github.com/Hyomoto/FASTv33/wiki/Data-Structures-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
->## DsTree( )
+>## DsTree()
 DsTree is a traversable tree-like data structure
 ```GML
 // no example provided
@@ -10,7 +10,7 @@ DsTree is a traversable tree-like data structure
 |---|---|---|
 
 ## Methods
-|Jump To|[`top`](#)|[seek](#seek-path-)|[lock](#lock-path-)|[unlock](#unlock-path-)|[destroy](#destroy)|[size](#size-links-)|[get](#get-path-undefined-)|[set](#set-path-value-type-)|[copy](#copy-target-)|[remove](#remove-key-)|[is](#is-datatype-)|[toString](#tostring)|
+|Jump To|[`top`](#)|[seek](#seek-path-)|[lock](#lock-path-)|[unlock](#unlock-path-)|[destroy](#destroy)|[size](#size-links-)|[get](#get-path-undefined-)|[set](#set-path-value-type-)|[copy](#copy-target-)|[remove](#remove-key-)|[is](#is-type-)|[toString](#tostring)|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 > ### seek( path )
 *Returns:* N/A (`undefined`)
@@ -18,7 +18,6 @@ DsTree is a traversable tree-like data structure
 |---|---|---|
 |`path`|undef||
 
-No description provided.
 ***
 > ### lock( path )
 *Returns:* N/A (`undefined`)
@@ -26,7 +25,6 @@ No description provided.
 |---|---|---|
 |`path`|undef||
 
-No description provided.
 ***
 > ### unlock( path )
 *Returns:* N/A (`undefined`)
@@ -34,7 +32,6 @@ No description provided.
 |---|---|---|
 |`path`|undef||
 
-No description provided.
 ***
 > ### destroy()
 *Returns:* N/A (`undefined`)
@@ -42,7 +39,6 @@ No description provided.
 |---|---|---|
 |None|||
 
-No description provided.
 ***
 > ### size( links )
 *Returns:* N/A (`undefined`)
@@ -50,7 +46,6 @@ No description provided.
 |---|---|---|
 |`links`|undef||
 
-No description provided.
 ***
 > ### get( path, undefined )
 *Returns:* N/A (`undefined`)
@@ -59,7 +54,6 @@ No description provided.
 |`path`|undef||
 |`undefined`|undef||
 
-No description provided.
 ***
 > ### set( path, value, type )
 *Returns:* N/A (`undefined`)
@@ -69,7 +63,6 @@ No description provided.
 |`value`|undef||
 |`type`|undef||
 
-No description provided.
 ***
 > ### copy( target )
 *Returns:* N/A (`undefined`)
@@ -77,7 +70,6 @@ No description provided.
 |---|---|---|
 |`target`|undef||
 
-No description provided.
 ***
 > ### remove( key )
 *Returns:* N/A (`undefined`)
@@ -85,23 +77,22 @@ No description provided.
 |---|---|---|
 |`key`|undef||
 
-No description provided.
 ***
-> ### is( datatype )
-*Returns:* N/A (`undefined`)
+> ### is( type )
+*Returns:* boolean (`true` or `false`)
 |Name|Type|Purpose|
 |---|---|---|
-|`datatype`|undef||
+|`type`|struct id|The structure type to compare this against.|
 
-No description provided.
+Returns `true` if the provided type is DsTree.
 ***
 > ### toString()
-*Returns:* N/A (`undefined`)
+*Returns:* string (`"string"`)
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-No description provided.
+Returns the structure as a string.
 ***
 ## Variables
 |Jump To|[`top`](#)|

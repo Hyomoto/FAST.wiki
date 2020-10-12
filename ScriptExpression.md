@@ -1,6 +1,8 @@
 |Jump To|[`Go Back`]()|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## ScriptExpression( expression )
+*Implements:* [DsWalkable()](https://github.com/Hyomoto/FASTv33/wiki/DsWalkable)
+
 no description provided
 ```GML
 // no example provided
@@ -19,7 +21,6 @@ no description provided
 |`script`|undef||
 |`statement`|undef||
 
-No description provided.
 ***
 > ### get( engine, package )
 *Returns:* N/A (`undefined`)
@@ -28,7 +29,6 @@ No description provided.
 |`engine`|undef||
 |`package`|undef||
 
-No description provided.
 ***
 ## Variables
 |Jump To|[`top`](#)|

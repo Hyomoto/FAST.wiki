@@ -18,7 +18,6 @@ no description provided
 |---|---|---|
 |None|||
 
-No description provided.
 ***
 > ### close()
 *Returns:* N/A (`undefined`)
@@ -26,7 +25,6 @@ No description provided.
 |---|---|---|
 |None|||
 
-No description provided.
 ***
 > ### clear()
 *Returns:* N/A (`undefined`)
@@ -34,7 +32,6 @@ No description provided.
 |---|---|---|
 |None|||
 
-No description provided.
 ***
 > ### save()
 *Returns:* N/A (`undefined`)
@@ -42,7 +39,6 @@ No description provided.
 |---|---|---|
 |None|||
 
-No description provided.
 ***
 > ### size()
 *Returns:* N/A (`undefined`)
@@ -50,7 +46,6 @@ No description provided.
 |---|---|---|
 |None|||
 
-No description provided.
 ***
 ## Variables
 |Jump To|[`top`](#)|

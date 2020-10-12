@@ -18,7 +18,6 @@ no description provided
 |---|---|---|
 |`render`|undef|) constructo|
 
-No description provided.
 ***
 ## Variables
 |Jump To|[`top`](#)|

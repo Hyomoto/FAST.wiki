@@ -18,7 +18,6 @@ no description provided
 |---|---|---|
 |None|||
 
-No description provided.
 ***
 > ### down()
 *Returns:* N/A (`undefined`)
@@ -26,7 +25,6 @@ No description provided.
 |---|---|---|
 |None|||
 
-No description provided.
 ***
 ## Variables
 |Jump To|[`top`](#)|

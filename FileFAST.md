@@ -1,6 +1,8 @@
 |Jump To|[`Go Back`]()|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## FileFAST( filename, *read_only )
+*Implements:* [File()](https://github.com/Hyomoto/FASTv33/wiki/File)
+
 no description provided
 ```GML
 // no example provided
@@ -21,7 +23,6 @@ no description provided
 |`file`|undef||
 |`line`|undef|) constructo|
 
-No description provided.
 ***
 > ### write( value )
 *Returns:* N/A (`undefined`)
@@ -29,7 +30,6 @@ No description provided.
 |---|---|---|
 |`value`|undef||
 
-No description provided.
 ***
 > ### read()
 *Returns:* N/A (`undefined`)
@@ -37,7 +37,6 @@ No description provided.
 |---|---|---|
 |None|||
 
-No description provided.
 ***
 > ### save()
 *Returns:* N/A (`undefined`)
@@ -45,15 +44,14 @@ No description provided.
 |---|---|---|
 |None|||
 
-No description provided.
 ***
 > ### toString()
-*Returns:* N/A (`undefined`)
+*Returns:* string (`"string"`)
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-No description provided.
+Returns the structure as a string.
 ***
 ## Variables
 |Jump To|[`top`](#)|

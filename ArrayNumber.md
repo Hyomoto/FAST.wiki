@@ -1,6 +1,8 @@
-|Jump To|[`Go Back`]()|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
+|Jump To|[`Go Back`](https://github.com/Hyomoto/FASTv33/wiki/Data-Structures-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## ArrayNumber( size, *default )
+*Implements:* [Array()](https://github.com/Hyomoto/FASTv33/wiki/Array)
+
 no description provided
 ```GML
 // no example provided
@@ -20,7 +22,6 @@ no description provided
 |`index`|undef||
 |`value`|undef||
 
-No description provided.
 ***
 > ### sum()
 *Returns:* N/A (`undefined`)
@@ -28,7 +29,6 @@ No description provided.
 |---|---|---|
 |None|||
 
-No description provided.
 ***
 > ### lowest()
 *Returns:* N/A (`undefined`)
@@ -36,7 +36,6 @@ No description provided.
 |---|---|---|
 |None|||
 
-No description provided.
 ***
 > ### highest()
 *Returns:* N/A (`undefined`)
@@ -44,7 +43,6 @@ No description provided.
 |---|---|---|
 |None|||
 
-No description provided.
 ***
 > ### average()
 *Returns:* N/A (`undefined`)
@@ -52,7 +50,6 @@ No description provided.
 |---|---|---|
 |None|||
 
-No description provided.
 ***
 > ### sort( ascending )
 *Returns:* N/A (`undefined`)
@@ -60,7 +57,6 @@ No description provided.
 |---|---|---|
 |`ascending`|undef||
 
-No description provided.
 ***
 ## Variables
 |Jump To|[`top`](#)|

@@ -1,6 +1,8 @@
-|Jump To|[`Go Back`]()|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
+|Jump To|[`Go Back`](https://github.com/Hyomoto/FASTv33/wiki/Data-Structures-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## ArrayList( size, *default )
+*Implements:* [Array()](https://github.com/Hyomoto/FASTv33/wiki/Array)
+
 returns an array-as-a-struct that behaves like a list
 ```GML
 // no example provided
@@ -11,7 +13,7 @@ returns an array-as-a-struct that behaves like a list
 |`size`|undef||
 |`*default`|undef||
 ## Methods
-|Jump To|[`top`](#)|[size](#size)|[resize](#resize-size-default-)|[insert](#insert-value-index-)|[remove](#remove-index-)|[add](#add-value-)|[toArray](#toarray)|[toString](#tostring-divider-)|
+|Jump To|[`top`](#)|[size](#size)|[resize](#resize-size-default-)|[insert](#insert-value-index-)|[remove](#remove-index-)|[add](#add-value-)|[toArray](#toarray)|[toString](#tostring)|
 |---|---|---|---|---|---|---|---|---|
 > ### size()
 *Returns:* N/A (`undefined`)
@@ -19,7 +21,6 @@ returns an array-as-a-struct that behaves like a list
 |---|---|---|
 |None|||
 
-No description provided.
 ***
 > ### resize( size, default )
 *Returns:* N/A (`undefined`)
@@ -28,7 +29,6 @@ No description provided.
 |`size`|undef||
 |`default`|undef||
 
-No description provided.
 ***
 > ### insert( value, index )
 *Returns:* N/A (`undefined`)
@@ -37,7 +37,6 @@ No description provided.
 |`value`|undef||
 |`index`|undef||
 
-No description provided.
 ***
 > ### remove( index )
 *Returns:* N/A (`undefined`)
@@ -45,7 +44,6 @@ No description provided.
 |---|---|---|
 |`index`|undef||
 
-No description provided.
 ***
 > ### add( value )
 *Returns:* N/A (`undefined`)
@@ -53,23 +51,22 @@ No description provided.
 |---|---|---|
 |`value`|undef||
 
-No description provided.
 ***
 > ### toArray()
-*Returns:* N/A (`undefined`)
+*Returns:* array (`[values...]`)
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-No description provided.
+Returns the structure as a array.
 ***
-> ### toString( divider )
-*Returns:* N/A (`undefined`)
+> ### toString()
+*Returns:* string (`"string"`)
 |Name|Type|Purpose|
 |---|---|---|
-|`divider`|undef||
+"divider"
 
-No description provided.
+Returns the structure as a string.
 ***
 ## Variables
 |Jump To|[`top`](#)|

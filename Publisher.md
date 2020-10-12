@@ -1,6 +1,6 @@
 |Jump To|[`Go Back`]()|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
->## Publisher( )
+>## Publisher()
 no description provided
 ```GML
 // no example provided
@@ -19,7 +19,6 @@ no description provided
 |`channel`|undef||
 |`message`|undef||
 
-No description provided.
 ***
 > ### channel_add( channel )
 *Returns:* N/A (`undefined`)
@@ -27,7 +26,6 @@ No description provided.
 |---|---|---|
 |`channel`|undef||
 
-No description provided.
 ***
 > ### channel_remove( channel )
 *Returns:* N/A (`undefined`)
@@ -35,7 +33,6 @@ No description provided.
 |---|---|---|
 |`channel`|undef||
 
-No description provided.
 ***
 > ### subscriber_add( channel, function )
 *Returns:* N/A (`undefined`)
@@ -44,7 +41,6 @@ No description provided.
 |`channel`|undef||
 |`function`|undef||
 
-No description provided.
 ***
 > ### subscriber_remove( channel, subscriber )
 *Returns:* N/A (`undefined`)
@@ -53,15 +49,14 @@ No description provided.
 |`channel`|undef||
 |`subscriber`|undef||
 
-No description provided.
 ***
 > ### toString()
-*Returns:* N/A (`undefined`)
+*Returns:* string (`"string"`)
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-No description provided.
+Returns the structure as a string.
 ***
 ## Variables
 |Jump To|[`top`](#)|

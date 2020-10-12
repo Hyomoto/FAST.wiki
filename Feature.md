@@ -16,12 +16,12 @@ no description provided
 |Jump To|[`top`](#)|[toString](#tostring)|
 |---|---|---|
 > ### toString()
-*Returns:* N/A (`undefined`)
+*Returns:* string (`"string"`)
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-No description provided.
+Returns the structure as a string.
 ***
 ## Variables
 |Jump To|[`top`](#)|

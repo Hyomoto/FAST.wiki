@@ -1,4 +1,4 @@
-|Jump To|[`Go Back`]()|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
+|Jump To|[`Go Back`](https://github.com/Hyomoto/FASTv33/wiki/Data-Structures-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## Array( size, *default )
 returns an array-as-a-struct
@@ -11,7 +11,7 @@ returns an array-as-a-struct
 |`size`|undef||
 |`*default`|undef||
 ## Methods
-|Jump To|[`top`](#)|[sort](#sort)|[size](#size)|[swap](#swap-indexa-indexb-)|[unique](#unique)|[concat](#concat-target-)|[difference](#difference-target-)|[union](#union-target-)|[contains](#contains-value-)|[set](#set-index-value-)|[get](#get-index-)|[resize](#resize-size-default-)|[is](#is-datatype-)|[toArray](#toarray)|[toString](#tostring-divider-)|
+|Jump To|[`top`](#)|[sort](#sort)|[size](#size)|[swap](#swap-indexa-indexb-)|[unique](#unique)|[concat](#concat-target-)|[difference](#difference-target-)|[union](#union-target-)|[contains](#contains-value-)|[set](#set-index-value-)|[get](#get-index-)|[resize](#resize-size-default-)|[is](#is-type-)|[toArray](#toarray)|[toString](#tostring)|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 > ### sort()
 *Returns:* N/A (`undefined`)
@@ -19,7 +19,6 @@ returns an array-as-a-struct
 |---|---|---|
 |None|||
 
-No description provided.
 ***
 > ### size()
 *Returns:* N/A (`undefined`)
@@ -27,7 +26,6 @@ No description provided.
 |---|---|---|
 |None|||
 
-No description provided.
 ***
 > ### swap( indexA, indexB )
 *Returns:* N/A (`undefined`)
@@ -36,7 +34,6 @@ No description provided.
 |`indexA`|undef||
 |`indexB`|undef||
 
-No description provided.
 ***
 > ### unique()
 *Returns:* N/A (`undefined`)
@@ -44,7 +41,6 @@ No description provided.
 |---|---|---|
 |None|||
 
-No description provided.
 ***
 > ### concat( target )
 *Returns:* N/A (`undefined`)
@@ -52,7 +48,6 @@ No description provided.
 |---|---|---|
 |`target`|undef||
 
-No description provided.
 ***
 > ### difference( target )
 *Returns:* N/A (`undefined`)
@@ -60,7 +55,6 @@ No description provided.
 |---|---|---|
 |`target`|undef||
 
-No description provided.
 ***
 > ### union( target )
 *Returns:* N/A (`undefined`)
@@ -68,7 +62,6 @@ No description provided.
 |---|---|---|
 |`target`|undef||
 
-No description provided.
 ***
 > ### contains( value )
 *Returns:* N/A (`undefined`)
@@ -76,7 +69,6 @@ No description provided.
 |---|---|---|
 |`value`|undef||
 
-No description provided.
 ***
 > ### set( index, value )
 *Returns:* N/A (`undefined`)
@@ -85,7 +77,6 @@ No description provided.
 |`index`|undef||
 |`value`|undef||
 
-No description provided.
 ***
 > ### get( index )
 *Returns:* N/A (`undefined`)
@@ -93,7 +84,6 @@ No description provided.
 |---|---|---|
 |`index`|undef||
 
-No description provided.
 ***
 > ### resize( size, default )
 *Returns:* N/A (`undefined`)
@@ -102,31 +92,30 @@ No description provided.
 |`size`|undef||
 |`default`|undef||
 
-No description provided.
 ***
-> ### is( datatype )
-*Returns:* N/A (`undefined`)
+> ### is( type )
+*Returns:* boolean (`true` or `false`)
 |Name|Type|Purpose|
 |---|---|---|
-|`datatype`|undef||
+|`type`|struct id|The structure type to compare this against.|
 
-No description provided.
+Returns `true` if the provided type is Array.
 ***
 > ### toArray()
-*Returns:* N/A (`undefined`)
+*Returns:* array (`[values...]`)
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-No description provided.
+Returns the structure as a array.
 ***
-> ### toString( divider )
-*Returns:* N/A (`undefined`)
+> ### toString()
+*Returns:* string (`"string"`)
 |Name|Type|Purpose|
 |---|---|---|
-|`divider`|undef||
+"divider"
 
-No description provided.
+Returns the structure as a string.
 ***
 ## Variables
 |Jump To|[`top`](#)|

@@ -1,6 +1,8 @@
 |Jump To|[`Go Back`]()|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## ShapeGrid( x, y, width, height, columns, rows )
+*Implements:* [ShapeRectangle()](https://github.com/Hyomoto/FASTv33/wiki/ShapeRectangle)
+
 no description provided
 ```GML
 // no example provided
@@ -24,7 +26,6 @@ no description provided
 |`x`|undef||
 |`y`|undef||
 
-No description provided.
 ***
 ## Variables
 |Jump To|[`top`](#)|

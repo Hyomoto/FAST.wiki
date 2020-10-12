@@ -1,6 +1,6 @@
 |Jump To|[`Go Back`]()|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
->## PublisherManager( )
+>## PublisherManager()
 no description provided
 ```GML
 // no example provided

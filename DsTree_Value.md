@@ -10,7 +10,7 @@ no description provided
 |---|---|---|
 |`value`|undef||
 ## Methods
-|Jump To|[`top`](#)|[destroy](#destroy)|[is](#is-type-)|[copy](#copy-target-)|[lock](#lock)|[unlock](#unlock)|[is](#is-datatype-)|[toString](#tostring)|
+|Jump To|[`top`](#)|[destroy](#destroy)|[is](#is-type-)|[copy](#copy-target-)|[lock](#lock)|[unlock](#unlock)|[is](#is-type-)|[toString](#tostring)|
 |---|---|---|---|---|---|---|---|---|
 > ### destroy()
 *Returns:* N/A (`undefined`)
@@ -18,15 +18,14 @@ no description provided
 |---|---|---|
 |None|||
 
-No description provided.
 ***
 > ### is( type )
-*Returns:* N/A (`undefined`)
+*Returns:* boolean (`true` or `false`)
 |Name|Type|Purpose|
 |---|---|---|
-|`type`|undef||
+|`type`|struct id|The structure type to compare this against.|
 
-No description provided.
+Returns `true` if the provided type is DsTree_Value.
 ***
 > ### copy( target )
 *Returns:* N/A (`undefined`)
@@ -34,7 +33,6 @@ No description provided.
 |---|---|---|
 |`target`|undef||
 
-No description provided.
 ***
 > ### lock()
 *Returns:* N/A (`undefined`)
@@ -42,7 +40,6 @@ No description provided.
 |---|---|---|
 |None|||
 
-No description provided.
 ***
 > ### unlock()
 *Returns:* N/A (`undefined`)
@@ -50,23 +47,22 @@ No description provided.
 |---|---|---|
 |None|||
 
-No description provided.
 ***
-> ### is( datatype )
-*Returns:* N/A (`undefined`)
+> ### is( type )
+*Returns:* boolean (`true` or `false`)
 |Name|Type|Purpose|
 |---|---|---|
-|`datatype`|undef||
+|`type`|struct id|The structure type to compare this against.|
 
-No description provided.
+Returns `true` if the provided type is DsTree_Value.
 ***
 > ### toString()
-*Returns:* N/A (`undefined`)
+*Returns:* string (`"string"`)
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-No description provided.
+Returns the structure as a string.
 ***
 ## Variables
 |Jump To|[`top`](#)|

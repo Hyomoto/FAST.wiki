@@ -12,7 +12,7 @@ no description provided
 |`filepath`|undef||
 |`*debug?`|undef||
 ## Methods
-|Jump To|[`top`](#)|[inherit](#inherit)|[execute_string](#execute_string-expression-)|[execute](#execute-name-)|[load_async](#load_async-filename-reload-period-format-sub-)|[load](#load-filename-reload-format-sub-)|[log](#log-event-)|[get_value](#get_value-key-)|[set_value](#set_value-key-value-)|[get_queue](#get_queue)|[set_queue](#set_queue-queue-)|[proceed](#proceed)|[is_running](#is_running)|[is_waiting](#is_waiting)|[is](#is-datatype-)|[toString](#tostring)|
+|Jump To|[`top`](#)|[inherit](#inherit)|[execute_string](#execute_string-expression-)|[execute](#execute-name-)|[load_async](#load_async-filename-reload-period-format-sub-)|[load](#load-filename-reload-format-sub-)|[log](#log-event-)|[get_value](#get_value-key-)|[set_value](#set_value-key-value-)|[get_queue](#get_queue)|[set_queue](#set_queue-queue-)|[proceed](#proceed)|[is_running](#is_running)|[is_waiting](#is_waiting)|[is](#is-type-)|[toString](#tostring)|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 > ### inherit()
 *Returns:* N/A (`undefined`)
@@ -20,7 +20,6 @@ no description provided
 |---|---|---|
 |None|||
 
-No description provided.
 ***
 > ### execute_string( expression )
 *Returns:* N/A (`undefined`)
@@ -28,7 +27,6 @@ No description provided.
 |---|---|---|
 |`expression`|undef||
 
-No description provided.
 ***
 > ### execute( name )
 *Returns:* N/A (`undefined`)
@@ -36,7 +34,6 @@ No description provided.
 |---|---|---|
 |`name`|undef||
 
-No description provided.
 ***
 > ### load_async( filename, reload, period, format, sub )
 *Returns:* N/A (`undefined`)
@@ -48,7 +45,6 @@ No description provided.
 |`format`|undef||
 |`sub`|undef||
 
-No description provided.
 ***
 > ### load( filename, reload, format, sub )
 *Returns:* N/A (`undefined`)
@@ -59,7 +55,6 @@ No description provided.
 |`format`|undef||
 |`sub`|undef||
 
-No description provided.
 ***
 > ### log( event )
 *Returns:* N/A (`undefined`)
@@ -67,7 +62,6 @@ No description provided.
 |---|---|---|
 |`event`|undef||
 
-No description provided.
 ***
 > ### get_value( key )
 *Returns:* N/A (`undefined`)
@@ -75,7 +69,6 @@ No description provided.
 |---|---|---|
 |`key`|undef||
 
-No description provided.
 ***
 > ### set_value( key, value )
 *Returns:* N/A (`undefined`)
@@ -84,7 +77,6 @@ No description provided.
 |`key`|undef||
 |`value`|undef||
 
-No description provided.
 ***
 > ### get_queue()
 *Returns:* N/A (`undefined`)
@@ -92,7 +84,6 @@ No description provided.
 |---|---|---|
 |None|||
 
-No description provided.
 ***
 > ### set_queue( queue )
 *Returns:* N/A (`undefined`)
@@ -100,7 +91,6 @@ No description provided.
 |---|---|---|
 |`queue`|undef||
 
-No description provided.
 ***
 > ### proceed()
 *Returns:* N/A (`undefined`)
@@ -108,7 +98,6 @@ No description provided.
 |---|---|---|
 |None|||
 
-No description provided.
 ***
 > ### is_running()
 *Returns:* N/A (`undefined`)
@@ -116,7 +105,6 @@ No description provided.
 |---|---|---|
 |None|||
 
-No description provided.
 ***
 > ### is_waiting()
 *Returns:* N/A (`undefined`)
@@ -124,23 +112,22 @@ No description provided.
 |---|---|---|
 |None|||
 
-No description provided.
 ***
-> ### is( datatype )
-*Returns:* N/A (`undefined`)
+> ### is( type )
+*Returns:* boolean (`true` or `false`)
 |Name|Type|Purpose|
 |---|---|---|
-|`datatype`|undef||
+|`type`|struct id|The structure type to compare this against.|
 
-No description provided.
+Returns `true` if the provided type is ScriptEngine.
 ***
 > ### toString()
-*Returns:* N/A (`undefined`)
+*Returns:* string (`"string"`)
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-No description provided.
+Returns the structure as a string.
 ***
 ## Variables
 |Jump To|[`top`](#)|

@@ -1,6 +1,8 @@
 |Jump To|[`Go Back`]()|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
->## GamepadPlaystation( )
+>## GamepadPlaystation()
+*Implements:* [Gamepad()](https://github.com/Hyomoto/FASTv33/wiki/Gamepad)
+
 provides a Gamepad interface that reflects the playstation controller layout
 ```GML
 // no example provided

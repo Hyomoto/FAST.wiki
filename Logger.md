@@ -12,15 +12,15 @@ no description provided
 |`length`|undef||
 |`Outputs...`|undef||
 ## Methods
-|Jump To|[`top`](#)|[toString](#tostring)|[write](#write-value-)|[close](#close-value-)|[clear](#clear-value-)|[is](#is-datatype-)|
+|Jump To|[`top`](#)|[toString](#tostring)|[write](#write-value-)|[close](#close-value-)|[clear](#clear-value-)|[is](#is-type-)|
 |---|---|---|---|---|---|---|
 > ### toString()
-*Returns:* N/A (`undefined`)
+*Returns:* string (`"string"`)
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-No description provided.
+Returns the structure as a string.
 ***
 > ### write( value )
 *Returns:* N/A (`undefined`)
@@ -28,7 +28,6 @@ No description provided.
 |---|---|---|
 |`value`|undef||
 
-No description provided.
 ***
 > ### close( value )
 *Returns:* N/A (`undefined`)
@@ -36,7 +35,6 @@ No description provided.
 |---|---|---|
 |`value`|undef||
 
-No description provided.
 ***
 > ### clear( value )
 *Returns:* N/A (`undefined`)
@@ -44,15 +42,14 @@ No description provided.
 |---|---|---|
 |`value`|undef||
 
-No description provided.
 ***
-> ### is( datatype )
-*Returns:* N/A (`undefined`)
+> ### is( type )
+*Returns:* boolean (`true` or `false`)
 |Name|Type|Purpose|
 |---|---|---|
-|`datatype`|undef||
+|`type`|struct id|The structure type to compare this against.|
 
-No description provided.
+Returns `true` if the provided type is Logger.
 ***
 ## Variables
 |Jump To|[`top`](#)|

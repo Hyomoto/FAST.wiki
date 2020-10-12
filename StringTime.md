@@ -12,26 +12,23 @@ show_debug_message( _time );
 ## Arguments
 |Name|Type|Purpose|
 |---|---|---|
-|seconds|integer|The number of seconds|
-|decimals|integer|How many decimals each time should contain|
-|format|string|The display format, $H, $M and $S will be replaced with hours, minutes, and seconds|
-
+|`seconds`|int|The number of seconds|
+|`decimals`|int|How many decimals each time should contain|
+|`format`|string|The display format, $H, $M and $S will be replaced with hours, minutes, and seconds|
 ## Methods
-|Jump To|[`top`](#Top)|[set](#set-value-)|
+|Jump To|[`top`](#)|[set](#set-seconds-)|
 |---|---|---|
-
->### set( seconds )
-*Overrides:* set() in *String()*
-
+> ### set( seconds )
 *Returns:* N/A (`undefined`)
 |Name|Type|Purpose|
 |---|---|---|
-|seconds|integer|The number of seconds to set the time to|
+|`seconds`|int|The number of seconds to set the time to|
 
-Will format the provided seconds into a formatted time string.
 ***
 ## Variables
-|Jump To|[`top`](#Top)|
+|Jump To|[`top`](#)|
 |---|---|
+
 * format - the format as provided by the format argument
 * decimals - the decimals as provided by the decimals argument
+

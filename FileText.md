@@ -1,6 +1,8 @@
 |Jump To|[`Go Back`]()|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## FileText( filename, *read_only, *new? )
+*Implements:* [File()](https://github.com/Hyomoto/FASTv33/wiki/File)
+
 no description provided
 ```GML
 // no example provided
@@ -20,13 +22,11 @@ no description provided
 |---|---|---|
 |`append`|undef||
 
-No description provided.
 ***
 ## Variables
 |Jump To|[`top`](#)|
 |---|---|
 
-* save_File - No description provided.
 * name - No description provided.
 * if ( _new ! - No description provided.
 

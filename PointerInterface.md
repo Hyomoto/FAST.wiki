@@ -21,7 +21,6 @@ no description provided
 |`depth`|undef||
 |`interface`|undef|) constructo|
 
-No description provided.
 ***
 > ### disable()
 *Returns:* N/A (`undefined`)
@@ -29,7 +28,6 @@ No description provided.
 |---|---|---|
 |None|||
 
-No description provided.
 ***
 > ### enable()
 *Returns:* N/A (`undefined`)
@@ -37,7 +35,6 @@ No description provided.
 |---|---|---|
 |None|||
 
-No description provided.
 ***
 > ### inside( x, y )
 *Returns:* N/A (`undefined`)
@@ -46,7 +43,6 @@ No description provided.
 |`x`|undef||
 |`y`|undef||
 
-No description provided.
 ***
 > ### enter()
 *Returns:* N/A (`undefined`)
@@ -54,7 +50,6 @@ No description provided.
 |---|---|---|
 |None|||
 
-No description provided.
 ***
 > ### leave()
 *Returns:* N/A (`undefined`)
@@ -62,7 +57,6 @@ No description provided.
 |---|---|---|
 |None|||
 
-No description provided.
 ***
 > ### seek( id )
 *Returns:* N/A (`undefined`)
@@ -70,7 +64,6 @@ No description provided.
 |---|---|---|
 |`id`|undef||
 
-No description provided.
 ***
 > ### set_enter( id, enter )
 *Returns:* N/A (`undefined`)
@@ -79,7 +72,6 @@ No description provided.
 |`id`|undef||
 |`enter`|undef||
 
-No description provided.
 ***
 > ### set_leave( id, leave )
 *Returns:* N/A (`undefined`)
@@ -88,7 +80,6 @@ No description provided.
 |`id`|undef||
 |`leave`|undef||
 
-No description provided.
 ***
 > ### set_step( id, step )
 *Returns:* N/A (`undefined`)
@@ -97,7 +88,6 @@ No description provided.
 |`id`|undef||
 |`step`|undef||
 
-No description provided.
 ***
 > ### set_depth( id, depth )
 *Returns:* N/A (`undefined`)
@@ -106,7 +96,6 @@ No description provided.
 |`id`|undef||
 |`depth`|undef||
 
-No description provided.
 ***
 > ### sort()
 *Returns:* N/A (`undefined`)
@@ -114,7 +103,6 @@ No description provided.
 |---|---|---|
 |None|||
 
-No description provided.
 ***
 > ### remove( id )
 *Returns:* N/A (`undefined`)
@@ -122,7 +110,6 @@ No description provided.
 |---|---|---|
 |`id`|undef||
 
-No description provided.
 ***
 > ### add( id, depth, interface )
 *Returns:* N/A (`undefined`)
@@ -132,7 +119,6 @@ No description provided.
 |`depth`|undef||
 |`interface`|undef||
 
-No description provided.
 ***
 > ### set_dirty()
 *Returns:* N/A (`undefined`)
@@ -140,7 +126,6 @@ No description provided.
 |---|---|---|
 |None|||
 
-No description provided.
 ***
 > ### update( x, y )
 *Returns:* N/A (`undefined`)
@@ -149,15 +134,14 @@ No description provided.
 |`x`|undef||
 |`y`|undef||
 
-No description provided.
 ***
 > ### toString()
-*Returns:* N/A (`undefined`)
+*Returns:* string (`"string"`)
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-No description provided.
+Returns the structure as a string.
 ***
 ## Variables
 |Jump To|[`top`](#)|

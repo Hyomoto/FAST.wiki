@@ -1,6 +1,6 @@
-|Jump To|[`Go Back`]()|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
+|Jump To|[`Go Back`](https://github.com/Hyomoto/FASTv33/wiki/Data-Structures-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
->## DsList( )
+>## DsList()
 no description provided
 ```GML
 // no example provided
@@ -10,7 +10,7 @@ no description provided
 |---|---|---|
 
 ## Methods
-|Jump To|[`top`](#)|[add](#add)|[insert](#insert-value-index-)|[remove_value](#remove_value-value-)|[remove_index](#remove_index-index-)|[size](#size)|[empty](#empty)|[sort](#sort-ascending-)|[swap](#swap-sourceindex-targetindex-)|[find_value](#find_value-value-)|[find_index](#find_index-index-)|[destroy](#destroy)|[is](#is-datatype-)|[toArray](#toarray)|[toString](#tostring)|
+|Jump To|[`top`](#)|[add](#add)|[insert](#insert-value-index-)|[remove_value](#remove_value-value-)|[remove_index](#remove_index-index-)|[size](#size)|[empty](#empty)|[sort](#sort-ascending-)|[swap](#swap-sourceindex-targetindex-)|[find_value](#find_value-value-)|[find_index](#find_index-index-)|[destroy](#destroy)|[is](#is-type-)|[toArray](#toarray)|[toString](#tostring)|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 > ### add()
 *Returns:* N/A (`undefined`)
@@ -18,7 +18,6 @@ no description provided
 |---|---|---|
 |None|||
 
-No description provided.
 ***
 > ### insert( value, index )
 *Returns:* N/A (`undefined`)
@@ -27,7 +26,6 @@ No description provided.
 |`value`|undef||
 |`index`|undef||
 
-No description provided.
 ***
 > ### remove_value( value )
 *Returns:* N/A (`undefined`)
@@ -35,7 +33,6 @@ No description provided.
 |---|---|---|
 |`value`|undef||
 
-No description provided.
 ***
 > ### remove_index( index )
 *Returns:* N/A (`undefined`)
@@ -43,7 +40,6 @@ No description provided.
 |---|---|---|
 |`index`|undef||
 
-No description provided.
 ***
 > ### size()
 *Returns:* N/A (`undefined`)
@@ -51,7 +47,6 @@ No description provided.
 |---|---|---|
 |None|||
 
-No description provided.
 ***
 > ### empty()
 *Returns:* N/A (`undefined`)
@@ -59,7 +54,6 @@ No description provided.
 |---|---|---|
 |None|||
 
-No description provided.
 ***
 > ### sort( ascending )
 *Returns:* N/A (`undefined`)
@@ -67,7 +61,6 @@ No description provided.
 |---|---|---|
 |`ascending`|undef||
 
-No description provided.
 ***
 > ### swap( sourceindex, targetindex )
 *Returns:* N/A (`undefined`)
@@ -76,7 +69,6 @@ No description provided.
 |`sourceindex`|undef||
 |`targetindex`|undef||
 
-No description provided.
 ***
 > ### find_value( value )
 *Returns:* N/A (`undefined`)
@@ -84,7 +76,6 @@ No description provided.
 |---|---|---|
 |`value`|undef||
 
-No description provided.
 ***
 > ### find_index( index )
 *Returns:* N/A (`undefined`)
@@ -92,7 +83,6 @@ No description provided.
 |---|---|---|
 |`index`|undef||
 
-No description provided.
 ***
 > ### destroy()
 *Returns:* N/A (`undefined`)
@@ -100,31 +90,30 @@ No description provided.
 |---|---|---|
 |None|||
 
-No description provided.
 ***
-> ### is( datatype )
-*Returns:* N/A (`undefined`)
+> ### is( type )
+*Returns:* boolean (`true` or `false`)
 |Name|Type|Purpose|
 |---|---|---|
-|`datatype`|undef||
+|`type`|struct id|The structure type to compare this against.|
 
-No description provided.
+Returns `true` if the provided type is DsList.
 ***
 > ### toArray()
-*Returns:* N/A (`undefined`)
+*Returns:* array (`[values...]`)
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-No description provided.
+Returns the structure as a array.
 ***
 > ### toString()
-*Returns:* N/A (`undefined`)
+*Returns:* string (`"string"`)
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-No description provided.
+Returns the structure as a string.
 ***
 ## Variables
 |Jump To|[`top`](#)|

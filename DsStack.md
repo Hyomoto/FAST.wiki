@@ -1,6 +1,8 @@
-|Jump To|[`Go Back`]()|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
+|Jump To|[`Go Back`](https://github.com/Hyomoto/FASTv33/wiki/Data-Structures-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## DsStack( values... )
+*Implements:* [DsChain()](https://github.com/Hyomoto/FASTv33/wiki/DsChain)
+
 no description provided
 ```GML
 // no example provided
@@ -10,15 +12,14 @@ no description provided
 |---|---|---|
 |`values...`|undef||
 ## Methods
-|Jump To|[`top`](#)|[push](#push)|[top](#top)|[pop](#pop)|[is](#is-datatype-)|
+|Jump To|[`top`](#)|[push](#push-values...-)|[top](#top)|[pop](#pop)|[is](#is-type-)|
 |---|---|---|---|---|---|
-> ### push()
+> ### push( values... )
 *Returns:* N/A (`undefined`)
 |Name|Type|Purpose|
 |---|---|---|
 |`values...`|undef||
 
-No description provided.
 ***
 > ### top()
 *Returns:* N/A (`undefined`)
@@ -26,7 +27,6 @@ No description provided.
 |---|---|---|
 |None|||
 
-No description provided.
 ***
 > ### pop()
 *Returns:* N/A (`undefined`)
@@ -34,15 +34,14 @@ No description provided.
 |---|---|---|
 |None|||
 
-No description provided.
 ***
-> ### is( datatype )
-*Returns:* N/A (`undefined`)
+> ### is( type )
+*Returns:* boolean (`true` or `false`)
 |Name|Type|Purpose|
 |---|---|---|
-|`datatype`|undef||
+|`type`|struct id|The structure type to compare this against.|
 
-No description provided.
+Returns `true` if the provided type is DsStack.
 ***
 ## Variables
 |Jump To|[`top`](#)|

@@ -13,7 +13,7 @@ no description provided
 |`parameters`|undef||
 |`function`|undef||
 ## Methods
-|Jump To|[`top`](#)|[discard](#discard)|[is](#is-datatype-)|[toString](#tostring)|
+|Jump To|[`top`](#)|[discard](#discard)|[is](#is-type-)|[toString](#tostring)|
 |---|---|---|---|---|
 > ### discard()
 *Returns:* N/A (`undefined`)
@@ -21,23 +21,22 @@ no description provided
 |---|---|---|
 |None|||
 
-No description provided.
 ***
-> ### is( datatype )
-*Returns:* N/A (`undefined`)
+> ### is( type )
+*Returns:* boolean (`true` or `false`)
 |Name|Type|Purpose|
 |---|---|---|
-|`datatype`|undef||
+|`type`|struct id|The structure type to compare this against.|
 
-No description provided.
+Returns `true` if the provided type is FAST_Event.
 ***
 > ### toString()
-*Returns:* N/A (`undefined`)
+*Returns:* string (`"string"`)
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-No description provided.
+Returns the structure as a string.
 ***
 ## Variables
 |Jump To|[`top`](#)|

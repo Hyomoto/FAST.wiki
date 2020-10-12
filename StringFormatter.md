@@ -19,7 +19,6 @@ no description provided
 |---|---|---|
 |`string`|undef||
 
-No description provided.
 ***
 > ### format( input )
 *Returns:* N/A (`undefined`)
@@ -27,7 +26,6 @@ No description provided.
 |---|---|---|
 |`input`|undef||
 
-No description provided.
 ***
 > ### destroy()
 *Returns:* N/A (`undefined`)
@@ -35,7 +33,6 @@ No description provided.
 |---|---|---|
 |None|||
 
-No description provided.
 ***
 ## Variables
 |Jump To|[`top`](#)|

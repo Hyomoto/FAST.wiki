@@ -12,7 +12,7 @@ no description provided
 |`height`|undef||
 |`per_frame?`|undef||
 ## Methods
-|Jump To|[`top`](#)|[create](#create)|[resize](#resize-width-height-)|[update](#update-forced-)|[draw](#draw-x-y-)|[draw_part](#draw_part-l-t-w-h-x-y-)|[set](#set)|[per_frame](#per_frame-perframe-)|[refresh](#refresh)|[reset](#reset)|[free](#free)|[is](#is-datatype-)|
+|Jump To|[`top`](#)|[create](#create)|[resize](#resize-width-height-)|[update](#update-forced-)|[draw](#draw-x-y-)|[draw_part](#draw_part-l-t-w-h-x-y-)|[set](#set)|[per_frame](#per_frame-perframe-)|[refresh](#refresh)|[reset](#reset)|[free](#free)|[is](#is-type-)|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 > ### create()
 *Returns:* N/A (`undefined`)
@@ -20,7 +20,6 @@ no description provided
 |---|---|---|
 |None|||
 
-No description provided.
 ***
 > ### resize( width, height )
 *Returns:* N/A (`undefined`)
@@ -29,7 +28,6 @@ No description provided.
 |`width`|undef||
 |`height`|undef||
 
-No description provided.
 ***
 > ### update( forced )
 *Returns:* N/A (`undefined`)
@@ -37,7 +35,6 @@ No description provided.
 |---|---|---|
 |`forced`|undef||
 
-No description provided.
 ***
 > ### draw( x, y )
 *Returns:* N/A (`undefined`)
@@ -46,7 +43,6 @@ No description provided.
 |`x`|undef||
 |`y`|undef||
 
-No description provided.
 ***
 > ### draw_part( l, t, w, h, x, y )
 *Returns:* N/A (`undefined`)
@@ -59,7 +55,6 @@ No description provided.
 |`x`|undef||
 |`y`|undef||
 
-No description provided.
 ***
 > ### set()
 *Returns:* N/A (`undefined`)
@@ -67,7 +62,6 @@ No description provided.
 |---|---|---|
 |None|||
 
-No description provided.
 ***
 > ### per_frame( perframe )
 *Returns:* N/A (`undefined`)
@@ -75,7 +69,6 @@ No description provided.
 |---|---|---|
 |`perframe`|undef||
 
-No description provided.
 ***
 > ### refresh()
 *Returns:* N/A (`undefined`)
@@ -83,7 +76,6 @@ No description provided.
 |---|---|---|
 |None|||
 
-No description provided.
 ***
 > ### reset()
 *Returns:* N/A (`undefined`)
@@ -91,7 +83,6 @@ No description provided.
 |---|---|---|
 |None|||
 
-No description provided.
 ***
 > ### free()
 *Returns:* N/A (`undefined`)
@@ -99,15 +90,14 @@ No description provided.
 |---|---|---|
 |None|||
 
-No description provided.
 ***
-> ### is( datatype )
-*Returns:* N/A (`undefined`)
+> ### is( type )
+*Returns:* boolean (`true` or `false`)
 |Name|Type|Purpose|
 |---|---|---|
-|`datatype`|undef||
+|`type`|struct id|The structure type to compare this against.|
 
-No description provided.
+Returns `true` if the provided type is Surface.
 ***
 ## Variables
 |Jump To|[`top`](#)|

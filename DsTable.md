@@ -1,6 +1,6 @@
-|Jump To|[`Go Back`]()|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
+|Jump To|[`Go Back`](https://github.com/Hyomoto/FASTv33/wiki/Data-Structures-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
->## DsTable( )
+>## DsTable()
 no description provided
 ```GML
 // no example provided
@@ -10,7 +10,7 @@ no description provided
 |---|---|---|
 
 ## Methods
-|Jump To|[`top`](#)|[add](#add-key-value-)|[empty](#empty)|[size](#size)|[find_value_by_key](#find_value_by_key-key-)|[find_key_by_value](#find_key_by_value-value-)|[find_index_by_value](#find_index_by_value-value-)|[find_value_by_index](#find_value_by_index-index-)|[replace_by_key](#replace_by_key-key-value-)|[replace_by_index](#replace_by_index-index-value-)|[first_key](#first_key)|[next_key](#next_key-key-)|[remove_by_key](#remove_by_key-key-)|[remove_by_index](#remove_by_index-index-)|[is](#is-datatype-)|[toArray](#toarray)|[toString](#tostring)|[destroy](#destroy)|
+|Jump To|[`top`](#)|[add](#add-key-value-)|[empty](#empty)|[size](#size)|[find_value_by_key](#find_value_by_key-key-*undefined-)|[find_key_by_value](#find_key_by_value-value-)|[find_index_by_value](#find_index_by_value-value-)|[find_value_by_index](#find_value_by_index-index-)|[replace_by_key](#replace_by_key-key-value-)|[replace_by_index](#replace_by_index-index-value-)|[first_key](#first_key)|[next_key](#next_key-key-)|[remove_by_key](#remove_by_key-key-)|[remove_by_index](#remove_by_index-index-)|[is](#is-type-)|[toArray](#toarray)|[toString](#tostring)|[destroy](#destroy)|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 > ### add( key, value )
 *Returns:* N/A (`undefined`)
@@ -19,7 +19,6 @@ no description provided
 |`key`|undef||
 |`value`|undef||
 
-No description provided.
 ***
 > ### empty()
 *Returns:* N/A (`undefined`)
@@ -27,7 +26,6 @@ No description provided.
 |---|---|---|
 |None|||
 
-No description provided.
 ***
 > ### size()
 *Returns:* N/A (`undefined`)
@@ -35,16 +33,14 @@ No description provided.
 |---|---|---|
 |None|||
 
-No description provided.
 ***
-> ### find_value_by_key( key )
+> ### find_value_by_key( key, *undefined )
 *Returns:* N/A (`undefined`)
 |Name|Type|Purpose|
 |---|---|---|
 |`key`|undef||
 |`*undefined`|undef||
 
-No description provided.
 ***
 > ### find_key_by_value( value )
 *Returns:* N/A (`undefined`)
@@ -52,7 +48,6 @@ No description provided.
 |---|---|---|
 |`value`|undef||
 
-No description provided.
 ***
 > ### find_index_by_value( value )
 *Returns:* N/A (`undefined`)
@@ -60,7 +55,6 @@ No description provided.
 |---|---|---|
 |`value`|undef||
 
-No description provided.
 ***
 > ### find_value_by_index( index )
 *Returns:* N/A (`undefined`)
@@ -68,7 +62,6 @@ No description provided.
 |---|---|---|
 |`index`|undef||
 
-No description provided.
 ***
 > ### replace_by_key( key, value )
 *Returns:* N/A (`undefined`)
@@ -77,7 +70,6 @@ No description provided.
 |`key`|undef||
 |`value`|undef||
 
-No description provided.
 ***
 > ### replace_by_index( index, value )
 *Returns:* N/A (`undefined`)
@@ -86,7 +78,6 @@ No description provided.
 |`index`|undef||
 |`value`|undef||
 
-No description provided.
 ***
 > ### first_key()
 *Returns:* N/A (`undefined`)
@@ -94,7 +85,6 @@ No description provided.
 |---|---|---|
 |None|||
 
-No description provided.
 ***
 > ### next_key( key )
 *Returns:* N/A (`undefined`)
@@ -102,7 +92,6 @@ No description provided.
 |---|---|---|
 |`key`|undef||
 
-No description provided.
 ***
 > ### remove_by_key( key )
 *Returns:* N/A (`undefined`)
@@ -110,7 +99,6 @@ No description provided.
 |---|---|---|
 |`key`|undef||
 
-No description provided.
 ***
 > ### remove_by_index( index )
 *Returns:* N/A (`undefined`)
@@ -118,31 +106,30 @@ No description provided.
 |---|---|---|
 |`index`|undef||
 
-No description provided.
 ***
-> ### is( datatype )
-*Returns:* N/A (`undefined`)
+> ### is( type )
+*Returns:* boolean (`true` or `false`)
 |Name|Type|Purpose|
 |---|---|---|
-|`datatype`|undef||
+|`type`|struct id|The structure type to compare this against.|
 
-No description provided.
+Returns `true` if the provided type is DsTable.
 ***
 > ### toArray()
-*Returns:* N/A (`undefined`)
+*Returns:* array (`[values...]`)
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-No description provided.
+Returns the structure as a array.
 ***
 > ### toString()
-*Returns:* N/A (`undefined`)
+*Returns:* string (`"string"`)
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-No description provided.
+Returns the structure as a string.
 ***
 > ### destroy()
 *Returns:* N/A (`undefined`)
@@ -150,7 +137,6 @@ No description provided.
 |---|---|---|
 |None|||
 
-No description provided.
 ***
 ## Variables
 |Jump To|[`top`](#)|

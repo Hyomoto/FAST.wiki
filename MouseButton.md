@@ -1,6 +1,8 @@
 |Jump To|[`Go Back`]()|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## MouseButton( constant )
+*Implements:* [GenericInput()](https://github.com/Hyomoto/FASTv33/wiki/GenericInput)
+
 no description provided
 ```GML
 // no example provided
@@ -18,7 +20,6 @@ no description provided
 |---|---|---|
 |None|||
 
-No description provided.
 ***
 ## Variables
 |Jump To|[`top`](#)|

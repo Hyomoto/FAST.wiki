@@ -1,6 +1,8 @@
 |Jump To|[`Go Back`]()|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## FileBinary( filename, *read_only, *new? )
+*Implements:* [File()](https://github.com/Hyomoto/FASTv33/wiki/File)
+
 no description provided
 ```GML
 // no example provided
@@ -20,7 +22,6 @@ no description provided
 |---|---|---|
 |`key`|undef||
 
-No description provided.
 ***
 > ### type_by_value( value )
 *Returns:* N/A (`undefined`)
@@ -28,7 +29,6 @@ No description provided.
 |---|---|---|
 |`value`|undef||
 
-No description provided.
 ***
 > ### save()
 *Returns:* N/A (`undefined`)
@@ -36,7 +36,6 @@ No description provided.
 |---|---|---|
 |None|||
 
-No description provided.
 ***
 ## Variables
 |Jump To|[`top`](#)|

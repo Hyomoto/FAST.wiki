@@ -1,6 +1,8 @@
-|Jump To|[`Go Back`]()|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
+|Jump To|[`Go Back`](https://github.com/Hyomoto/FASTv33/wiki/Data-Structures-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## DsQueue( values... )
+*Implements:* [DsChain()](https://github.com/Hyomoto/FASTv33/wiki/DsChain)
+
 no description provided
 ```GML
 // no example provided
@@ -10,7 +12,7 @@ no description provided
 |---|---|---|
 |`values...`|undef||
 ## Methods
-|Jump To|[`top`](#)|[enqueue_at_head](#enqueue_at_head)|[enqueue](#enqueue)|[dequeue](#dequeue)|[head](#head)|[tail](#tail)|[clear](#clear)|[is](#is-datatype-)|
+|Jump To|[`top`](#)|[enqueue_at_head](#enqueue_at_head)|[enqueue](#enqueue)|[dequeue](#dequeue)|[head](#head)|[tail](#tail)|[clear](#clear)|[is](#is-type-)|
 |---|---|---|---|---|---|---|---|---|
 > ### enqueue_at_head()
 *Returns:* N/A (`undefined`)
@@ -18,7 +20,6 @@ no description provided
 |---|---|---|
 |None|||
 
-No description provided.
 ***
 > ### enqueue()
 *Returns:* N/A (`undefined`)
@@ -26,7 +27,6 @@ No description provided.
 |---|---|---|
 |None|||
 
-No description provided.
 ***
 > ### dequeue()
 *Returns:* N/A (`undefined`)
@@ -34,7 +34,6 @@ No description provided.
 |---|---|---|
 |None|||
 
-No description provided.
 ***
 > ### head()
 *Returns:* N/A (`undefined`)
@@ -42,7 +41,6 @@ No description provided.
 |---|---|---|
 |None|||
 
-No description provided.
 ***
 > ### tail()
 *Returns:* N/A (`undefined`)
@@ -50,7 +48,6 @@ No description provided.
 |---|---|---|
 |None|||
 
-No description provided.
 ***
 > ### clear()
 *Returns:* N/A (`undefined`)
@@ -58,15 +55,14 @@ No description provided.
 |---|---|---|
 |None|||
 
-No description provided.
 ***
-> ### is( datatype )
-*Returns:* N/A (`undefined`)
+> ### is( type )
+*Returns:* boolean (`true` or `false`)
 |Name|Type|Purpose|
 |---|---|---|
-|`datatype`|undef||
+|`type`|struct id|The structure type to compare this against.|
 
-No description provided.
+Returns `true` if the provided type is DsQueue.
 ***
 ## Variables
 |Jump To|[`top`](#)|

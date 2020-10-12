@@ -1,6 +1,6 @@
-|Jump To|[`Go Back`]()|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
+|Jump To|[`Go Back`](https://github.com/Hyomoto/FASTv33/wiki/Data-Structures-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
->## DsMap( )
+>## DsMap()
 no description provided
 ```GML
 // no example provided
@@ -10,7 +10,7 @@ no description provided
 |---|---|---|
 
 ## Methods
-|Jump To|[`top`](#)|[add](#add-key-value-)|[empty](#empty)|[size](#size)|[find](#find-key-)|[replace](#replace-key-value-)|[first](#first)|[next](#next-key-)|[remove](#remove-key-)|[destroy](#destroy)|[read](#read-string-)|[is](#is-datatype-)|[toString](#tostring)|
+|Jump To|[`top`](#)|[add](#add-key-value-)|[empty](#empty)|[size](#size)|[find](#find-key-)|[replace](#replace-key-value-)|[first](#first)|[next](#next-key-)|[remove](#remove-key-)|[destroy](#destroy)|[read](#read-string-)|[is](#is-type-)|[toString](#tostring)|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 > ### add( key, value )
 *Returns:* N/A (`undefined`)
@@ -19,7 +19,6 @@ no description provided
 |`key`|undef||
 |`value`|undef||
 
-No description provided.
 ***
 > ### empty()
 *Returns:* N/A (`undefined`)
@@ -27,7 +26,6 @@ No description provided.
 |---|---|---|
 |None|||
 
-No description provided.
 ***
 > ### size()
 *Returns:* N/A (`undefined`)
@@ -35,7 +33,6 @@ No description provided.
 |---|---|---|
 |None|||
 
-No description provided.
 ***
 > ### find( key )
 *Returns:* N/A (`undefined`)
@@ -43,7 +40,6 @@ No description provided.
 |---|---|---|
 |`key`|undef||
 
-No description provided.
 ***
 > ### replace( key, value )
 *Returns:* N/A (`undefined`)
@@ -52,7 +48,6 @@ No description provided.
 |`key`|undef||
 |`value`|undef||
 
-No description provided.
 ***
 > ### first()
 *Returns:* N/A (`undefined`)
@@ -60,7 +55,6 @@ No description provided.
 |---|---|---|
 |None|||
 
-No description provided.
 ***
 > ### next( key )
 *Returns:* N/A (`undefined`)
@@ -68,7 +62,6 @@ No description provided.
 |---|---|---|
 |`key`|undef||
 
-No description provided.
 ***
 > ### remove( key )
 *Returns:* N/A (`undefined`)
@@ -76,7 +69,6 @@ No description provided.
 |---|---|---|
 |`key`|undef||
 
-No description provided.
 ***
 > ### destroy()
 *Returns:* N/A (`undefined`)
@@ -84,7 +76,6 @@ No description provided.
 |---|---|---|
 |None|||
 
-No description provided.
 ***
 > ### read( string )
 *Returns:* N/A (`undefined`)
@@ -92,23 +83,22 @@ No description provided.
 |---|---|---|
 |`string`|undef||
 
-No description provided.
 ***
-> ### is( datatype )
-*Returns:* N/A (`undefined`)
+> ### is( type )
+*Returns:* boolean (`true` or `false`)
 |Name|Type|Purpose|
 |---|---|---|
-|`datatype`|undef||
+|`type`|struct id|The structure type to compare this against.|
 
-No description provided.
+Returns `true` if the provided type is DsMap.
 ***
 > ### toString()
-*Returns:* N/A (`undefined`)
+*Returns:* string (`"string"`)
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-No description provided.
+Returns the structure as a string.
 ***
 ## Variables
 |Jump To|[`top`](#)|

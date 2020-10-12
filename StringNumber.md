@@ -1,6 +1,8 @@
 |Jump To|[`Go Back`]()|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## StringNumber( value, format )
+*Implements:* [String()](https://github.com/Hyomoto/FASTv33/wiki/String)
+
 no description provided
 ```GML
 // no example provided
@@ -19,7 +21,6 @@ no description provided
 |---|---|---|
 |`string`|undef||
 
-No description provided.
 ***
 ## Variables
 |Jump To|[`top`](#)|

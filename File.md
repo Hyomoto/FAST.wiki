@@ -1,6 +1,8 @@
 |Jump To|[`Go Back`]()|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## File( *read_only )
+*Implements:* [GenericOutput()](https://github.com/Hyomoto/FASTv33/wiki/GenericOutput)
+
 no description provided
 ```GML
 var _file = new File();
@@ -12,7 +14,7 @@ _file.write( "Hello World!" );
 |---|---|---|
 |`*read_only`|undef||
 ## Methods
-|Jump To|[`top`](#)|[reset](#reset)|[size](#size)|[exists](#exists)|[read](#read)|[peek](#peek-index-)|[poke](#poke-index-value-)|[write](#write-value-)|[remaining](#remaining)|[eof](#eof)|[save](#save)|[close](#close)|[discard](#discard)|[clear](#clear)|[is](#is-datatype-)|[toArray](#toarray)|[toString](#tostring)|
+|Jump To|[`top`](#)|[reset](#reset)|[size](#size)|[exists](#exists)|[read](#read)|[peek](#peek-index-)|[poke](#poke-index-value-)|[write](#write-value-)|[remaining](#remaining)|[eof](#eof)|[save](#save)|[close](#close)|[discard](#discard)|[clear](#clear)|[is](#is-type-)|[toArray](#toarray)|[toString](#tostring)|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 > ### reset()
 *Returns:* N/A (`undefined`)
@@ -20,7 +22,6 @@ _file.write( "Hello World!" );
 |---|---|---|
 |None|||
 
-No description provided.
 ***
 > ### size()
 *Returns:* N/A (`undefined`)
@@ -28,7 +29,6 @@ No description provided.
 |---|---|---|
 |None|||
 
-No description provided.
 ***
 > ### exists()
 *Returns:* N/A (`undefined`)
@@ -36,7 +36,6 @@ No description provided.
 |---|---|---|
 |None|||
 
-No description provided.
 ***
 > ### read()
 *Returns:* N/A (`undefined`)
@@ -44,7 +43,6 @@ No description provided.
 |---|---|---|
 |None|||
 
-No description provided.
 ***
 > ### peek( index )
 *Returns:* N/A (`undefined`)
@@ -52,7 +50,6 @@ No description provided.
 |---|---|---|
 |`index`|undef||
 
-No description provided.
 ***
 > ### poke( index, value )
 *Returns:* N/A (`undefined`)
@@ -61,7 +58,6 @@ No description provided.
 |`index`|undef||
 |`value`|undef||
 
-No description provided.
 ***
 > ### write( value )
 *Returns:* N/A (`undefined`)
@@ -69,7 +65,6 @@ No description provided.
 |---|---|---|
 |`value`|undef||
 
-No description provided.
 ***
 > ### remaining()
 *Returns:* N/A (`undefined`)
@@ -77,7 +72,6 @@ No description provided.
 |---|---|---|
 |None|||
 
-No description provided.
 ***
 > ### eof()
 *Returns:* N/A (`undefined`)
@@ -85,7 +79,6 @@ No description provided.
 |---|---|---|
 |None|||
 
-No description provided.
 ***
 > ### save()
 *Returns:* N/A (`undefined`)
@@ -93,7 +86,6 @@ No description provided.
 |---|---|---|
 |None|||
 
-No description provided.
 ***
 > ### close()
 *Returns:* N/A (`undefined`)
@@ -101,7 +93,6 @@ No description provided.
 |---|---|---|
 |None|||
 
-No description provided.
 ***
 > ### discard()
 *Returns:* N/A (`undefined`)
@@ -109,7 +100,6 @@ No description provided.
 |---|---|---|
 |None|||
 
-No description provided.
 ***
 > ### clear()
 *Returns:* N/A (`undefined`)
@@ -117,31 +107,30 @@ No description provided.
 |---|---|---|
 |None|||
 
-No description provided.
 ***
-> ### is( datatype )
-*Returns:* N/A (`undefined`)
+> ### is( type )
+*Returns:* boolean (`true` or `false`)
 |Name|Type|Purpose|
 |---|---|---|
-|`datatype`|undef||
+|`type`|struct id|The structure type to compare this against.|
 
-No description provided.
+Returns `true` if the provided type is File.
 ***
 > ### toArray()
-*Returns:* N/A (`undefined`)
+*Returns:* array (`[values...]`)
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-No description provided.
+Returns the structure as a array.
 ***
 > ### toString()
-*Returns:* N/A (`undefined`)
+*Returns:* string (`"string"`)
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-No description provided.
+Returns the structure as a string.
 ***
 ## Variables
 |Jump To|[`top`](#)|

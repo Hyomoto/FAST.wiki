@@ -1,6 +1,6 @@
 |Jump To|[`Go Back`]()|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
->## Gamepad( )
+>## Gamepad()
 no description provided
 ```GML
 // no example provided
@@ -19,7 +19,6 @@ no description provided
 |`constant`|undef||
 |`gamepad`|undef|) constructo|
 
-No description provided.
 ***
 > ### inputAxis( axish, axisv, gamepad ) constructo)
 *Returns:* N/A (`undefined`)
@@ -29,7 +28,6 @@ No description provided.
 |`axisv`|undef||
 |`gamepad`|undef|) constructo|
 
-No description provided.
 ***
 > ### set_deadzone( amount )
 *Returns:* N/A (`undefined`)
@@ -37,7 +35,6 @@ No description provided.
 |---|---|---|
 |`amount`|undef||
 
-No description provided.
 ***
 ## Variables
 |Jump To|[`top`](#)|

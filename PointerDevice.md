@@ -1,6 +1,8 @@
 |Jump To|[`Go Back`]()|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
->## PointerDevice( )
+>## PointerDevice()
+*Implements:* [InputDevice()](https://github.com/Hyomoto/FASTv33/wiki/InputDevice)
+
 no description provided
 ```GML
 // no example provided
@@ -18,7 +20,6 @@ no description provided
 |---|---|---|
 |None|||
 
-No description provided.
 ***
 > ### get_y()
 *Returns:* N/A (`undefined`)
@@ -26,15 +27,14 @@ No description provided.
 |---|---|---|
 |None|||
 
-No description provided.
 ***
 > ### toString()
-*Returns:* N/A (`undefined`)
+*Returns:* string (`"string"`)
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-No description provided.
+Returns the structure as a string.
 ***
 ## Variables
 |Jump To|[`top`](#)|

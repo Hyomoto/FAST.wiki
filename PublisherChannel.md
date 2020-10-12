@@ -1,6 +1,8 @@
 |Jump To|[`Go Back`]()|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
->## PublisherChannel( )
+>## PublisherChannel()
+*Implements:* [DsLinkedList()](https://github.com/Hyomoto/FASTv33/wiki/DsLinkedList)
+
 no description provided
 ```GML
 // no example provided
@@ -10,7 +12,7 @@ no description provided
 |---|---|---|
 
 ## Methods
-|Jump To|[`top`](#)|[notify](#notify-message-)|[is](#is-datatype-)|
+|Jump To|[`top`](#)|[notify](#notify-message-)|[is](#is-type-)|
 |---|---|---|---|
 > ### notify( message )
 *Returns:* N/A (`undefined`)
@@ -18,15 +20,14 @@ no description provided
 |---|---|---|
 |`message`|undef||
 
-No description provided.
 ***
-> ### is( datatype )
-*Returns:* N/A (`undefined`)
+> ### is( type )
+*Returns:* boolean (`true` or `false`)
 |Name|Type|Purpose|
 |---|---|---|
-|`datatype`|undef||
+|`type`|struct id|The structure type to compare this against.|
 
-No description provided.
+Returns `true` if the provided type is PublisherChannel.
 ***
 ## Variables
 |Jump To|[`top`](#)|

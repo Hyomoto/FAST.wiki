@@ -1,6 +1,8 @@
-|Jump To|[`Go Back`]()|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
+|Jump To|[`Go Back`](https://github.com/Hyomoto/FASTv33/wiki/Data-Structures-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
->## DsWalkable( )
+>## DsWalkable()
+*Implements:* [DsLinkedList()](https://github.com/Hyomoto/FASTv33/wiki/DsLinkedList)
+
 no description provided
 ```GML
 // no example provided
@@ -10,7 +12,7 @@ no description provided
 |---|---|---|
 
 ## Methods
-|Jump To|[`top`](#)|[clear](#clear)|[start](#start-at-)|[has_next](#has_next)|[remaining](#remaining)|[next](#next)|[peek](#peek)|[poke](#poke-value-)|[is](#is-datatype-)|
+|Jump To|[`top`](#)|[clear](#clear)|[start](#start-at-)|[has_next](#has_next)|[remaining](#remaining)|[next](#next)|[peek](#peek)|[poke](#poke-value-)|[is](#is-type-)|
 |---|---|---|---|---|---|---|---|---|---|
 > ### clear()
 *Returns:* N/A (`undefined`)
@@ -18,7 +20,6 @@ no description provided
 |---|---|---|
 |None|||
 
-No description provided.
 ***
 > ### start( at )
 *Returns:* N/A (`undefined`)
@@ -26,7 +27,6 @@ No description provided.
 |---|---|---|
 |`at`|undef||
 
-No description provided.
 ***
 > ### has_next()
 *Returns:* N/A (`undefined`)
@@ -34,7 +34,6 @@ No description provided.
 |---|---|---|
 |None|||
 
-No description provided.
 ***
 > ### remaining()
 *Returns:* N/A (`undefined`)
@@ -42,7 +41,6 @@ No description provided.
 |---|---|---|
 |None|||
 
-No description provided.
 ***
 > ### next()
 *Returns:* N/A (`undefined`)
@@ -50,7 +48,6 @@ No description provided.
 |---|---|---|
 |None|||
 
-No description provided.
 ***
 > ### peek()
 *Returns:* N/A (`undefined`)
@@ -58,7 +55,6 @@ No description provided.
 |---|---|---|
 |None|||
 
-No description provided.
 ***
 > ### poke( value )
 *Returns:* N/A (`undefined`)
@@ -66,15 +62,14 @@ No description provided.
 |---|---|---|
 |`value`|undef||
 
-No description provided.
 ***
-> ### is( datatype )
-*Returns:* N/A (`undefined`)
+> ### is( type )
+*Returns:* boolean (`true` or `false`)
 |Name|Type|Purpose|
 |---|---|---|
-|`datatype`|undef||
+|`type`|struct id|The structure type to compare this against.|
 
-No description provided.
+Returns `true` if the provided type is DsWalkable.
 ***
 ## Variables
 |Jump To|[`top`](#)|

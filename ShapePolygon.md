@@ -1,6 +1,8 @@
 |Jump To|[`Go Back`]()|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## ShapePolygon( x0, y0 )
+*Implements:* [Shape()](https://github.com/Hyomoto/FASTv33/wiki/Shape)
+
 no description provided
 ```GML
 // no example provided
@@ -19,7 +21,6 @@ no description provided
 |---|---|---|
 |`int`|undef||
 
-No description provided.
 ***
 > ### inside( x0, y0 )
 *Returns:* N/A (`undefined`)
@@ -28,7 +29,6 @@ No description provided.
 |`x0`|undef||
 |`y0`|undef||
 
-No description provided.
 ***
 > ### draw( x, y, outline )
 *Returns:* N/A (`undefined`)
@@ -38,7 +38,6 @@ No description provided.
 |`y`|undef||
 |`outline`|undef||
 
-No description provided.
 ***
 ## Variables
 |Jump To|[`top`](#)|

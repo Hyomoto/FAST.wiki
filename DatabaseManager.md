@@ -1,6 +1,6 @@
 |Jump To|[`Go Back`]()|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
->## DatabaseManager( )
+>## DatabaseManager()
 no description provided
 ```GML
 // no example provided
@@ -18,7 +18,6 @@ no description provided
 |---|---|---|
 |`)`|undef|constructo|
 
-No description provided.
 ***
 ## Variables
 |Jump To|[`top`](#)|

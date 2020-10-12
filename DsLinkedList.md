@@ -1,6 +1,8 @@
-|Jump To|[`Go Back`]()|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
+|Jump To|[`Go Back`](https://github.com/Hyomoto/FASTv33/wiki/Data-Structures-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## DsLinkedList( values... )
+*Implements:* [DsChain()](https://github.com/Hyomoto/FASTv33/wiki/DsChain)
+
 no description provided
 ```GML
 // no example provided
@@ -10,7 +12,7 @@ no description provided
 |---|---|---|
 |`values...`|undef||
 ## Methods
-|Jump To|[`top`](#)|[remove](#remove-link-)|[first](#first)|[has_next](#has_next-last-)|[next](#next-last-)|[find](#find-value-)|[add](#add-value-)|[is](#is-datatype-)|[clear](#clear)|
+|Jump To|[`top`](#)|[remove](#remove-link-)|[first](#first)|[has_next](#has_next-last-)|[next](#next-last-)|[find](#find-value-)|[add](#add-value-)|[is](#is-type-)|[clear](#clear)|
 |---|---|---|---|---|---|---|---|---|---|
 > ### remove( link )
 *Returns:* N/A (`undefined`)
@@ -18,7 +20,6 @@ no description provided
 |---|---|---|
 |`link`|undef||
 
-No description provided.
 ***
 > ### first()
 *Returns:* N/A (`undefined`)
@@ -26,7 +27,6 @@ No description provided.
 |---|---|---|
 |None|||
 
-No description provided.
 ***
 > ### has_next( last )
 *Returns:* N/A (`undefined`)
@@ -34,7 +34,6 @@ No description provided.
 |---|---|---|
 |`last`|undef||
 
-No description provided.
 ***
 > ### next( last )
 *Returns:* N/A (`undefined`)
@@ -42,7 +41,6 @@ No description provided.
 |---|---|---|
 |`last`|undef||
 
-No description provided.
 ***
 > ### find( value )
 *Returns:* N/A (`undefined`)
@@ -50,7 +48,6 @@ No description provided.
 |---|---|---|
 |`value`|undef||
 
-No description provided.
 ***
 > ### add( value )
 *Returns:* N/A (`undefined`)
@@ -58,15 +55,14 @@ No description provided.
 |---|---|---|
 |`value`|undef||
 
-No description provided.
 ***
-> ### is( datatype )
-*Returns:* N/A (`undefined`)
+> ### is( type )
+*Returns:* boolean (`true` or `false`)
 |Name|Type|Purpose|
 |---|---|---|
-|`datatype`|undef||
+|`type`|struct id|The structure type to compare this against.|
 
-No description provided.
+Returns `true` if the provided type is DsLinkedList.
 ***
 > ### clear()
 *Returns:* N/A (`undefined`)
@@ -74,7 +70,6 @@ No description provided.
 |---|---|---|
 |None|||
 
-No description provided.
 ***
 ## Variables
 |Jump To|[`top`](#)|

@@ -10,7 +10,7 @@ no description provided
 |---|---|---|
 |`*string`|undef||
 ## Methods
-|Jump To|[`top`](#)|[parse](#parse-string-)|[clear](#clear)|[reset](#reset)|[has_next](#has_next)|[peek](#peek)|[next](#next)|[next_line](#next_line)|[toArray](#toarray)|[toString](#tostring)|[is](#is-datatype-)|
+|Jump To|[`top`](#)|[parse](#parse-string-)|[clear](#clear)|[reset](#reset)|[has_next](#has_next)|[peek](#peek)|[next](#next)|[next_line](#next_line)|[toArray](#toarray)|[toString](#tostring)|[is](#is-type-)|
 |---|---|---|---|---|---|---|---|---|---|---|---|
 > ### parse( string )
 *Returns:* N/A (`undefined`)
@@ -18,7 +18,6 @@ no description provided
 |---|---|---|
 |`string`|undef||
 
-No description provided.
 ***
 > ### clear()
 *Returns:* N/A (`undefined`)
@@ -26,7 +25,6 @@ No description provided.
 |---|---|---|
 |None|||
 
-No description provided.
 ***
 > ### reset()
 *Returns:* N/A (`undefined`)
@@ -34,7 +32,6 @@ No description provided.
 |---|---|---|
 |None|||
 
-No description provided.
 ***
 > ### has_next()
 *Returns:* N/A (`undefined`)
@@ -42,7 +39,6 @@ No description provided.
 |---|---|---|
 |None|||
 
-No description provided.
 ***
 > ### peek()
 *Returns:* N/A (`undefined`)
@@ -50,7 +46,6 @@ No description provided.
 |---|---|---|
 |None|||
 
-No description provided.
 ***
 > ### next()
 *Returns:* N/A (`undefined`)
@@ -58,7 +53,6 @@ No description provided.
 |---|---|---|
 |None|||
 
-No description provided.
 ***
 > ### next_line()
 *Returns:* N/A (`undefined`)
@@ -66,31 +60,30 @@ No description provided.
 |---|---|---|
 |None|||
 
-No description provided.
 ***
 > ### toArray()
-*Returns:* N/A (`undefined`)
+*Returns:* array (`[values...]`)
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-No description provided.
+Returns the structure as a array.
 ***
 > ### toString()
-*Returns:* N/A (`undefined`)
+*Returns:* string (`"string"`)
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-No description provided.
+Returns the structure as a string.
 ***
-> ### is( datatype )
-*Returns:* N/A (`undefined`)
+> ### is( type )
+*Returns:* boolean (`true` or `false`)
 |Name|Type|Purpose|
 |---|---|---|
-|`datatype`|undef||
+|`type`|struct id|The structure type to compare this against.|
 
-No description provided.
+Returns `true` if the provided type is Parser.
 ***
 ## Variables
 |Jump To|[`top`](#)|
