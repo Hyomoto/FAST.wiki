@@ -10,7 +10,7 @@ Dependencies: [Core](https://github.com/Hyomoto/FASTv33/wiki/Core-(3.3)), Loggin
 * [Events](#events)
 * [Parser](#parser)
 * [Functions](#functions)
-* [Components](#Gamepad-Index)
+* [Index](https://github.com/Hyomoto/FASTv33/wiki/Gamepad-Index)
 ## Macros
 >**#GAMEPAD_MAXIMUM_VIRTUAL_PORTS**
 
