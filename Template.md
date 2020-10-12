@@ -13,7 +13,7 @@ example
 ## Methods
 |Jump To|[`top`](#Top)|
 |---|---|
-|Jump To|[`top`](#Top)|[toArray](#toarray)|[toString](#toString)|[is](#is)|
+|Jump To|[`top`](#Top)|[toArray](#toarray)|[toString](#toString)|[is](#is-type-)|
 |---|---|---|---|---|
 >### method()
 *Returns:* N/A (`undefined`)
