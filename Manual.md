@@ -1,4 +1,9 @@
-FAST is a lightweight tool-oriented library designed to augment GameMaker's built-in feature set by simplifying common uses and filling in some notable omissions.  It is designed to work with GML, not replace it, and integrates itself with common GM constants, events and features wherever possible.  It only does as much as you need, and simplifies what you do.
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/6281477/95686658-37f5f800-0bcd-11eb-8e7d-c13d56c3e081.png" align="center">
+</p>
+
+Welcome to the Flexible Assistant Toolkit (FAST) user manual! This document is divided into nine sections covering each of the modules available in FAST. 
+Each section includes a brief overview, descriptions of each structure or function and examples. The manual exposes the inner workings of every piece of FAST to help you get the most out of it, but users should find it very easy to use even if you only glance over the documentation!
 ## Contents
 * [Core](https://github.com/Hyomoto/FASTv33/wiki/Core-(3.3))
 * [Database](https://github.com/Hyomoto/FASTv33/wiki/Database-(3.3))
