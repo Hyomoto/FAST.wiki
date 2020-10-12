@@ -1,4 +1,6 @@
-FAST currently consists of nine modules, each with a specific emphasis.
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/6281477/95686661-37f5f800-0bcd-11eb-9c9c-9f19b9382df4.png" align="center">
+</p>
 
 ## Core
 The basic module for all FAST functionality is Core. It serves to extend GML and provides a simple event framework, functions designed to fill in notable function omissions (such as string_explode), a text parser and string formatter, a slew of wrappers for native data structures, and garbage-collected data structure replacements. All other modules rely on Core, and thus it is the only module required to use FAST.
