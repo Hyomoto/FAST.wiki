@@ -1,30 +1,29 @@
+|Jump To|[`back`](https://github.com/Hyomoto/FASTv33/wiki/Manual)|
+|---|---|
+## Module Overview
 FAST provides a general purpose logging system to handle outputs based on the current ERROR_LEVEL. Implements the Logger constructor which can write to anything that implements the GenericOutput interface.
 
 Dependencies: [Core](https://github.com/Hyomoto/FASTv33/wiki/Core-(3.3))
 
-## Structures
-### Logger( name, length, output... )
-* name - the name of this Logger, will be appended to the output
-* length - the maximum characters that should be written per line
-* output... - a GenericOutput to write to.
-```GML
-logger = new Logger( "Debug", FAST_LOGGER_DEFAULT_LENGTH, System, new FileText( "logs/debug.txt" ) );
-```
-The Logger constructor creates a new logging interface that pushes inputs into the given outputs. Additionally, it will attempt to close any those outputs when the program ends, ie: writing loose entries to files. Name is prepended to when the Logger is written to, for disinguishing between different outputs. Length will wrap the string at-or-near the given length. You may include as many outputs as desired, and anything that implements the GenericOutput interface will work. This includes System, which will write to the output, or FileText, which will write to an external file.
-#### Methods
-* write( string ) - Writes the string to the log.
-* close() - Closes the log and removes it from the system.
-* clear() - Clears the connected outputs.  Has no effect on System.
-## Functions
-* log_debug( id, event, value... )
+## Contents
+* [Index](https://github.com/Hyomoto/FASTv33/wiki/Logging-Index)
 
-When the ERROR_LEVEL is >= ERROR_DEBUG, will write the id (use undefined if called from a source that does not have an id), along with the event, and finally any additional text to System.
-* log_notify( id, event, value... )
+## Macros
+>**DEBUGGER_ENABLE**
 
-When the ERROR_LEVEL is >= ERROR_NOTIFY, will write the id (use undefined if called from a source that does not have an id), along with the event, and finally any additional text to System.
-* log_nonfatal( id, event, value... )
+Default: `false`, when set to `true`, this will enable debugging features in various modules, such as instantiating additional Loggers.
+>**ERROR_LEVEL**
 
-When the ERROR_LEVEL is >= ERROR_NONFATAL, will write the id (use undefined if called from a source that does not have an id), along with the event, and finally any additional text to System and "log/nonfatal.txt"
-* log_critical( id, event, value... )
+Default: 4, used by Logger to determine whether or not a log command can be ignored. When set to 4, all log commands are processed. At 3, all debug messages are suppresed. 2 will suppress notify messages as well. 1 only shows critical messages. Setting this to 0 will effectively disable the built-in log commands.
+>**ERROR_CRITICAL**
 
-When the ERROR_LEVEL is >= ERROR_CRITICAL, will write the id (use undefined if called from a source that does not have an id), along with the event, and finally any additional text to System and "log/critical.txt"
+Default: 1, the error level of critical messages.
+>**ERROR_NONFATAL**
+
+Default: 2, the error level of nonfatal messages.
+>**ERROR_NOTIFY**
+
+Default: 3, the error level of notify messages.
+>**ERROR_DEBUG**
+
+Default: 4, the error level of debug messages.
