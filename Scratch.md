@@ -11,70 +11,70 @@ var _vec2 = new Vec2( 32, 20 );
 |x|real|The x position in this vector|
 |y|real|The y position in this vector|
 ## Methods
-|Jump To|[`top`](#)|[set](#set-x-y-)|[add](#add-vec-)|[subtract](#subtract-vec-)|[multiply](#multiply-vec-)|[divide](#divide-vec-)|[dot](#dot-vec-)|[toArray](#toarray)|[toString](#tostring)|[is](#is-datatype-)|
+|Jump To|[`top`](#)|[set](#set-x-y-)|[add](#add-vec2-)|[subtract](#subtract-vec2-)|[multiply](#multiply-vec2-)|[divide](#divide-vec2-)|[dot](#dot-vec2-)|[toArray](#toarray)|[toString](#tostring)|[is](#is-datatype-)|
 |---|---|---|---|---|---|---|---|---|---|---|
 ### set( x, y )
 *Returns:* N/A (`undefined`)
 |Name|Type|Purpose|
 |---|---|---|
-|x|undef||
-|y|undef||
+|x|real|The x position to set this vector|
+|y|real|The y position to set this vector|
 
-Description.
+Used to set both the x and y coordinates in this vector with a single method.
 ***
-### add( vec )
+### add( Vec2 )
 *Returns:* N/A (`undefined`)
 |Name|Type|Purpose|
 |---|---|---|
-|vec|undef||
+|Vec2|Vec2|The vector to add to this one.|
 
-Description.
+No description provided.
 ***
-### subtract( vec )
+### subtract( Vec2 )
 *Returns:* N/A (`undefined`)
 |Name|Type|Purpose|
 |---|---|---|
-|vec|undef||
+|Vec2|Vec2|The vector to subtract from this one.|
 
-Description.
+No description provided.
 ***
-### multiply( vec )
+### multiply( Vec2 )
 *Returns:* N/A (`undefined`)
 |Name|Type|Purpose|
 |---|---|---|
-|vec|undef||
+|Vec2|undef||
 
-Description.
+No description provided.
 ***
-### divide( vec )
+### divide( Vec2 )
 *Returns:* N/A (`undefined`)
 |Name|Type|Purpose|
 |---|---|---|
-|vec|undef||
+|Vec2|undef||
 
-Description.
+No description provided.
 ***
-### dot( vec )
+### dot( Vec2 )
 *Returns:* N/A (`undefined`)
 |Name|Type|Purpose|
 |---|---|---|
-|vec|undef||
+|Vec2|undef||
 
-Description.
+No description provided.
 ***
 ### toArray()
 *Returns:* N/A (`undefined`)
 |Name|Type|Purpose|
 |---|---|---|
 
-Description.
+No description provided.
 ***
 ### toString()
 *Returns:* N/A (`undefined`)
 |Name|Type|Purpose|
 |---|---|---|
 
-Description.
+No description provided.
 ***
 ### is( datatype )
 *Returns:* N/A (`undefined`)
@@ -82,7 +82,7 @@ Description.
 |---|---|---|
 |datatype|undef||
 
-Description.
+No description provided.
 ***
 ## Variables
 |Jump To|[`top`](#)|
