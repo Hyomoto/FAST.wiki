@@ -1,6 +1,6 @@
-|Jump To|[`Go Back`]()|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
+|Jump To|[`Go Back`](https://github.com/Hyomoto/FASTv33/wiki/Input-Handling-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
->## InputDevice( inputs )
+>## InputDevice( inputs... )
 no description provided
 ```GML
 // no example provided
@@ -8,15 +8,15 @@ no description provided
 ## Arguments
 |Name|Type|Purpose|
 |---|---|---|
-|`inputs`|undef||
+|`inputs...`|undef||
 ## Methods
-|Jump To|[`top`](#)|[input](#input-name-)-constructo)|[add_input](#add_input-input-index-)|[is](#is-type-)|
+|Jump To|[`top`](#)|[input](#input-name-)|[add_input](#add_input-input-index-)|[is](#is-type-)|
 |---|---|---|---|---|
-> ### input( name ) constructo)
+> ### input( name )
 *Returns:* N/A (`undefined`)
 |Name|Type|Purpose|
 |---|---|---|
-|`name`|undef|) constructo|
+|`name`|undef||
 
 ***
 > ### add_input( input, index )

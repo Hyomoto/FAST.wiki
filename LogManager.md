@@ -1,4 +1,4 @@
-|Jump To|[`Go Back`]()|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
+|Jump To|[`Go Back`](https://github.com/Hyomoto/FASTv33/wiki/Logging-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## LogManager()
 no description provided
@@ -8,15 +8,16 @@ no description provided
 ## Arguments
 |Name|Type|Purpose|
 |---|---|---|
+|None|||
 
 ## Methods
-|Jump To|[`top`](#)|[manager](#manager)-constructo)|
+|Jump To|[`top`](#)|[manager](#manager)|
 |---|---|---|
-> ### manager() constructo)
+> ### manager()
 *Returns:* N/A (`undefined`)
 |Name|Type|Purpose|
 |---|---|---|
-|`)`|undef|constructo|
+|None|||
 
 ***
 ## Variables

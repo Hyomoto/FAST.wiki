@@ -1,4 +1,4 @@
-|Jump To|[`Go Back`]()|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
+|Jump To|[`Go Back`](https://github.com/Hyomoto/FASTv33/wiki/Database-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## DatabaseManager()
 no description provided
@@ -8,15 +8,16 @@ no description provided
 ## Arguments
 |Name|Type|Purpose|
 |---|---|---|
+|None|||
 
 ## Methods
-|Jump To|[`top`](#)|[database](#database)-constructo)|
+|Jump To|[`top`](#)|[database](#database)|
 |---|---|---|
-> ### database() constructo)
+> ### database()
 *Returns:* N/A (`undefined`)
 |Name|Type|Purpose|
 |---|---|---|
-|`)`|undef|constructo|
+|None|||
 
 ***
 ## Variables

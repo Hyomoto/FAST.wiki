@@ -1,4 +1,4 @@
-|Jump To|[`Go Back`](https://github.com/Hyomoto/FASTv33/wiki/Data-Structures-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
+|Jump To|[`Go Back`](https://github.com/Hyomoto/FASTv33/wiki/Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## DsMap()
 no description provided
@@ -8,6 +8,7 @@ no description provided
 ## Arguments
 |Name|Type|Purpose|
 |---|---|---|
+|None|||
 
 ## Methods
 |Jump To|[`top`](#)|[add](#add-key-value-)|[empty](#empty)|[size](#size)|[find](#find-key-)|[replace](#replace-key-value-)|[first](#first)|[next](#next-key-)|[remove](#remove-key-)|[destroy](#destroy)|[read](#read-string-)|[is](#is-type-)|[toString](#tostring)|

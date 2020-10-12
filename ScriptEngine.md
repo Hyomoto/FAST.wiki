@@ -1,4 +1,4 @@
-|Jump To|[`Go Back`]()|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
+|Jump To|[`Go Back`](https://github.com/Hyomoto/FASTv33/wiki/Scripting-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## ScriptEngine( name, filepath, *debug? )
 no description provided
@@ -148,5 +148,4 @@ Returns the structure as a string.
 * name - No description provided.
 * execution - No description provided.
 * event - No description provided.
-* if ( _filepath ! - No description provided.
 

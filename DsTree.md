@@ -1,4 +1,4 @@
-|Jump To|[`Go Back`](https://github.com/Hyomoto/FASTv33/wiki/Data-Structures-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
+|Jump To|[`Go Back`](https://github.com/Hyomoto/FASTv33/wiki/Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## DsTree()
 DsTree is a traversable tree-like data structure
@@ -8,6 +8,7 @@ DsTree is a traversable tree-like data structure
 ## Arguments
 |Name|Type|Purpose|
 |---|---|---|
+|None|||
 
 ## Methods
 |Jump To|[`top`](#)|[seek](#seek-path-)|[lock](#lock-path-)|[unlock](#unlock-path-)|[destroy](#destroy)|[size](#size-links-)|[get](#get-path-undefined-)|[set](#set-path-value-type-)|[copy](#copy-target-)|[remove](#remove-key-)|[is](#is-type-)|[toString](#tostring)|
