@@ -1,6 +1,7 @@
 |Jump To|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|
 >## Vec2( x, y )
+A simple, garbage-collected two-dimensional vector.
 ```GML
 var _vec2 = new Vec2( 32, 20 );
 ```
