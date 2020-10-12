@@ -20,7 +20,14 @@ example
 |Name|Type|Purpose|
 |---|---|---|
 ||||
+>### is( type )
+*Returns:* boolean (`true` or `false`)
+|Name|Type|Purpose|
+|---|---|---|
+|type|struct id|The structure type to compare this against|
 
+Returns `true` if the provided type is Timer.
+***
 Description
 ***
 ## Variables
