@@ -90,4 +90,5 @@ Returns `true` if the provided type is Timer.
 |Jump To|[`top`](#)|
 |---|---|
 
-No variables for this structure.
+* x - the x position of this vector
+* y - the y position of this vector
