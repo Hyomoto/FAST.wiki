@@ -39,17 +39,20 @@ global.database.set( "items.potions.health.price", 10 );
 fastdb is designed for large datasets, and thus provides a number of convenience features to make writing databases easier.
 ### Comments
 Both single-line // and block /**/ comments are supported.
-```// this is a comment
+```
+// this is a comment
 /* this is
 also a comment*/
 ```
 ### Basic Syntax
 Fastdb relies on two forms, directives and assignment.  Assignment is a left-hand key, an equals sign, and a right-hand value and will make up the bulk of the database.  These are the entries and values that you want to be read into the program.  Here we are creating a simple database with three branches and one value, we could retrieve it with "items.weapons.sword.atk"
-```items = {
+```
+items = {
   weapons = {
     sword = { atk = 10 }
   }
-}```
+}
+```
 Directives lack an equals sign and typically have no right-hand component.  They provide extra flexibility and generally make databases easier to work with and more powerful.
 ```$include:items.weapons```
 ### Hash Directives
@@ -61,18 +64,24 @@ The include directive will inject the given file, if it exists, into the databas
 There are three named dollar directives: datatype, include and template.  There is also one special "assignment" directive.
 #### Datatype
 By default, an undefined datatype will be read in as a number or a string based on context (whether it has been encapsulated in "'s).  However, if the $datatype directive is used, these entries will instead be passed to that data type for processing.  The type is separated by a :, and must be one that has been defined or an error will result.  If no type is provided, this will return processing to normal.
-```$datatype:string
-$datatype:```
+```
+$datatype:string
+$datatype:
+```
 #### Template
 Sets a template for the current branch.  All new branches created from this one will be copied from the template entry.  Therefore, any template entries must be created before an entry that will inherit from it.  Here we will create a new "sword" entry that will contain one value "atk" that was inherited from "template.weapon"
-```template.weapon = { atk = 10 }
+```
+template.weapon = { atk = 10 }
 $template:template.weapon
-sword = {}```
+sword = {}
+```
 #### Include
 Much like template, $include will call for another entry to be copied into the current branch.  Here we perform the same activity as above, however the template is only included in "sword" and not "staff"
-```template.weapon = { atk = 10 }
+```
+template.weapon = { atk = 10 }
 sword = { $include:template.weapon }
-staff = {}```
+staff = {}
+```
 #### Assignment Directive
 The assignment directive is placed just before a right-hand value to specify what data type it should have.  By default, fastdb only recognizes strings and numbers, and thus must be told what to do with custom entries.  Out-of-the-box FAST provides two such assignment directives: link and array.
 ##### Array Datatype
@@ -80,14 +89,18 @@ Converts a comma separated list into an array.
 ```value = $array:0,1,2,3```
 ##### Link Datatype
 Allows creating symbolic links to other places in the database.  Unlike templates, these will be created _after_ the database has finished processing, thus they can point to places that haven't been created yet.  Links can be traversed just like normal branches.
-```foo = { bar = { key = 0 } }
-link = $link:foo.bar```
+```
+foo = { bar = { key = 0 } }
+link = $link:foo.bar
+```
 ### The @ symbol
 It is possible to write constants for your database using the @ symbol.  These can be left-hand or right-hand arguments.  However, they do not persist after the database has been created: they are only used when it is being loaded.  In the following example we could change @foo and all other entries would be updated to match.
-```@foo = 10
+```
+@foo = 10
 @bar = @foo + 10
 foo = @bar
-bar = @bar```
+bar = @bar
+```
 ### The + symbol
 It is possible to add constants together while the database is being loaded, however this is limited explicitly to numbers and will throw an error if used in another context.
 ## Writing a Database
