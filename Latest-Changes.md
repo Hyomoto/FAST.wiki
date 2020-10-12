@@ -1,6 +1,6 @@
 # Revision h
 
-Renamed [ArrayDynamic -> ArrayList](https://github.com/Hyomoto/FASTv33/wiki/Core-(3.3)#arraylist-arraysize-default-)
+Renamed [ArrayDynamic -> ArrayList](https://github.com/Hyomoto/FASTv33/wiki/Array)
 * This also renames append() to add() to make it more internally consistent with other data structures.
 
 Split [Gamepad](https://github.com/Hyomoto/FASTv33/wiki/Input-Handling-(3.3)#gamepad)
