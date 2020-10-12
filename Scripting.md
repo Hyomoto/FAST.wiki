@@ -6,7 +6,7 @@ The FAST scripting system utilizes external text files to write code which can b
 Dependencies: [Core](https://github.com/Hyomoto/FASTv33/wiki/Core-(3.3)), Logging([Logger](https://github.com/Hyomoto/FASTv33/wiki/Logging-(3.3)#logger-name-length-output-))
 
 ## Contents
-* [Index](https://github.com/Hyomoto/FASTv33/wiki/Core-Index)
+* [Index](https://github.com/Hyomoto/FASTv33/wiki/Scripting-Index)
 
 ## Macros
 >**SCRIPT_EXPRESSION_TYPE_OTHER**
