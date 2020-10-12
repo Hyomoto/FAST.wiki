@@ -17,9 +17,9 @@ var _string = new String( "Hello World!" )
 *Returns:* N/A (`undefined`)
 |Name|Type|Purpose|
 |---|---|---|
-|value|mixed|Sets the string to this value. If it is not a string, GMS will attempt to convert it to one|
+|value|mixed|Sets the string to this value|
 
-Returns the length of the string in characters.
+Sets the content of this string to the given value. If the provided value is not a string, GMS will attempt to convert it. This method protects the structure by ensuring the provided value is formatted properly.
 ***
 >### size()
 *Returns:* integer (`0..`)
