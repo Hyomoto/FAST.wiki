@@ -6,15 +6,15 @@
 Welcome to the Flexible Assistant Toolkit (FAST) user manual! This document is divided into nine sections covering each of the modules available in FAST. 
 Each section includes a brief overview, descriptions of each structure or function and examples. The manual exposes the inner workings of every piece of FAST to help you get the most out of it, but users should find it very easy to use even if you only glance over the documentation!
 ## Contents
-* [Core](https://github.com/Hyomoto/FASTv33/wiki/Core-(3.3))
-* [Database](https://github.com/Hyomoto/FASTv33/wiki/Database-(3.3))
-* [File Handling](https://github.com/Hyomoto/FASTv33/wiki/File-Handling-(3.3))
-* [Input Handling](https://github.com/Hyomoto/FASTv33/wiki/Input-Handling-(3.3))
-* [Logging](https://github.com/Hyomoto/FASTv33/wiki/Logging-(3.3))
+* [Core](https://github.com/Hyomoto/FASTv33/wiki/Core)
+* [Database](https://github.com/Hyomoto/FASTv33/wiki/Database)
+* [File Handling](https://github.com/Hyomoto/FASTv33/wiki/File-Handling)
+* [Input Handling](https://github.com/Hyomoto/FASTv33/wiki/Input-Handling)
+* [Logging](https://github.com/Hyomoto/FASTv33/wiki/Logging)
 * Pointer
 * Publisher
 * Render
-* [Scripting](https://github.com/Hyomoto/FASTv33/wiki/Scripting-(3.3))
+* [Scripting](https://github.com/Hyomoto/FASTv33/wiki/Scripting)
 ## A Brief Overview
 I like to call FAST "structure-oriented programming" as it makes heavy use of GMS2.3's structs. If you aren't familiar with them, you'll want to read up on how to use the `new` keyword in the manual. This keeps the library lightweight, avoids difficult dependencies and allows you to use all of its features the same as you would an object without all the overhead and management that comes with them. There are a few things that will make using FAST more intuitive.
 
