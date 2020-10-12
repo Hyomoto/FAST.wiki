@@ -5,7 +5,7 @@ The Core module of FAST is what all other modules build on top of.  It contains 
 
 ## Contents
 * [Data Types](https://github.com/Hyomoto/FASTv33/wiki/Data-Types-Index)
-* [Data Structures](#data-structures)
+* [Data Structures](https://github.com/Hyomoto/FASTv33/wiki/Data-Structures-Index)
 * [Events](#events)
 * [Parser](#parser)
 * [Functions](#functions)
