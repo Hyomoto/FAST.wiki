@@ -1,4 +1,4 @@
-|Jump To|[`Go Back`](https://github.com/Hyomoto/FASTv33/wiki/Data-Structures-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
+|Jump To|[`Go Back`](https://github.com/Hyomoto/FASTv33/wiki/Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## Array( size, *default )
 returns an array-as-a-struct

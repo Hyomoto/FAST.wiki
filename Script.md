@@ -1,4 +1,4 @@
-|Jump To|[`Go Back`]()|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
+|Jump To|[`Go Back`](https://github.com/Hyomoto/FASTv33/wiki/Scripting-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## Script()
 *Implements:* [DsChain()](https://github.com/Hyomoto/FASTv33/wiki/DsChain)
@@ -10,6 +10,7 @@ no description provided
 ## Arguments
 |Name|Type|Purpose|
 |---|---|---|
+|None|||
 
 ## Methods
 |Jump To|[`top`](#)|[execute](#execute-engine-)|[validate](#validate-engine-quiet-)|[toString](#tostring)|[first](#first)|[has_next](#has_next-last-)|[next](#next-last-)|[find](#find-value-)|[add](#add-value-)|[clear](#clear)|[is](#is-type-)|

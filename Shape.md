@@ -8,6 +8,7 @@ no description provided
 ## Arguments
 |Name|Type|Purpose|
 |---|---|---|
+|None|||
 
 ## Methods
 |Jump To|[`top`](#)|[inside](#inside-x-y-)|[draw](#draw-x-y-outline-)|[set](#set-x-y-)|

@@ -1,4 +1,4 @@
-|Jump To|[`Go Back`](https://github.com/Hyomoto/FASTv33/wiki/Data-Structures-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
+|Jump To|[`Go Back`](https://github.com/Hyomoto/FASTv33/wiki/Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## DsWalkable()
 *Implements:* [DsLinkedList()](https://github.com/Hyomoto/FASTv33/wiki/DsLinkedList)
@@ -10,6 +10,7 @@ no description provided
 ## Arguments
 |Name|Type|Purpose|
 |---|---|---|
+|None|||
 
 ## Methods
 |Jump To|[`top`](#)|[clear](#clear)|[start](#start-at-)|[has_next](#has_next)|[remaining](#remaining)|[next](#next)|[peek](#peek)|[poke](#poke-value-)|[is](#is-type-)|

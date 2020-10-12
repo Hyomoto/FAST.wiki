@@ -1,4 +1,4 @@
-|Jump To|[`Go Back`]()|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
+|Jump To|[`Go Back`](https://github.com/Hyomoto/FASTv33/wiki/File-Handling-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## FileBinary( filename, *read_only, *new? )
 *Implements:* [File()](https://github.com/Hyomoto/FASTv33/wiki/File)
@@ -43,5 +43,4 @@ no description provided
 
 * __types - No description provided.
 * name - No description provided.
-* if ( _new ! - No description provided.
 

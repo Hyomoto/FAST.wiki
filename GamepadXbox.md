@@ -1,4 +1,4 @@
-|Jump To|[`Go Back`]()|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
+|Jump To|[`Go Back`](https://github.com/Hyomoto/FASTv33/wiki/Input-Handling-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## GamepadXbox()
 *Implements:* [Gamepad()](https://github.com/Hyomoto/FASTv33/wiki/Gamepad)
@@ -10,10 +10,12 @@ provides a Gamepad interface that reflects the xbox controller layout
 ## Arguments
 |Name|Type|Purpose|
 |---|---|---|
+|None|||
 
 ## Methods
 |Jump To|[`top`](#)|
 |---|---|
+
 No methods for this structure.
 ## Variables
 |Jump To|[`top`](#)|

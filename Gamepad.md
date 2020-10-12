@@ -1,4 +1,4 @@
-|Jump To|[`Go Back`]()|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
+|Jump To|[`Go Back`](https://github.com/Hyomoto/FASTv33/wiki/Input-Handling-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## Gamepad()
 no description provided
@@ -8,25 +8,26 @@ no description provided
 ## Arguments
 |Name|Type|Purpose|
 |---|---|---|
+|None|||
 
 ## Methods
-|Jump To|[`top`](#)|[input](#input-constant-gamepad-)-constructo)|[inputAxis](#inputaxis-axish-axisv-gamepad-)-constructo)|[set_deadzone](#set_deadzone-amount-)|
+|Jump To|[`top`](#)|[input](#input-constant-gamepad-)|[inputAxis](#inputaxis-axish-axisv-gamepad-)|[set_deadzone](#set_deadzone-amount-)|
 |---|---|---|---|---|
-> ### input( constant, gamepad ) constructo)
+> ### input( constant, gamepad )
 *Returns:* N/A (`undefined`)
 |Name|Type|Purpose|
 |---|---|---|
 |`constant`|undef||
-|`gamepad`|undef|) constructo|
+|`gamepad`|undef||
 
 ***
-> ### inputAxis( axish, axisv, gamepad ) constructo)
+> ### inputAxis( axish, axisv, gamepad )
 *Returns:* N/A (`undefined`)
 |Name|Type|Purpose|
 |---|---|---|
 |`axish`|undef||
 |`axisv`|undef||
-|`gamepad`|undef|) constructo|
+|`gamepad`|undef||
 
 ***
 > ### set_deadzone( amount )
@@ -42,5 +43,4 @@ no description provided
 
 * port - No description provided.
 * padIndex - No description provided.
-* if ( port - No description provided.
 
