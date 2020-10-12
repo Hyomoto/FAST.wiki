@@ -5,4 +5,4 @@
 * [StringTime](https://github.com/Hyomoto/FASTv33/wiki/StringTime-(3.3))
 ### [Pair](https://github.com/Hyomoto/FASTv33/wiki/Pair-(3.3))
 ### [Vec2](https://github.com/Hyomoto/FASTv33/wiki/Vec2-(3.3))
-### [Timer](#timer-format-decimal_places-)
+### [Timer](https://github.com/Hyomoto/FASTv33/wiki/Timer-(3.3))
