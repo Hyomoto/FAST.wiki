@@ -1,6 +1,6 @@
 |Jump To|[`Go Back`](https://github.com/Hyomoto/FASTv33/wiki/Data-Types-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
->## Vec2
+>## Vec2( x , y )
 A simple, garbage-collected two-dimensional vector.
 ```GML
 var _vec2 = new Vec2( 32, 20 );
@@ -8,9 +8,8 @@ var _vec2 = new Vec2( 32, 20 );
 ## Arguments
 |Name|Type|Purpose|
 |---|---|---|
-|a|int|The x position in this vector|
-|b|int|The y position in this vector|
-
+|x|real|The x position in this vector|
+|y|real|The y position in this vector|
 ## Methods
 |Jump To|[`top`](#)|[set](#set-x-y-)|[add](#add-vec-)|[subtract](#subtract-vec-)|[multiply](#multiply-vec-)|[divide](#divide-vec-)|[dot](#dot-vec-)|[toArray](#toarray)|[toString](#tostring)|[is](#is-datatype-)|
 |---|---|---|---|---|---|---|---|---|---|---|
