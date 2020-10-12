@@ -11,15 +11,15 @@ no description provided
 |`input`|undef||
 |`*shape`|undef||
 ## Methods
-|Jump To|[`top`](#)|[Element](#element-target-depth-interface-)|[disable](#disable)|[enable](#enable)|[inside](#inside-x-y-)|[enter](#enter)|[leave](#leave)|[seek](#seek-id-)|[set_enter](#set_enter-id-enter-)|[set_leave](#set_leave-id-leave-)|[set_step](#set_step-id-step-)|[set_depth](#set_depth-id-depth-)|[sort](#sort)|[remove](#remove-id-)|[add](#add-id-depth-interface-)|[set_dirty](#set_dirty)|[update](#update-x-y-)|[toString](#tostring)|
+|Jump To|[`top`](#)|[Element](#element-target-depth-interface-)-constructo)|[disable](#disable)|[enable](#enable)|[inside](#inside-x-y-)|[enter](#enter)|[leave](#leave)|[seek](#seek-id-)|[set_enter](#set_enter-id-enter-)|[set_leave](#set_leave-id-leave-)|[set_step](#set_step-id-step-)|[set_depth](#set_depth-id-depth-)|[sort](#sort)|[remove](#remove-id-)|[add](#add-id-depth-interface-)|[set_dirty](#set_dirty)|[update](#update-x-y-)|[toString](#tostring)|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-> ### Element( target, depth, interface )
+> ### Element( target, depth, interface ) constructo)
 *Returns:* N/A (`undefined`)
 |Name|Type|Purpose|
 |---|---|---|
 |`target`|undef||
 |`depth`|undef||
-|`interface`|undef||
+|`interface`|undef|) constructo|
 
 ***
 > ### disable()

@@ -1,4 +1,4 @@
-|Jump To|[`Go Back`](https://github.com/Hyomoto/FASTv33/wiki/Publisher-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
+|Jump To|[`Go Back`]()|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## PublisherChannel()
 *Implements:* [DsLinkedList()](https://github.com/Hyomoto/FASTv33/wiki/DsLinkedList)
@@ -10,7 +10,6 @@ no description provided
 ## Arguments
 |Name|Type|Purpose|
 |---|---|---|
-|None|||
 
 ## Methods
 |Jump To|[`top`](#)|[notify](#notify-message-)|[is](#is-type-)|

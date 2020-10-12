@@ -1,4 +1,4 @@
-|Jump To|[`Go Back`](https://github.com/Hyomoto/FASTv33/wiki/Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
+|Jump To|[`Go Back`](https://github.com/Hyomoto/FASTv33/wiki/Data-Structures-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## DsTable()
 no description provided
@@ -8,7 +8,6 @@ no description provided
 ## Arguments
 |Name|Type|Purpose|
 |---|---|---|
-|None|||
 
 ## Methods
 |Jump To|[`top`](#)|[add](#add-key-value-)|[empty](#empty)|[size](#size)|[find_value_by_key](#find_value_by_key-key-*undefined-)|[find_key_by_value](#find_key_by_value-value-)|[find_index_by_value](#find_index_by_value-value-)|[find_value_by_index](#find_value_by_index-index-)|[replace_by_key](#replace_by_key-key-value-)|[replace_by_index](#replace_by_index-index-value-)|[first_key](#first_key)|[next_key](#next_key-key-)|[remove_by_key](#remove_by_key-key-)|[remove_by_index](#remove_by_index-index-)|[is](#is-type-)|[toArray](#toarray)|[toString](#tostring)|[destroy](#destroy)|

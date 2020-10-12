@@ -8,16 +8,15 @@ no description provided
 ## Arguments
 |Name|Type|Purpose|
 |---|---|---|
-|None|||
 
 ## Methods
-|Jump To|[`top`](#)|[ChainLink](#chainlink-value-)|[clear](#clear)|[empty](#empty)|[size](#size)|[is](#is-type-)|[toArray](#toarray)|[toString](#tostring)|
+|Jump To|[`top`](#)|[ChainLink](#chainlink-value-)-constructo)|[clear](#clear)|[empty](#empty)|[size](#size)|[is](#is-type-)|[toArray](#toarray)|[toString](#tostring)|
 |---|---|---|---|---|---|---|---|---|
-> ### ChainLink( value )
+> ### ChainLink( value ) constructo)
 *Returns:* N/A (`undefined`)
 |Name|Type|Purpose|
 |---|---|---|
-|`value`|undef||
+|`value`|undef|) constructo|
 
 ***
 > ### clear()

@@ -1,4 +1,4 @@
-|Jump To|[`Go Back`](https://github.com/Hyomoto/FASTv33/wiki/Database-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
+|Jump To|[`Go Back`]()|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## FileFAST( filename, *read_only )
 *Implements:* [File()](https://github.com/Hyomoto/FASTv33/wiki/File)
@@ -13,15 +13,15 @@ no description provided
 |`filename`|undef||
 |`*read_only`|undef||
 ## Methods
-|Jump To|[`top`](#)|[fragment](#fragment-string-file-line-)|[write](#write-value-)|[read](#read)|[save](#save)|[toString](#tostring)|
+|Jump To|[`top`](#)|[fragment](#fragment-string-file-line-)-constructo)|[write](#write-value-)|[read](#read)|[save](#save)|[toString](#tostring)|
 |---|---|---|---|---|---|---|
-> ### fragment( string, file, line )
+> ### fragment( string, file, line ) constructo)
 *Returns:* N/A (`undefined`)
 |Name|Type|Purpose|
 |---|---|---|
 |`string`|undef||
 |`file`|undef||
-|`line`|undef||
+|`line`|undef|) constructo|
 
 ***
 > ### write( value )
@@ -64,4 +64,5 @@ Returns the structure as a string.
 * save_File - No description provided.
 * includes - No description provided.
 * line - No description provided.
+* if ( _new ! - No description provided.
 

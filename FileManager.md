@@ -1,4 +1,4 @@
-|Jump To|[`Go Back`](https://github.com/Hyomoto/FASTv33/wiki/File-Handling-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
+|Jump To|[`Go Back`]()|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## FileManager()
 no description provided
@@ -8,16 +8,15 @@ no description provided
 ## Arguments
 |Name|Type|Purpose|
 |---|---|---|
-|None|||
 
 ## Methods
-|Jump To|[`top`](#)|[manager](#manager)|
+|Jump To|[`top`](#)|[manager](#manager)-constructo)|
 |---|---|---|
-> ### manager()
+> ### manager() constructo)
 *Returns:* N/A (`undefined`)
 |Name|Type|Purpose|
 |---|---|---|
-|None|||
+|`)`|undef|constructo|
 
 ***
 ## Variables

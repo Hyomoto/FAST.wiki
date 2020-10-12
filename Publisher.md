@@ -1,4 +1,4 @@
-|Jump To|[`Go Back`](https://github.com/Hyomoto/FASTv33/wiki/Publisher-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
+|Jump To|[`Go Back`]()|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## Publisher()
 no description provided
@@ -8,7 +8,6 @@ no description provided
 ## Arguments
 |Name|Type|Purpose|
 |---|---|---|
-|None|||
 
 ## Methods
 |Jump To|[`top`](#)|[channel_notify](#channel_notify-channel-message-)|[channel_add](#channel_add-channel-)|[channel_remove](#channel_remove-channel-)|[subscriber_add](#subscriber_add-channel-function-)|[subscriber_remove](#subscriber_remove-channel-subscriber-)|[toString](#tostring)|

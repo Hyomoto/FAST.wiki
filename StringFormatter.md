@@ -1,6 +1,6 @@
-|Jump To|[`Go Back`](https://github.com/Hyomoto/FASTv33/wiki/Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
+|Jump To|[`Go Back`]()|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
->## StringFormatter( format )
+>## StringFormatter( format, *functions )
 no description provided
 ```GML
 // no example provided
@@ -9,6 +9,7 @@ no description provided
 |Name|Type|Purpose|
 |---|---|---|
 |`format`|undef||
+|`*functions`|undef||
 ## Methods
 |Jump To|[`top`](#)|[rules](#rules-string-)|[format](#format-input-)|[destroy](#destroy)|
 |---|---|---|---|---|
@@ -44,4 +45,6 @@ no description provided
 * flag - No description provided.
 * input - No description provided.
 * functions - No description provided.
+* if ( variable_struct_exists( functions, "pre" ) - No description provided.
+* if ( variable_struct_exists( functions, "setup" ) - No description provided.
 

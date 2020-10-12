@@ -10,7 +10,6 @@ no description provided
 ## Arguments
 |Name|Type|Purpose|
 |---|---|---|
-|None|||
 
 ## Methods
 |Jump To|[`top`](#)|[get_x](#get_x)|[get_y](#get_y)|[toString](#tostring)|

@@ -1,4 +1,4 @@
-|Jump To|[`Go Back`](https://github.com/Hyomoto/FASTv33/wiki/Render-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
+|Jump To|[`Go Back`]()|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## RenderManager( *render_object )
 no description provided
@@ -10,13 +10,13 @@ no description provided
 |---|---|---|
 |`*render_object`|undef||
 ## Methods
-|Jump To|[`top`](#)|[render](#render-render-)|
+|Jump To|[`top`](#)|[render](#render-render-)-constructo)|
 |---|---|---|
-> ### render( render )
+> ### render( render ) constructo)
 *Returns:* N/A (`undefined`)
 |Name|Type|Purpose|
 |---|---|---|
-|`render`|undef||
+|`render`|undef|) constructo|
 
 ***
 ## Variables
