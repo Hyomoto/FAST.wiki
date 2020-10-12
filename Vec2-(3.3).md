@@ -1,5 +1,5 @@
-|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
-|---|---|---|
+|Jump To|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
+|---|---|---|---|
 >## Vec2( x, y )
 ```GML
 var _vec2 = new Vec2( 32, 20 );
