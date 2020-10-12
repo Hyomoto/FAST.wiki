@@ -1,8 +1,9 @@
 <h1 align="center">
-  FAST Wiki
+Flexible Assistant Toolkit for GMS2.3+
 </h1>
 <p align="center">
-  v3.3
+by Devon Mullane<br>
+  <img src="https://user-images.githubusercontent.com/6281477/95689209-359b9a00-0bdd-11eb-8f94-850252d47c68.png" align="center">
 </p>
 
 Flexible Assistant Toolkit for Gamemaker Studio 2 - GML is a simple language with many built-in features that make it accessible to new and advanced users. However, some tasks are unexpectedly tricky or complex. FAST is a lightweight library that provides easy-to-use tools that empower developers to focus on building their game. There is no genre-specific code or implementation found here.  Instead, FAST focuses powerful, common-use tools that provide general utility to the language rather than box it in. In short, FAST can work with any game, and should compliment every game made with GMS2.3 or later.
