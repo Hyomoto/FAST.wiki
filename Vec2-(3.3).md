@@ -1,5 +1,5 @@
-|Jump To|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
-|---|---|---|---|
+|Jump To|[`Go Back`](https://github.com/Hyomoto/FASTv33/wiki/Data-Types-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
+|---|---|---|---|---|
 >## Vec2( x, y )
 A simple, garbage-collected two-dimensional vector.
 ```GML
@@ -12,8 +12,8 @@ var _vec2 = new Vec2( 32, 20 );
 |y|real|The y position in this vector|
 
 ## Methods
-Contains: set, add, subtract, multiply, divide, dot, toArray, toString, is
-
+|Jump To|[`top`](#vec2-x-y-)|[set](#set-x-y-)|[add](#add-vec2-)|[subtract](#subtract-vec2-)|[multiply](#multiply-vec2-)|[divide](#divide-vec2-)|[dot](#dot-vec2-)|[toArray](#toArray)|[toString](#toString)|[is](#is)|
+|---|---|---|---|---|---|---|---|---|---|---|
 >### set( x, y )
 *Returns:* N/A (`undefined`)
 |Name|Type|Purpose|
