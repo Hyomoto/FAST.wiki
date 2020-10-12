@@ -1,7 +1,7 @@
 |Jump To|[`Go Back`](https://github.com/Hyomoto/FASTv33/wiki/Data-Types-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## StringTime( seconds, decimals, format )
-*Implements:* [String()](https://github.com/Hyomoto/FASTv33/wiki/String-(3.3))
+*Implements:* [String()](https://github.com/Hyomoto/FASTv33/wiki/String)
 
 Given a time, in seconds, will output it as formatted time string.
 ```GML
