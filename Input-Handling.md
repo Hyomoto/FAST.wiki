@@ -5,7 +5,7 @@ The Input Handling module is concerned with combining and consolidating inputs. 
 
 Dependencies: [Core](https://github.com/Hyomoto/FASTv33/wiki/Core-(3.3)), Logging([Logger](https://github.com/Hyomoto/FASTv33/wiki/Logging-(3.3)#logger-name-length-output-))
 ## Contents
-* [Index](https://github.com/Hyomoto/FASTv33/wiki/Gamepad-Index)
+* [Index](https://github.com/Hyomoto/FASTv33/wiki/Input-Handling-Index)
 ## Macros
 >**#GAMEPAD_MAXIMUM_VIRTUAL_PORTS**
 
