@@ -90,26 +90,6 @@ Returns `true` if the provided type is String.
 |---|---|
 * content - the internal string
 
-### StringNumber( string, format )
-*Implements [Core:Array](#string-string-)*
-
-Currently under revision.
-### StringTime( seconds, decimals, format )
-Given a time, in seconds, will output a formatted time string.
-* seconds - the number of seconds in this time
-* decimals - the number of decimals to use
-* format - the display format, $H, $M and $S will be replaced with hours, minutes, and seconds.
-```GML
-var _time = new StringTime( get_timer(), 0, "$H hours, $M minutes, and $seconds" );
-
-show_debug_message( _time );
-```
-*Implements [Core:Array](#string-string-)*
-#### Methods
-* set( a ) - will convert a seconds into a formatted time string
-#### Variables
-* format - the format as provided by the format argument
-* decimals - the decimals as provided by the decimals argument
 
 ### Surface( w, h )
 The Surface wrapper provides an expanded interface for dealing with surfaces. They can be set to redraw periodically, or only on request.  A surface will always redraw if it is flushed from VRAM.
