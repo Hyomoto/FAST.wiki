@@ -13,8 +13,9 @@ no description provided
 |None|||
 
 ## Methods
-|Jump To|[`top`](#)|[execute](#execute-engine-)|[validate](#validate-engine-quiet-)|[toString](#tostring)|[first](#first)|[has_next](#has_next-last-)|[next](#next-last-)|[find](#find-value-)|[add](#add-value-)|[clear](#clear)|[is](#is-type-)|
-|---|---|---|---|---|---|---|---|---|---|---|---|
+|Jump To|[`top`](#)|[execute](#execute-engine-)|[validate](#validate-engine-quiet-)|[toString](#tostring)|[first](#first)|[has_next](#has_next-last-)|[next](#next-last-)|[find](#find-value-)|[add](#add-value-)|[clear](#clear)|
+|---|---|---|---|---|---|---|---|---|---|---|
+||[**is**](#is-type-)|
 > ### execute( engine )
 *Returns:* N/A (`undefined`)
 |Name|Type|Purpose|

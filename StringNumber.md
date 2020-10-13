@@ -3,7 +3,7 @@
 >## StringNumber( value, format )
 *Implements:* [String()](https://github.com/Hyomoto/FASTv33/wiki/String)
 
-no description provided
+A wrapper for Numbers-as-strings.  Provides custom formatting options such as comma insertion and suffixes.
 ```GML
 // no example provided
 ```

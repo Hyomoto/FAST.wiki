@@ -1,7 +1,7 @@
 |Jump To|[`Go Back`](https://github.com/Hyomoto/FASTv33/wiki/Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## String( string )
-no description provided
+Provides a wrapper for the basic string data type, as well as an interface for implementing extended String types.
 ```GML
 var _string = new String( "Hello World!" );
 ```

@@ -1,7 +1,7 @@
-|Jump To|[`Go Back`]()|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
+|Jump To|[`Go Back`](https://github.com/Hyomoto/FASTv33/wiki/Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## GenericOutput( *function )
-no description provided
+inheritable template, provides a standardized way for dealing with /		structures that can be written to
 ```GML
 // no example provided
 ```

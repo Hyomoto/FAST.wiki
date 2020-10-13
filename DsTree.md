@@ -11,8 +11,9 @@ DsTree is a traversable tree-like data structure
 |None|||
 
 ## Methods
-|Jump To|[`top`](#)|[seek](#seek-path-)|[lock](#lock-path-)|[unlock](#unlock-path-)|[destroy](#destroy)|[size](#size-links-)|[get](#get-path-undefined-)|[set](#set-path-value-type-)|[copy](#copy-target-)|[remove](#remove-key-)|[is](#is-type-)|[toString](#tostring)|
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|Jump To|[`top`](#)|[seek](#seek-path-)|[lock](#lock-path-)|[unlock](#unlock-path-)|[destroy](#destroy)|[size](#size-links-)|[get](#get-path-undefined-)|[set](#set-path-value-type-)|[copy](#copy-target-)|[remove](#remove-key-)|
+|---|---|---|---|---|---|---|---|---|---|---|
+||[**is**](#is-type-)|[**toString**](#tostring)|
 > ### seek( path )
 *Returns:* N/A (`undefined`)
 |Name|Type|Purpose|

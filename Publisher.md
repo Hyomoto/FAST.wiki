@@ -1,7 +1,7 @@
 |Jump To|[`Go Back`](https://github.com/Hyomoto/FASTv33/wiki/Publisher-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## Publisher()
-no description provided
+Creates a publisher-subscriber.
 ```GML
 // no example provided
 ```

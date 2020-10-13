@@ -11,8 +11,9 @@ no description provided
 |None|||
 
 ## Methods
-|Jump To|[`top`](#)|[add](#add-key-value-)|[empty](#empty)|[size](#size)|[find](#find-key-)|[replace](#replace-key-value-)|[first](#first)|[next](#next-key-)|[remove](#remove-key-)|[destroy](#destroy)|[read](#read-string-)|[is](#is-type-)|[toString](#tostring)|
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|Jump To|[`top`](#)|[add](#add-key-value-)|[empty](#empty)|[size](#size)|[find](#find-key-)|[replace](#replace-key-value-)|[first](#first)|[next](#next-key-)|[remove](#remove-key-)|[destroy](#destroy)|
+|---|---|---|---|---|---|---|---|---|---|---|
+||[**read**](#read-string-)|[**is**](#is-type-)|[**toString**](#tostring)|
 > ### add( key, value )
 *Returns:* N/A (`undefined`)
 |Name|Type|Purpose|

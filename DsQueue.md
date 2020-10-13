@@ -3,57 +3,53 @@
 >## DsQueue( values... )
 *Implements:* [DsChain()](https://github.com/Hyomoto/FASTv33/wiki/DsChain)
 
-no description provided
+A garbage-collected queue.
 ```GML
-// no example provided
+queue = new DsQueue()
+
+queue.enqeue( "Hello!" )
+show_debug_message( queue.dequeue() );
 ```
 ## Arguments
 |Name|Type|Purpose|
 |---|---|---|
-|`values...`|undef||
+|`values...`|mixed|The initial values to be pushed to the queue|
 ## Methods
-|Jump To|[`top`](#)|[enqueue_at_head](#enqueue_at_head)|[enqueue](#enqueue)|[dequeue](#dequeue)|[head](#head)|[tail](#tail)|[clear](#clear)|[is](#is-type-)|
-|---|---|---|---|---|---|---|---|---|
-> ### enqueue_at_head()
+|Jump To|[`top`](#)|[enqueue](#enqueue-values...-)|[enqueue_at_head](#enqueue_at_head-values...-)|[dequeue](#dequeue-values...-)|[head](#head-values...-)|[tail](#tail-values...-)|[is](#is-type-)|
+|---|---|---|---|---|---|---|---|
+> ### enqueue( values... )
 *Returns:* N/A (`undefined`)
 |Name|Type|Purpose|
 |---|---|---|
-|None|||
+|`values...`|mixed|Enqueues the values at the tail of the queue|
 
 ***
-> ### enqueue()
+> ### enqueue_at_head( values... )
 *Returns:* N/A (`undefined`)
 |Name|Type|Purpose|
 |---|---|---|
-|None|||
+|`values...`|mixed|Enqueues the values at the head of the queue|
 
 ***
-> ### dequeue()
-*Returns:* N/A (`undefined`)
+> ### dequeue( values... )
+*Returns:* Mixed
 |Name|Type|Purpose|
 |---|---|---|
-|None|||
+|`values...`|mixed|Removes the value at the front of the queue and returns it|
 
 ***
-> ### head()
-*Returns:* N/A (`undefined`)
+> ### head( values... )
+*Returns:* Mixed
 |Name|Type|Purpose|
 |---|---|---|
-|None|||
+|`values...`|mixed|Returns the value at the head of the queue|
 
 ***
-> ### tail()
-*Returns:* N/A (`undefined`)
+> ### tail( values... )
+*Returns:* Mixed
 |Name|Type|Purpose|
 |---|---|---|
-|None|||
-
-***
-> ### clear()
-*Returns:* N/A (`undefined`)
-|Name|Type|Purpose|
-|---|---|---|
-|None|||
+|`values...`|mixed|Removes the value at the tail of the queue and returns it|
 
 ***
 > ### is( type )
@@ -68,6 +64,5 @@ Returns `true` if the provided type is DsQueue.
 |Jump To|[`top`](#)|
 |---|---|
 
-* clearSuper - No description provided.
-* last - No description provided.
+* tail_link - the value at the tail_link of the queue
 

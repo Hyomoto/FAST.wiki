@@ -3,7 +3,7 @@
 >## DsLinkedList( values... )
 *Implements:* [DsChain()](https://github.com/Hyomoto/FASTv33/wiki/DsChain)
 
-no description provided
+A garbage-collected, linear-traversable linked-list.
 ```GML
 // no example provided
 ```
@@ -12,49 +12,55 @@ no description provided
 |---|---|---|
 |`values...`|undef||
 ## Methods
-|Jump To|[`top`](#)|[remove](#remove-link-)|[first](#first)|[has_next](#has_next-last-)|[next](#next-last-)|[find](#find-value-)|[add](#add-value-)|[is](#is-type-)|[clear](#clear)|
-|---|---|---|---|---|---|---|---|---|---|
-> ### remove( link )
-*Returns:* N/A (`undefined`)
+|Jump To|[`top`](#)|[add](#add-value-)|[remove](#remove-link-)|[first](#first)|[has_next](#has_next-link-)|[next](#next-link-)|[find](#find-value-)|[is](#is-type-)|
+|---|---|---|---|---|---|---|---|---|
+> ### add( value )
+*Returns:* ChainLink
 |Name|Type|Purpose|
 |---|---|---|
-|`link`|undef||
+|`value`|mixed|The value to add to the list|
 
+Adds the given value to the list, and returns the link that contains it.
+***
+> ### remove( link )
+*Returns:* ChainLink
+|Name|Type|Purpose|
+|---|---|---|
+|`link`|ChainLink|The link to remove.|
+
+Removes the given link from the list
 ***
 > ### first()
-*Returns:* N/A (`undefined`)
+*Returns:* ChainLink (or `undefined`)
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
+Returns the first link in the list.  Returns `undefined` if the list is empty.
 ***
-> ### has_next( last )
-*Returns:* N/A (`undefined`)
+> ### has_next( link )
+*Returns:* boolean (`true` or `false`)
 |Name|Type|Purpose|
 |---|---|---|
-|`last`|undef||
+|`link`|ChainLink|The link to check.|
 
+Returns if there are more links after the specified one.
 ***
-> ### next( last )
-*Returns:* N/A (`undefined`)
+> ### next( link )
+*Returns:* ChainLink (or `undefined`)
 |Name|Type|Purpose|
 |---|---|---|
-|`last`|undef||
+|`link`|ChainLink|The link to check.|
 
+Returns the next link after the specified one, or `undefined` if this is the last one.
 ***
 > ### find( value )
-*Returns:* N/A (`undefined`)
+*Returns:* ChainLink (or `undefined`)
 |Name|Type|Purpose|
 |---|---|---|
-|`value`|undef||
+|`value`|mixed|The value to check for|
 
-***
-> ### add( value )
-*Returns:* N/A (`undefined`)
-|Name|Type|Purpose|
-|---|---|---|
-|`value`|undef||
-
+Searches the list for the given value and returns the link holding it, or `undefined` if it isn't found.
 ***
 > ### is( type )
 *Returns:* boolean (`true` or `false`)
@@ -64,17 +70,9 @@ no description provided
 
 Returns `true` if the provided type is DsLinkedList.
 ***
-> ### clear()
-*Returns:* N/A (`undefined`)
-|Name|Type|Purpose|
-|---|---|---|
-|None|||
-
-***
 ## Variables
 |Jump To|[`top`](#)|
 |---|---|
 
-* clear_DsChain - No description provided.
-* final - No description provided.
+* final - the final link in the list
 

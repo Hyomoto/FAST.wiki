@@ -24,6 +24,7 @@ show_debug_message( _time );
 |---|---|---|
 |`seconds`|int|The number of seconds to set the time to|
 
+Will format the provided seconds into a formatted time string.
 ***
 ## Variables
 |Jump To|[`top`](#)|

@@ -12,8 +12,9 @@ no description provided
 |`filepath`|undef||
 |`*debug?`|undef||
 ## Methods
-|Jump To|[`top`](#)|[inherit](#inherit)|[execute_string](#execute_string-expression-)|[execute](#execute-name-)|[load_async](#load_async-filename-reload-period-format-sub-)|[load](#load-filename-reload-format-sub-)|[log](#log-event-)|[get_value](#get_value-key-)|[set_value](#set_value-key-value-)|[get_queue](#get_queue)|[set_queue](#set_queue-queue-)|[proceed](#proceed)|[is_running](#is_running)|[is_waiting](#is_waiting)|[is](#is-type-)|[toString](#tostring)|
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|Jump To|[`top`](#)|[inherit](#inherit)|[execute_string](#execute_string-expression-)|[execute](#execute-name-)|[load_async](#load_async-filename-reload-period-format-sub-)|[load](#load-filename-reload-format-sub-)|[log](#log-event-)|[get_value](#get_value-key-)|[set_value](#set_value-key-value-)|[get_queue](#get_queue)|
+|---|---|---|---|---|---|---|---|---|---|---|
+||[**set_queue**](#set_queue-queue-)|[**proceed**](#proceed)|[**is_running**](#is_running)|[**is_waiting**](#is_waiting)|[**is**](#is-type-)|[**toString**](#tostring)|
 > ### inherit()
 *Returns:* N/A (`undefined`)
 |Name|Type|Purpose|

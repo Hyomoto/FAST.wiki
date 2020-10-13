@@ -3,9 +3,11 @@
 >## ArrayString( size, *default )
 *Implements:* [Array()](https://github.com/Hyomoto/FASTv33/wiki/Array)
 
-no description provided
+An Array wrapper specifically for holding and sorting strings.
 ```GML
-// no example provided
+array = new ArrayString( "Hello", "Amanda", "Cars", "Banana" );
+
+array.sort( true );
 ```
 ## Arguments
 |Name|Type|Purpose|
@@ -13,26 +15,19 @@ no description provided
 |`size`|undef||
 |`*default`|undef||
 ## Methods
-|Jump To|[`top`](#)|[set](#set-index-value-)|[sort](#sort-ascending-)|
-|---|---|---|---|
-> ### set( index, value )
-*Returns:* N/A (`undefined`)
-|Name|Type|Purpose|
+|Jump To|[`top`](#)|[sort](#sort-ascending-)|
 |---|---|---|
-|`index`|undef||
-|`value`|undef||
-
-***
 > ### sort( ascending )
 *Returns:* N/A (`undefined`)
 |Name|Type|Purpose|
 |---|---|---|
-|`ascending`|undef||
+|`ascending`|bool|If true, will sort from A-Z, otherwise Z-A|
 
+Sorts the array in alphabetical order.
 ***
 ## Variables
 |Jump To|[`top`](#)|
 |---|---|
 
-* set_Array - No description provided.
+No variables for this structure.
 

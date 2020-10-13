@@ -12,8 +12,9 @@ no description provided
 |`height`|undef||
 |`per_frame?`|undef||
 ## Methods
-|Jump To|[`top`](#)|[create](#create)|[resize](#resize-width-height-)|[update](#update-forced-)|[draw](#draw-x-y-)|[draw_part](#draw_part-l-t-w-h-x-y-)|[set](#set)|[per_frame](#per_frame-perframe-)|[refresh](#refresh)|[reset](#reset)|[free](#free)|[is](#is-type-)|
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|Jump To|[`top`](#)|[create](#create)|[resize](#resize-width-height-)|[update](#update-forced-)|[draw](#draw-x-y-)|[draw_part](#draw_part-l-t-w-h-x-y-)|[set](#set)|[per_frame](#per_frame-perframe-)|[refresh](#refresh)|[reset](#reset)|
+|---|---|---|---|---|---|---|---|---|---|---|
+||[**free**](#free)|[**is**](#is-type-)|
 > ### create()
 *Returns:* N/A (`undefined`)
 |Name|Type|Purpose|

@@ -1,68 +1,62 @@
 |Jump To|[`Go Back`](https://github.com/Hyomoto/FASTv33/wiki/Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
->## DsWalkable()
+>## DsWalkable( values... )
 *Implements:* [DsLinkedList()](https://github.com/Hyomoto/FASTv33/wiki/DsLinkedList)
 
-no description provided
+A garbage-collected, linear-traversable linked-list with state memory. DsWalkable is designed /		for iterable data that is designed to be read in one direction, such as a list of points in a /		path. Reading past the end will result in the list looping, thus it will reset itself once it has /		been read through fully, otherwise start() must be called to reset.
 ```GML
-// no example provided
+walker = new DsWalkable( 1, 2, 3, 4, 5 );
+
+while( walker.has_next() ) {
+show_debug_message( walker.next() );
+}
 ```
 ## Arguments
 |Name|Type|Purpose|
 |---|---|---|
-|None|||
-
+|`values...`|undef||
 ## Methods
-|Jump To|[`top`](#)|[clear](#clear)|[start](#start-at-)|[has_next](#has_next)|[remaining](#remaining)|[next](#next)|[peek](#peek)|[poke](#poke-value-)|[is](#is-type-)|
-|---|---|---|---|---|---|---|---|---|---|
-> ### clear()
-*Returns:* N/A (`undefined`)
-|Name|Type|Purpose|
-|---|---|---|
-|None|||
-
-***
+|Jump To|[`top`](#)|[start](#start-at-)|[has_next](#has_next)|[remaining](#remaining)|[next](#next)|[peek](#peek)|[is](#is-type-)|
+|---|---|---|---|---|---|---|---|
 > ### start( at )
 *Returns:* N/A (`undefined`)
 |Name|Type|Purpose|
 |---|---|---|
-|`at`|undef||
+|`at`|int|optional: The index to start at. Default: 0|
 
+Starts the list at the given entry.
 ***
 > ### has_next()
-*Returns:* N/A (`undefined`)
+*Returns:* boolean (`true` or `false`)
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
+Returns `true` if the list has not yet reached the end
 ***
 > ### remaining()
-*Returns:* N/A (`undefined`)
+*Returns:* int (`0..`)
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
+Returns the number of links remaining in the list
 ***
 > ### next()
-*Returns:* N/A (`undefined`)
+*Returns:* Mixed
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
+Returns the next value in the list
 ***
 > ### peek()
-*Returns:* N/A (`undefined`)
+*Returns:* Mixed
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-***
-> ### poke( value )
-*Returns:* N/A (`undefined`)
-|Name|Type|Purpose|
-|---|---|---|
-|`value`|undef||
-
+Returns the value at the current read position without advancing it
 ***
 > ### is( type )
 *Returns:* boolean (`true` or `false`)
@@ -76,8 +70,6 @@ Returns `true` if the provided type is DsWalkable.
 |Jump To|[`top`](#)|
 |---|---|
 
-* clear_DsLinkedList - No description provided.
-* is_DsLinkedList - No description provided.
-* step - No description provided.
-* steps - No description provided.
+* step - the current link being read, or `undefined` if the list has not started yet
+* steps - the number of steps that have been taken through the list
 

@@ -3,7 +3,7 @@
 >## File( *read_only )
 *Implements:* [GenericOutput()](https://github.com/Hyomoto/FASTv33/wiki/GenericOutput)
 
-no description provided
+generic File handling object
 ```GML
 var _file = new File();
 
@@ -14,8 +14,9 @@ _file.write( "Hello World!" );
 |---|---|---|
 |`*read_only`|undef||
 ## Methods
-|Jump To|[`top`](#)|[reset](#reset)|[size](#size)|[exists](#exists)|[read](#read)|[peek](#peek-index-)|[poke](#poke-index-value-)|[write](#write-value-)|[remaining](#remaining)|[eof](#eof)|[save](#save)|[close](#close)|[discard](#discard)|[clear](#clear)|[is](#is-type-)|[toArray](#toarray)|[toString](#tostring)|
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|Jump To|[`top`](#)|[reset](#reset)|[size](#size)|[exists](#exists)|[read](#read)|[peek](#peek-index-)|[poke](#poke-index-value-)|[write](#write-value-)|[remaining](#remaining)|[eof](#eof)|
+|---|---|---|---|---|---|---|---|---|---|---|
+||[**save**](#save)|[**close**](#close)|[**discard**](#discard)|[**clear**](#clear)|[**is**](#is-type-)|[**toArray**](#toarray)|[**toString**](#tostring)|
 > ### reset()
 *Returns:* N/A (`undefined`)
 |Name|Type|Purpose|

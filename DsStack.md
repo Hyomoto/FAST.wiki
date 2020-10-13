@@ -3,36 +3,39 @@
 >## DsStack( values... )
 *Implements:* [DsChain()](https://github.com/Hyomoto/FASTv33/wiki/DsChain)
 
-no description provided
+A garbage-collected stack.
 ```GML
-// no example provided
+stack = new DsStack()
+
+stack.push( "Hello!" )
+show_debug_message( stack.pop() );
 ```
 ## Arguments
 |Name|Type|Purpose|
 |---|---|---|
-|`values...`|undef||
+|`values...`|mixed|The initial values to be pushed to the stack.|
 ## Methods
-|Jump To|[`top`](#)|[push](#push-values...-)|[top](#top)|[pop](#pop)|[is](#is-type-)|
+|Jump To|[`top`](#)|[push](#push-values...-)|[top](#top-values...-)|[pop](#pop-values...-)|[is](#is-type-)|
 |---|---|---|---|---|---|
 > ### push( values... )
 *Returns:* N/A (`undefined`)
 |Name|Type|Purpose|
 |---|---|---|
-|`values...`|undef||
+|`values...`|mixed|The values to be pushed onto the stack.|
 
 ***
-> ### top()
+> ### top( values... )
 *Returns:* N/A (`undefined`)
 |Name|Type|Purpose|
 |---|---|---|
-|None|||
+|`values...`|mixed|Returns the value on top of the stack.|
 
 ***
-> ### pop()
+> ### pop( values... )
 *Returns:* N/A (`undefined`)
 |Name|Type|Purpose|
 |---|---|---|
-|None|||
+|`values...`|mixed|Removes the value on top of the stack and returns it.|
 
 ***
 > ### is( type )

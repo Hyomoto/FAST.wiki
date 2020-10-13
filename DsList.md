@@ -11,8 +11,9 @@ no description provided
 |None|||
 
 ## Methods
-|Jump To|[`top`](#)|[add](#add)|[insert](#insert-value-index-)|[remove_value](#remove_value-value-)|[remove_index](#remove_index-index-)|[size](#size)|[empty](#empty)|[sort](#sort-ascending-)|[swap](#swap-sourceindex-targetindex-)|[find_value](#find_value-value-)|[find_index](#find_index-index-)|[destroy](#destroy)|[is](#is-type-)|[toArray](#toarray)|[toString](#tostring)|
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|Jump To|[`top`](#)|[add](#add)|[insert](#insert-value-index-)|[remove_value](#remove_value-value-)|[remove_index](#remove_index-index-)|[size](#size)|[empty](#empty)|[sort](#sort-ascending-)|[swap](#swap-sourceindex-targetindex-)|[find_value](#find_value-value-)|
+|---|---|---|---|---|---|---|---|---|---|---|
+||[**find_index**](#find_index-index-)|[**destroy**](#destroy)|[**is**](#is-type-)|[**toArray**](#toarray)|[**toString**](#tostring)|
 > ### add()
 *Returns:* N/A (`undefined`)
 |Name|Type|Purpose|

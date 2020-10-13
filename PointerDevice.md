@@ -3,7 +3,7 @@
 >## PointerDevice()
 *Implements:* [InputDevice()](https://github.com/Hyomoto/FASTv33/wiki/InputDevice)
 
-no description provided
+behaves as a mouse by default, but can be inherited or overriden to use other /		input sources.
 ```GML
 // no example provided
 ```

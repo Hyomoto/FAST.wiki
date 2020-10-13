@@ -3,9 +3,12 @@
 >## ArrayList( size, *default )
 *Implements:* [Array()](https://github.com/Hyomoto/FASTv33/wiki/Array)
 
-returns an array-as-a-struct that behaves like a list
+An array that has the same functionality as a list. The array size is managed internally, and when entries are added or removed, the array will grow to accomidate future values.  It does not deallocate when shrunk.  Thus you should alway use methods to interact with the array to ensure it is not destabilized.  You can change the `aggressiveness` to affect how much space is allocated when the array grows.
 ```GML
-// no example provided
+array = new ArrayList( 10, 0 );
+
+array.insert( 5, 10 );
+array.remove( 0 );
 ```
 ## Arguments
 |Name|Type|Purpose|
@@ -13,65 +16,35 @@ returns an array-as-a-struct that behaves like a list
 |`size`|undef||
 |`*default`|undef||
 ## Methods
-|Jump To|[`top`](#)|[size](#size)|[resize](#resize-size-default-)|[insert](#insert-value-index-)|[remove](#remove-index-)|[add](#add-value-)|[toArray](#toarray)|[toString](#tostring)|
-|---|---|---|---|---|---|---|---|---|
-> ### size()
-*Returns:* N/A (`undefined`)
+|Jump To|[`top`](#)|[insert](#insert-index-value-)|[remove](#remove-index-)|[add](#add-value-)|
+|---|---|---|---|---|
+> ### insert( index, value )
+*Returns:* `value`
 |Name|Type|Purpose|
 |---|---|---|
-|None|||
-
-***
-> ### resize( size, default )
-*Returns:* N/A (`undefined`)
-|Name|Type|Purpose|
-|---|---|---|
-|`size`|undef||
-|`default`|undef||
-
-***
-> ### insert( value, index )
-*Returns:* N/A (`undefined`)
-|Name|Type|Purpose|
-|---|---|---|
-|`value`|undef||
-|`index`|undef||
+|`index`|int|The index to insert the value at, must be <= the size of the array|
+|`value`|mixed|The value to insert into the array|
 
 ***
 > ### remove( index )
-*Returns:* N/A (`undefined`)
+*Returns:* `value`
 |Name|Type|Purpose|
 |---|---|---|
-|`index`|undef||
+|`index`|int|The index to remove|
 
+Removes an index from the array, shrinking it.
 ***
 > ### add( value )
-*Returns:* N/A (`undefined`)
+*Returns:* `value`
 |Name|Type|Purpose|
 |---|---|---|
-|`value`|undef||
+|`value`|mixed|The value to add to the array|
 
-***
-> ### toArray()
-*Returns:* array (`[values...]`)
-|Name|Type|Purpose|
-|---|---|---|
-|None|||
-
-Returns the structure as a array.
-***
-> ### toString()
-*Returns:* string (`"string"`)
-|Name|Type|Purpose|
-|---|---|---|
-"divider"
-
-Returns the structure as a string.
+Adds a value to the end of the array, growing it if necessarry.
 ***
 ## Variables
 |Jump To|[`top`](#)|
 |---|---|
 
-* resize_Array - No description provided.
-* aggression - No description provided.
+* aggression - A multiplier for many extra elements will be allocated when the array resizes. Default: 1.33
 

@@ -3,11 +3,12 @@
 
 
 ### Arrays
-* [Array( size, *default )](https://github.com/Hyomoto/FASTv33/wiki/Array)
+* [Array( array/size, default )](https://github.com/Hyomoto/FASTv33/wiki/Array)
 * [ArrayList( size, *default )](https://github.com/Hyomoto/FASTv33/wiki/ArrayList)
 * [ArrayNumber( size, *default )](https://github.com/Hyomoto/FASTv33/wiki/ArrayNumber)
 * [ArrayString( size, *default )](https://github.com/Hyomoto/FASTv33/wiki/ArrayString)
 ### Data Structures
+* [DsChain()](https://github.com/Hyomoto/FASTv33/wiki/DsChain)
 * [DsLinkedList( values... )](https://github.com/Hyomoto/FASTv33/wiki/DsLinkedList)
 * [DsList()](https://github.com/Hyomoto/FASTv33/wiki/DsList)
 * [DsMap()](https://github.com/Hyomoto/FASTv33/wiki/DsMap)
@@ -15,10 +16,10 @@
 * [DsStack( values... )](https://github.com/Hyomoto/FASTv33/wiki/DsStack)
 * [DsTable()](https://github.com/Hyomoto/FASTv33/wiki/DsTable)
 * [DsTree()](https://github.com/Hyomoto/FASTv33/wiki/DsTree)
-* [DsWalkable()](https://github.com/Hyomoto/FASTv33/wiki/DsWalkable)
+* [DsWalkable( values... )](https://github.com/Hyomoto/FASTv33/wiki/DsWalkable)
 ### Parsing
-* [Parser( *string )](https://github.com/Hyomoto/FASTv33/wiki/Parser)
-* [StringFormatter( format )](https://github.com/Hyomoto/FASTv33/wiki/StringFormatter)
+* [Parser()](https://github.com/Hyomoto/FASTv33/wiki/Parser)
+* [StringFormatter( format_rules )](https://github.com/Hyomoto/FASTv33/wiki/StringFormatter)
 ### Events
 * [FAST_Event( FAST.event, delay, parameters, function )](https://github.com/Hyomoto/FASTv33/wiki/FAST_Event)
 ### Strings
@@ -26,6 +27,7 @@
 * [StringTime( seconds, decimals, format )](https://github.com/Hyomoto/FASTv33/wiki/StringTime)
 ### Default
 * [Feature( name, version, date, struct )](https://github.com/Hyomoto/FASTv33/wiki/Feature)
+* [GenericOutput( *function )](https://github.com/Hyomoto/FASTv33/wiki/GenericOutput)
 * [Pair( a, b )](https://github.com/Hyomoto/FASTv33/wiki/Pair)
 * [Surface( width, height, per_frame? )](https://github.com/Hyomoto/FASTv33/wiki/Surface)
 * [SystemOutput()](https://github.com/Hyomoto/FASTv33/wiki/SystemOutput)

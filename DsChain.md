@@ -1,7 +1,7 @@
-|Jump To|[`Go Back`]()|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
+|Jump To|[`Go Back`](https://github.com/Hyomoto/FASTv33/wiki/Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## DsChain()
-no description provided
+inheritable template, provides a standardized interface for dealing with linked /		data structures
 ```GML
 // no example provided
 ```
@@ -11,35 +11,55 @@ no description provided
 |None|||
 
 ## Methods
-|Jump To|[`top`](#)|[ChainLink](#chainlink-value-)|[clear](#clear)|[empty](#empty)|[size](#size)|[is](#is-type-)|[toArray](#toarray)|[toString](#tostring)|
+|Jump To|[`top`](#)|[ChainLink](#chainlink-value-)|[clear](#clear)|[empty](#empty)|[size](#size)|[toArray](#toarray)|[toString](#tostring-divider-)|[is](#is-type-)|
 |---|---|---|---|---|---|---|---|---|
 > ### ChainLink( value )
-*Returns:* N/A (`undefined`)
+*Returns:* ChainLink
 |Name|Type|Purpose|
 |---|---|---|
-|`value`|undef||
+|`value`|mixed|The value to store|
 
+A structure for holding and linking values as part of a DsChain.
 ***
 > ### clear()
-*Returns:* N/A (`undefined`)
+*Returns:* ChainLink
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
+Clears the chain, removing all links.
 ***
 > ### empty()
-*Returns:* N/A (`undefined`)
+*Returns:* boolean (`true` or `false`)
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
+Returns `true` if the structure has no links.
 ***
 > ### size()
-*Returns:* N/A (`undefined`)
+*Returns:* boolean (`true` or `false`)
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
+Returns the number of links in the structure.
+***
+> ### toArray()
+*Returns:* boolean (`true` or `false`)
+|Name|Type|Purpose|
+|---|---|---|
+|None|||
+
+Returns the structure as a array.
+***
+> ### toString( divider )
+*Returns:* string (`"string"`)
+|Name|Type|Purpose|
+|---|---|---|
+|`divider`|string|optional: The divider between each element. Default: ", "|
+
+Returns a comma-separated string(by default) of all values in the array.
 ***
 > ### is( type )
 *Returns:* boolean (`true` or `false`)
@@ -49,26 +69,10 @@ no description provided
 
 Returns `true` if the provided type is DsChain.
 ***
-> ### toArray()
-*Returns:* array (`[values...]`)
-|Name|Type|Purpose|
-|---|---|---|
-|None|||
-
-Returns the structure as a array.
-***
-> ### toString()
-*Returns:* string (`"string"`)
-|Name|Type|Purpose|
-|---|---|---|
-|None|||
-
-Returns the structure as a string.
-***
 ## Variables
 |Jump To|[`top`](#)|
 |---|---|
 
-* chain - No description provided.
-* links - No description provided.
+* chain - the first link the chain
+* links - the number of links in the chain
 
