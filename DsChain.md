@@ -22,7 +22,7 @@ inheritable template, provides a standardized interface for dealing with linked 
 A structure for holding and linking values as part of a DsChain.
 ***
 > ### clear()
-*Returns:* ChainLink
+*Returns:* N/A (`undefined`)
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
@@ -38,7 +38,7 @@ Clears the chain, removing all links.
 Returns `true` if the structure has no links.
 ***
 > ### size()
-*Returns:* boolean (`true` or `false`)
+*Returns:* N/A (`undefined`)
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
@@ -46,7 +46,7 @@ Returns `true` if the structure has no links.
 Returns the number of links in the structure.
 ***
 > ### toArray()
-*Returns:* boolean (`true` or `false`)
+*Returns:* array (`[values...]`)
 |Name|Type|Purpose|
 |---|---|---|
 |None|||

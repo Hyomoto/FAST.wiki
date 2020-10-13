@@ -27,7 +27,7 @@ show_debug_message( "Hello World!" );
 Tells the event it should only be run once. Can be called when the event is created, as it will still return the event.
 ***
 > ### discard()
-*Returns:* `self`
+*Returns:* N/A (`undefined`)
 |Name|Type|Purpose|
 |---|---|---|
 |None|||

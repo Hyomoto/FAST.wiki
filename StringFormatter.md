@@ -33,7 +33,7 @@ Processes the format into a set of rules the formatter can then use.
 Takes the input, applies the ruleset, and returns the modified string.
 ***
 > ### destroy()
-*Returns:* string (`"string"`)
+*Returns:* N/A (`undefined`)
 |Name|Type|Purpose|
 |---|---|---|
 |None|||

@@ -23,7 +23,7 @@ A garbage-collected, linear-traversable linked-list.
 Adds the given value to the list, and returns the link that contains it.
 ***
 > ### remove( link )
-*Returns:* ChainLink
+*Returns:* N/A (`undefined`)
 |Name|Type|Purpose|
 |---|---|---|
 |`link`|ChainLink|The link to remove.|

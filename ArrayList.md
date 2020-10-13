@@ -27,7 +27,7 @@ array.remove( 0 );
 
 ***
 > ### remove( index )
-*Returns:* `value`
+*Returns:* N/A (`undefined`)
 |Name|Type|Purpose|
 |---|---|---|
 |`index`|int|The index to remove|

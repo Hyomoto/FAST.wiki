@@ -33,7 +33,7 @@ Used as a template interface for constructors that inherit Array
 Returns the number of indexes in the array.
 ***
 > ### swap( a, b )
-*Returns:* int (`..0..`)
+*Returns:* N/A (`undefined`)
 |Name|Type|Purpose|
 |---|---|---|
 |`a`|int|The first position|
@@ -42,7 +42,7 @@ Returns the number of indexes in the array.
 Swaps the position of two values in the array.
 ***
 > ### unique()
-*Returns:* int (`..0..`)
+*Returns:* N/A (`undefined`)
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
@@ -99,7 +99,7 @@ Used to set an element in the array.
 Used to get an element from the array.
 ***
 > ### resize( size, default )
-*Returns:* Mixed
+*Returns:* N/A (`undefined`)
 |Name|Type|Purpose|
 |---|---|---|
 |`size`|int|The new size for the array|
@@ -107,7 +107,7 @@ Used to get an element from the array.
 
 ***
 > ### toArray()
-*Returns:* Mixed
+*Returns:* array (`[values...]`)
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
