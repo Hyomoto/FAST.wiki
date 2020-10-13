@@ -6,7 +6,7 @@ Will break up strings based on white space, and allow them to be read from much 
 var _parser = new Parser().parse( "Hello World!" )
 
 while( _parser.has_next() ) {
-show_debug_message( _parser.next() );
+	show_debug_message( _parser.next() );
 }
 ```
 ## Arguments

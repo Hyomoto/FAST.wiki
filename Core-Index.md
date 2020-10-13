@@ -29,7 +29,7 @@
 * [Feature( name, version, date, struct )](https://github.com/Hyomoto/FASTv33/wiki/Feature)
 * [GenericOutput( *function )](https://github.com/Hyomoto/FASTv33/wiki/GenericOutput)
 * [Pair( a, b )](https://github.com/Hyomoto/FASTv33/wiki/Pair)
-* [Surface( width, height, per_frame? )](https://github.com/Hyomoto/FASTv33/wiki/Surface)
+* [Surface( width, height )](https://github.com/Hyomoto/FASTv33/wiki/Surface)
 * [SystemOutput()](https://github.com/Hyomoto/FASTv33/wiki/SystemOutput)
 * [Timer( format, decimals )](https://github.com/Hyomoto/FASTv33/wiki/Timer)
 * [Vec2( x, y )](https://github.com/Hyomoto/FASTv33/wiki/Vec2)

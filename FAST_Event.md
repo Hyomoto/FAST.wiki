@@ -5,7 +5,7 @@ Creates a new event that will be run with the given periodicity. The FAST.events
  #### FAST.CREATE, FAST.GAME_END, FAST.ROOM_START, FAST.ROOM_END, FAST.STEP_BEGIN, FAST.STEP, FAST.STEP_END
 ```GML
 event = new FAST_Event( FAST.STEP, 30, undefined, function() {
-show_debug_message( "Hello World!" );
+    show_debug_message( "Hello World!" );
 });
 ```
 ## Arguments

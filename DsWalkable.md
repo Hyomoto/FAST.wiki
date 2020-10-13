@@ -8,7 +8,7 @@ A garbage-collected, linear-traversable linked-list with state memory. DsWalkabl
 walker = new DsWalkable( 1, 2, 3, 4, 5 );
 
 while( walker.has_next() ) {
-show_debug_message( walker.next() );
+  show_debug_message( walker.next() );
 }
 ```
 ## Arguments

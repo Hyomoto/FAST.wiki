@@ -3,9 +3,9 @@
 >## Array( array/size, default )
 A wrapper for primitive arrays and an interface for building more complex ones.
 ```GML
-array = new Array( 10, 0 );
-
-array = new Array( [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] );
+ array = new Array( 10, 0 );
+ 
+ array = new Array( [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] );
 ```
 ## Arguments
 |Name|Type|Purpose|

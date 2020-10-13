@@ -6,7 +6,7 @@ Timer provides the difference between two times in your program, when it is crea
 var _timer = new Timer( "$S seconds", 2 );
 
 if ( _timer.elapsed() > 100000 ) {
-show_debug_message( string( _timer ) );
+  show_debug_message( string( _timer ) );
 }
 ```
 ## Arguments

@@ -5,9 +5,9 @@
 
 generic File handling object
 ```GML
-var _file = new File();
-
-_file.write( "Hello World!" );
+ var _file = new File();
+ 
+ _file.write( "Hello World!" );
 ```
 ## Arguments
 |Name|Type|Purpose|
