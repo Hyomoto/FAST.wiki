@@ -109,8 +109,7 @@ Returns `true` if the provided type is Surface.
 |Jump To|[`top`](#)|
 |---|---|
 
-* surface - No description provided.
-* width - No description provided.
-* height - No description provided.
-* redraw - No description provided.
-
+* surface - the internal surface
+* width - the width of the surface, note: changing this will _not_ resize the surface! use resize() instead
+* height - the width of the surface, note: changing this will _not_ resize the surface! use resize() instead
+* redraw - when set to `true`, will trigger a surface redraw on the next frame
