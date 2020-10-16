@@ -13,6 +13,7 @@ provides a Gamepad interface that reflects the playstation controller layout
 ## Methods
 |Jump To|[`top`](#)|
 |---|---|
+
 No methods defined.
 ## Variables
 |Jump To|[`top`](#)|

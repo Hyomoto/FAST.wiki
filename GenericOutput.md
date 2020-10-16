@@ -24,4 +24,5 @@ No description.
 
 ## Variables
 |Jump To|[`top`](#)|
-|---|---|No variables defined.
+|---|---|
+No variables defined.
