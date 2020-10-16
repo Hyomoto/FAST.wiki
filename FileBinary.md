@@ -1,4 +1,4 @@
-|Jump To|[`Go Back`](File-Handling-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
+|Jump To|[`Go Back`](Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## FileBinary( filename, *read_only, *new? )
 no description provided

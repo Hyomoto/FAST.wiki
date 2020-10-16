@@ -1,4 +1,4 @@
-|Jump To|[`Go Back`](https://github.com/Hyomoto/FASTv33/wiki/Publisher-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
+|Jump To|[`Go Back`](Publisher-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## PublisherManager()
 no description provided
@@ -9,15 +9,4 @@ no description provided
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
-
-## Methods
-|Jump To|[`top`](#)|
-|---|---|
-
-No methods for this structure.
-## Variables
-|Jump To|[`top`](#)|
-|---|---|
-
-* instance - No description provided.
 

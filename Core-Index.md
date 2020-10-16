@@ -19,12 +19,26 @@
 * [DsWalkable( values... )](https://github.com/Hyomoto/FASTv33/wiki/DsWalkable)
 ### Parsing
 * [Parser()](https://github.com/Hyomoto/FASTv33/wiki/Parser)
-* [StringFormatter( format_rules )](https://github.com/Hyomoto/FASTv33/wiki/StringFormatter)
+* [StringFormatter( format_rules, _functions )](https://github.com/Hyomoto/FASTv33/wiki/StringFormatter)
 ### Events
+* [event_create( FAST.event, delay, parameters, function, *once )](https://github.com/Hyomoto/FASTv33/wiki/event_create)
 * [FAST_Event( FAST.event, delay, parameters, function )](https://github.com/Hyomoto/FASTv33/wiki/FAST_Event)
 ### Strings
 * [String( string )](https://github.com/Hyomoto/FASTv33/wiki/String)
 * [StringTime( seconds, decimals, format )](https://github.com/Hyomoto/FASTv33/wiki/StringTime)
+### Logging
+* [Logger( name, length, Outputs... )](https://github.com/Hyomoto/FASTv33/wiki/Logger)
+* [LogManager()](https://github.com/Hyomoto/FASTv33/wiki/LogManager)
+* [log_critical( id, event, values... )](https://github.com/Hyomoto/FASTv33/wiki/log_critical)
+* [log_debug( id, event, values... )](https://github.com/Hyomoto/FASTv33/wiki/log_debug)
+* [log_nonfatal( id, event, values... )](https://github.com/Hyomoto/FASTv33/wiki/log_nonfatal)
+* [log_notify( id, event, values... )](https://github.com/Hyomoto/FASTv33/wiki/log_notify)
+### Files
+* [File( *read_only )](https://github.com/Hyomoto/FASTv33/wiki/File)
+* [FileBinary( filename, *read_only, *new? )](https://github.com/Hyomoto/FASTv33/wiki/FileBinary)
+* [FileManager()](https://github.com/Hyomoto/FASTv33/wiki/FileManager)
+* [FileText( filename, *read_only, *new? )](https://github.com/Hyomoto/FASTv33/wiki/FileText)
+* [file_get_directory( directory, mask, sub_directories )](https://github.com/Hyomoto/FASTv33/wiki/file_get_directory)
 ### Default
 * [Feature( name, version, date, struct )](https://github.com/Hyomoto/FASTv33/wiki/Feature)
 * [GenericOutput( *function )](https://github.com/Hyomoto/FASTv33/wiki/GenericOutput)

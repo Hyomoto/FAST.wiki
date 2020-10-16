@@ -1,0 +1,12 @@
+|Jump To|[`Go Back`]()|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
+|---|---|---|---|---|
+>## string_to_real( value )
+converts the provided string into a int or real if possible, also accepts hex format
+```GML
+// no example provided
+```
+## Arguments
+|Name|Type|Purpose|
+|---|---|---|
+|value|`string`|the string to be converted|
+
