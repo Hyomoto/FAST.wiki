@@ -19,7 +19,7 @@
 * [DsWalkable( values... )](https://github.com/Hyomoto/FASTv33/wiki/DsWalkable)
 ### Functions
 * [array_concat( arrays... )](https://github.com/Hyomoto/FASTv33/wiki/array_concat)
-* [array_contains( array, value )](https://github.com/Hyomoto/FASTv33/wiki/array_contains( array, value ))
+* [array_contains( array, value )](https://github.com/Hyomoto/FASTv33/wiki/array_contains)
 * [array_difference( array, arrays... )](https://github.com/Hyomoto/FASTv33/wiki/array_difference)
 * [array_quicksort( array, start, end, ascending?, *pivot, *compare )](https://github.com/Hyomoto/FASTv33/wiki/array_quicksort)
 * [array_to_string( array, divider )](https://github.com/Hyomoto/FASTv33/wiki/array_to_string)
@@ -30,7 +30,7 @@
 * [string_con()](https://github.com/Hyomoto/FASTv33/wiki/string_con)
 * [string_explode( string, divider, trim )](https://github.com/Hyomoto/FASTv33/wiki/string_explode)
 * [string_explode_reverse( string, divider, trim )](https://github.com/Hyomoto/FASTv33/wiki/string_explode_reverse)
-* [string_find_first( chars, string, start )](https://github.com/Hyomoto/FASTv33/wiki/string_find_first( chars, string, start ))
+* [string_find_first( chars, string, start )](https://github.com/Hyomoto/FASTv33/wiki/string_find_first)
 * [string_justify( string, spaces, alignment, *character )](https://github.com/Hyomoto/FASTv33/wiki/string_justify)
 * [string_to_real( value )](https://github.com/Hyomoto/FASTv33/wiki/string_to_real)
 * [string_trim( string )](https://github.com/Hyomoto/FASTv33/wiki/string_trim)
