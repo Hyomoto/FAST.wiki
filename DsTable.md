@@ -1,4 +1,4 @@
-|Jump To|[`Go Back`](https://github.com/Hyomoto/FASTv33/wiki/Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
+|Jump To|[`Go Back`](Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## DsTable()
 no description provided
@@ -11,139 +11,152 @@ no description provided
 |None|||
 
 ## Methods
-|Jump To|[`top`](#)|[add](#add-key-value-)|[empty](#empty)|[size](#size)|[find_value_by_key](#find_value_by_key-key-*undefined-)|[find_key_by_value](#find_key_by_value-value-)|[find_index_by_value](#find_index_by_value-value-)|[find_value_by_index](#find_value_by_index-index-)|[replace_by_key](#replace_by_key-key-value-)|[replace_by_index](#replace_by_index-index-value-)|
+|Jump To|[`top`](#)|[**add**](#add-_key-_value-)|[**empty**](#empty)|[**size**](#size)|[**find_value_by_key**](#find_value_by_key-key-*undefined-)|[**find_key_by_value**](#find_key_by_value-_value-)|[**find_index_by_value**](#find_index_by_value-_value-)|[**find_value_by_index**](#find_value_by_index-_index-)|[**replace_by_key**](#replace_by_key-_key-_value-)|[**replace_by_index**](#replace_by_index-_index-_value-)|
 |---|---|---|---|---|---|---|---|---|---|---|
-||[**first_key**](#first_key)|[**next_key**](#next_key-key-)|[**remove_by_key**](#remove_by_key-key-)|[**remove_by_index**](#remove_by_index-index-)|[**is**](#is-type-)|[**toArray**](#toarray)|[**toString**](#tostring)|[**destroy**](#destroy)|
-> ### add( key, value )
-*Returns:* N/A (`undefined`)
+[**first_key**](#first_key)|[**next_key**](#next_key-_key-)|[**remove_by_key**](#remove_by_key-_key-)|[**remove_by_index**](#remove_by_index-_index-)|[**destroy**](#destroy)|[**toArray**](#toArray)|[**toString**](#toString)|[**is**](#is-_data_type-)|
+> ### add( _key, _value )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`key`|undef||
-|`value`|undef||
+|_key|`undef`|none provided|
+|_value|`undef`|none provided|
 
+No description.
 ***
 > ### empty()
-*Returns:* N/A (`undefined`)
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
+No description.
 ***
 > ### size()
-*Returns:* N/A (`undefined`)
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
+No description.
 ***
 > ### find_value_by_key( key, *undefined )
-*Returns:* N/A (`undefined`)
+*Returns:* N/A 'undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`key`|undef||
-|`*undefined`|undef||
+|key|`undef`|none provided|
+|*undefined|`undef`|none provided|
 
+no description provided
 ***
-> ### find_key_by_value( value )
-*Returns:* N/A (`undefined`)
+> ### find_key_by_value( _value )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`value`|undef||
+|_value|`undef`|none provided|
 
+No description.
 ***
-> ### find_index_by_value( value )
-*Returns:* N/A (`undefined`)
+> ### find_index_by_value( _value )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`value`|undef||
+|_value|`undef`|none provided|
 
+No description.
 ***
-> ### find_value_by_index( index )
-*Returns:* N/A (`undefined`)
+> ### find_value_by_index( _index )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`index`|undef||
+|_index|`undef`|none provided|
 
+No description.
 ***
-> ### replace_by_key( key, value )
-*Returns:* N/A (`undefined`)
+> ### replace_by_key( _key, _value )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`key`|undef||
-|`value`|undef||
+|_key|`undef`|none provided|
+|_value|`undef`|none provided|
 
+No description.
 ***
-> ### replace_by_index( index, value )
-*Returns:* N/A (`undefined`)
+> ### replace_by_index( _index, _value )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`index`|undef||
-|`value`|undef||
+|_index|`undef`|none provided|
+|_value|`undef`|none provided|
 
+No description.
 ***
 > ### first_key()
-*Returns:* N/A (`undefined`)
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
+No description.
 ***
-> ### next_key( key )
-*Returns:* N/A (`undefined`)
+> ### next_key( _key )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`key`|undef||
+|_key|`undef`|none provided|
 
+No description.
 ***
-> ### remove_by_key( key )
-*Returns:* N/A (`undefined`)
+> ### remove_by_key( _key )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`key`|undef||
+|_key|`undef`|none provided|
 
+No description.
 ***
-> ### remove_by_index( index )
-*Returns:* N/A (`undefined`)
+> ### remove_by_index( _index )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`index`|undef||
+|_index|`undef`|none provided|
 
-***
-> ### is( type )
-*Returns:* boolean (`true` or `false`)
-|Name|Type|Purpose|
-|---|---|---|
-|`type`|struct id|The structure type to compare this against.|
-
-Returns `true` if the provided type is DsTable.
-***
-> ### toArray()
-*Returns:* array (`[values...]`)
-|Name|Type|Purpose|
-|---|---|---|
-|None|||
-
-Returns the structure as a array.
-***
-> ### toString()
-*Returns:* string (`"string"`)
-|Name|Type|Purpose|
-|---|---|---|
-|None|||
-
-Returns the structure as a string.
+No description.
 ***
 > ### destroy()
-*Returns:* N/A (`undefined`)
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
+No description.
 ***
+> ### toArray()
+*Returns:* N/A `undefined`
+|Name|Type|Purpose|
+|---|---|---|
+|None|||
+
+No description.
+***
+> ### toString()
+*Returns:* N/A `undefined`
+|Name|Type|Purpose|
+|---|---|---|
+|None|||
+
+No description.
+***
+> ### is( _data_type )
+*Returns:* N/A `undefined`
+|Name|Type|Purpose|
+|---|---|---|
+|_data_type|`undef`|none provided|
+
+No description.
+***
+
 ## Variables
 |Jump To|[`top`](#)|
 |---|---|
-
-* map - No description provided.
-* list - No description provided.
-
+* map - none provided
+* list - none provided

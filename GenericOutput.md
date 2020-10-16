@@ -1,4 +1,4 @@
-|Jump To|[`Go Back`](https://github.com/Hyomoto/FASTv33/wiki/Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
+|Jump To|[`Go Back`](Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## GenericOutput( *function )
 inheritable template, provides a standardized way for dealing with /		structures that can be written to
@@ -8,48 +8,20 @@ inheritable template, provides a standardized way for dealing with /		structures
 ## Arguments
 |Name|Type|Purpose|
 |---|---|---|
-|`*function`|method|if provided, overrides the "write" function|
+|*function|`method`|if provided, overrides the "write" function|
+No variables defined.
 ## Methods
-|Jump To|[`top`](#)|[write](#write)|[close](#close)|[clear](#clear)|[save](#save)|[size](#size)|
-|---|---|---|---|---|---|---|
+|Jump To|[`top`](#)|[**write**](#write)|
+|---|---|---|
 > ### write()
-*Returns:* N/A (`undefined`)
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
+No description.
 ***
-> ### close()
-*Returns:* N/A (`undefined`)
-|Name|Type|Purpose|
-|---|---|---|
-|None|||
 
-***
-> ### clear()
-*Returns:* N/A (`undefined`)
-|Name|Type|Purpose|
-|---|---|---|
-|None|||
-
-***
-> ### save()
-*Returns:* N/A (`undefined`)
-|Name|Type|Purpose|
-|---|---|---|
-|None|||
-
-***
-> ### size()
-*Returns:* N/A (`undefined`)
-|Name|Type|Purpose|
-|---|---|---|
-|None|||
-
-***
 ## Variables
 |Jump To|[`top`](#)|
 |---|---|
-
-No variables for this structure.
-

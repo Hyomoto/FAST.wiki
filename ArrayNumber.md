@@ -1,8 +1,6 @@
-|Jump To|[`Go Back`](https://github.com/Hyomoto/FASTv33/wiki/Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
+|Jump To|[`Go Back`](Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## ArrayNumber( size, *default )
-*Implements:* [Array()](https://github.com/Hyomoto/FASTv33/wiki/Array)
-
 no description provided
 ```GML
 // no example provided
@@ -10,57 +8,63 @@ no description provided
 ## Arguments
 |Name|Type|Purpose|
 |---|---|---|
-|`size`|undef||
-|`*default`|undef||
+|size|`undef`|none provided|
+|*default|`undef`|none provided|
+
 ## Methods
-|Jump To|[`top`](#)|[set](#set-index-value-)|[sum](#sum)|[lowest](#lowest)|[highest](#highest)|[average](#average)|[sort](#sort-ascending-)|
+|Jump To|[`top`](#)|[**set**](#set-_index-_value-)|[**sum**](#sum)|[**lowest**](#lowest)|[**highest**](#highest)|[**average**](#average)|[**sort**](#sort-_ascending-)|
 |---|---|---|---|---|---|---|---|
-> ### set( index, value )
-*Returns:* N/A (`undefined`)
+> ### set( _index, _value )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`index`|undef||
-|`value`|undef||
+|_index|`undef`|none provided|
+|_value|`undef`|none provided|
 
+No description.
 ***
 > ### sum()
-*Returns:* N/A (`undefined`)
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
+No description.
 ***
 > ### lowest()
-*Returns:* N/A (`undefined`)
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
+No description.
 ***
 > ### highest()
-*Returns:* N/A (`undefined`)
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
+No description.
 ***
 > ### average()
-*Returns:* N/A (`undefined`)
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
+No description.
 ***
-> ### sort( ascending )
-*Returns:* N/A (`undefined`)
+> ### sort( _ascending )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`ascending`|undef||
+|_ascending|`undef`|none provided|
 
+No description.
 ***
+
 ## Variables
 |Jump To|[`top`](#)|
 |---|---|
-
-* set_Array - No description provided.
-
+* set_Array - none provided

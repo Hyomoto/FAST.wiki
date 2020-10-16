@@ -1,8 +1,6 @@
 |Jump To|[`Go Back`]()|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## ShapePolygon( x0, y0 )
-*Implements:* [Shape()](https://github.com/Hyomoto/FASTv33/wiki/Shape)
-
 no description provided
 ```GML
 // no example provided
@@ -10,44 +8,47 @@ no description provided
 ## Arguments
 |Name|Type|Purpose|
 |---|---|---|
-|`x0`|undef||
-|`y0`|undef||
+|x0|`undef`|none provided|
+|y0|`undef`|none provided|
+
 ## Methods
-|Jump To|[`top`](#)|[get_point](#get_point-int-)|[inside](#inside-x0-y0-)|[draw](#draw-x-y-outline-)|
+|Jump To|[`top`](#)|[**get_point**](#get_point-_int-)|[**inside**](#inside-x0-y0-)|[**draw**](#draw-_x-_y-_outline-)|
 |---|---|---|---|---|
-> ### get_point( int )
-*Returns:* N/A (`undefined`)
+> ### get_point( _int )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`int`|undef||
+|_int|`undef`|none provided|
 
+No description.
 ***
 > ### inside( x0, y0 )
-*Returns:* N/A (`undefined`)
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`x0`|undef||
-|`y0`|undef||
+|x0|`undef`|none provided|
+|y0|`undef`|none provided|
 
+No description.
 ***
-> ### draw( x, y, outline )
-*Returns:* N/A (`undefined`)
+> ### draw( _x, _y, _outline )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`x`|undef||
-|`y`|undef||
-|`outline`|undef||
+|_x|`undef`|none provided|
+|_y|`undef`|none provided|
+|_outline|`undef`|none provided|
 
+No description.
 ***
+
 ## Variables
 |Jump To|[`top`](#)|
 |---|---|
-
-* points - No description provided.
-* xp - No description provided.
-* yp - No description provided.
-* xp[ _next ] - No description provided.
-* yp[ _next ] - No description provided.
-* x - No description provided.
-* y - No description provided.
-
+* points - none provided
+* xp - none provided
+* yp - none provided
+* xp[ _next ] - _next ]
+* yp[ _next ] - _next ]
+* x - none provided
+* y - none provided

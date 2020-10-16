@@ -1,8 +1,6 @@
-|Jump To|[`Go Back`](https://github.com/Hyomoto/FASTv33/wiki/Publisher-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
+|Jump To|[`Go Back`](Publisher-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## PublisherChannel()
-*Implements:* [DsLinkedList()](https://github.com/Hyomoto/FASTv33/wiki/DsLinkedList)
-
 no description provided
 ```GML
 // no example provided
@@ -11,28 +9,27 @@ no description provided
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
-
+No variables defined.
 ## Methods
-|Jump To|[`top`](#)|[notify](#notify-message-)|[is](#is-type-)|
+|Jump To|[`top`](#)|[**notify**](#notify-_message-)|[**is**](#is-_data_type-)|
 |---|---|---|---|
-> ### notify( message )
-*Returns:* N/A (`undefined`)
+> ### notify( _message )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`message`|undef||
+|_message|`undef`|none provided|
 
+No description.
 ***
-> ### is( type )
-*Returns:* boolean (`true` or `false`)
+> ### is( _data_type )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`type`|struct id|The structure type to compare this against.|
+|_data_type|`undef`|none provided|
 
-Returns `true` if the provided type is PublisherChannel.
+No description.
 ***
+
 ## Variables
 |Jump To|[`top`](#)|
 |---|---|
-
-No variables for this structure.
-

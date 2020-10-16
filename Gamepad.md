@@ -1,4 +1,4 @@
-|Jump To|[`Go Back`](https://github.com/Hyomoto/FASTv33/wiki/Input-Handling-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
+|Jump To|[`Go Back`](Input-Handling-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## Gamepad()
 no description provided
@@ -11,36 +11,38 @@ no description provided
 |None|||
 
 ## Methods
-|Jump To|[`top`](#)|[input](#input-constant-gamepad-)|[inputAxis](#inputaxis-axish-axisv-gamepad-)|[set_deadzone](#set_deadzone-amount-)|
+|Jump To|[`top`](#)|[**input**](#input-_constant-_gamepad-)|[**inputAxis**](#inputAxis-_axish-_axisv-_gamepad-)|[**set_deadzone**](#set_deadzone-_amount-)|
 |---|---|---|---|---|
-> ### input( constant, gamepad )
-*Returns:* N/A (`undefined`)
+> ### input( _constant, _gamepad )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`constant`|undef||
-|`gamepad`|undef||
+|_constant|`undef`|none provided|
+|_gamepad|`undef`|none provided|
 
+No description.
 ***
-> ### inputAxis( axish, axisv, gamepad )
-*Returns:* N/A (`undefined`)
+> ### inputAxis( _axish, _axisv, _gamepad )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`axish`|undef||
-|`axisv`|undef||
-|`gamepad`|undef||
+|_axish|`undef`|none provided|
+|_axisv|`undef`|none provided|
+|_gamepad|`undef`|none provided|
 
+No description.
 ***
-> ### set_deadzone( amount )
-*Returns:* N/A (`undefined`)
+> ### set_deadzone( _amount )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`amount`|undef||
+|_amount|`undef`|none provided|
 
+No description.
 ***
+
 ## Variables
 |Jump To|[`top`](#)|
 |---|---|
-
-* port - No description provided.
-* padIndex - No description provided.
-
+* port - none provided
+* padIndex - none provided

@@ -1,4 +1,4 @@
-|Jump To|[`Go Back`](https://github.com/Hyomoto/FASTv33/wiki/Scripting-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
+|Jump To|[`Go Back`](Scripting-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## ScriptEngine( name, filepath, *debug? )
 no description provided
@@ -8,145 +8,158 @@ no description provided
 ## Arguments
 |Name|Type|Purpose|
 |---|---|---|
-|`name`|undef||
-|`filepath`|undef||
-|`*debug?`|undef||
+|name|`undef`|none provided|
+|filepath|`undef`|none provided|
+|*debug?|`undef`|none provided|
+
 ## Methods
-|Jump To|[`top`](#)|[inherit](#inherit)|[execute_string](#execute_string-expression-)|[execute](#execute-name-)|[load_async](#load_async-filename-reload-period-format-sub-)|[load](#load-filename-reload-format-sub-)|[log](#log-event-)|[get_value](#get_value-key-)|[set_value](#set_value-key-value-)|[get_queue](#get_queue)|
+|Jump To|[`top`](#)|[**inherit**](#inherit)|[**execute_string**](#execute_string-_expression-)|[**execute**](#execute-_name-)|[**load_async**](#load_async-_filename-_reload-_period-_format-_sub-)|[**load**](#load-_filename-_reload-_format-_sub-)|[**log**](#log-_event-)|[**get_value**](#get_value-_key-)|[**set_value**](#set_value-_key-_value-)|[**get_queue**](#get_queue)|
 |---|---|---|---|---|---|---|---|---|---|---|
-||[**set_queue**](#set_queue-queue-)|[**proceed**](#proceed)|[**is_running**](#is_running)|[**is_waiting**](#is_waiting)|[**is**](#is-type-)|[**toString**](#tostring)|
+[**set_queue**](#set_queue-_queue-)|[**proceed**](#proceed)|[**is_running**](#is_running)|[**is_waiting**](#is_waiting)|[**is**](#is-_data_type-)|[**toString**](#toString)|
 > ### inherit()
-*Returns:* N/A (`undefined`)
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
+No description.
 ***
-> ### execute_string( expression )
-*Returns:* N/A (`undefined`)
+> ### execute_string( _expression )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`expression`|undef||
+|_expression|`undef`|none provided|
 
+No description.
 ***
-> ### execute( name )
-*Returns:* N/A (`undefined`)
+> ### execute( _name )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`name`|undef||
+|_name|`undef`|none provided|
 
+No description.
 ***
-> ### load_async( filename, reload, period, format, sub )
-*Returns:* N/A (`undefined`)
+> ### load_async( _filename, _reload, _period, _format, _sub )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`filename`|undef||
-|`reload`|undef||
-|`period`|undef||
-|`format`|undef||
-|`sub`|undef||
+|_filename|`undef`|none provided|
+|_reload|`undef`|none provided|
+|_period|`undef`|none provided|
+|_format|`undef`|none provided|
+|_sub|`undef`|none provided|
 
+No description.
 ***
-> ### load( filename, reload, format, sub )
-*Returns:* N/A (`undefined`)
+> ### load( _filename, _reload, _format, _sub )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`filename`|undef||
-|`reload`|undef||
-|`format`|undef||
-|`sub`|undef||
+|_filename|`undef`|none provided|
+|_reload|`undef`|none provided|
+|_format|`undef`|none provided|
+|_sub|`undef`|none provided|
 
+No description.
 ***
-> ### log( event )
-*Returns:* N/A (`undefined`)
+> ### log( _event )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`event`|undef||
+|_event|`undef`|none provided|
 
+No description.
 ***
-> ### get_value( key )
-*Returns:* N/A (`undefined`)
+> ### get_value( _key )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`key`|undef||
+|_key|`undef`|none provided|
 
+No description.
 ***
-> ### set_value( key, value )
-*Returns:* N/A (`undefined`)
+> ### set_value( _key, _value )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`key`|undef||
-|`value`|undef||
+|_key|`undef`|none provided|
+|_value|`undef`|none provided|
 
+No description.
 ***
 > ### get_queue()
-*Returns:* N/A (`undefined`)
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
+No description.
 ***
-> ### set_queue( queue )
-*Returns:* N/A (`undefined`)
+> ### set_queue( _queue )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`queue`|undef||
+|_queue|`undef`|none provided|
 
+No description.
 ***
 > ### proceed()
-*Returns:* N/A (`undefined`)
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
+No description.
 ***
 > ### is_running()
-*Returns:* N/A (`undefined`)
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
+No description.
 ***
 > ### is_waiting()
-*Returns:* N/A (`undefined`)
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
+No description.
 ***
-> ### is( type )
-*Returns:* boolean (`true` or `false`)
+> ### is( _data_type )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`type`|struct id|The structure type to compare this against.|
+|_data_type|`undef`|none provided|
 
-Returns `true` if the provided type is ScriptEngine.
+No description.
 ***
 > ### toString()
-*Returns:* string (`"string"`)
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-Returns the structure as a string.
+No description.
 ***
+
 ## Variables
 |Jump To|[`top`](#)|
 |---|---|
-
-* manager - No description provided.
-* executionStack - No description provided.
-* executionStop - No description provided.
-* parseQueue - No description provided.
-* values - No description provided.
-* funcs - No description provided.
-* scripts - No description provided.
-* errors - No description provided.
-* queue - No description provided.
-* stack - No description provided.
-* wait - No description provided.
-* debug - No description provided.
-* name - No description provided.
-* execution - No description provided.
-* event - No description provided.
-
+* manager - none provided
+* executionStack - none provided
+* executionStop - none provided
+* parseQueue - none provided
+* values - none provided
+* funcs - none provided
+* scripts - none provided
+* errors - none provided
+* queue - none provided
+* stack - none provided
+* wait - none provided
+* debug - none provided
+* name - none provided
+* execution - none provided
+* event - none provided

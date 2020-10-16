@@ -1,8 +1,6 @@
-|Jump To|[`Go Back`](https://github.com/Hyomoto/FASTv33/wiki/Input-Handling-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
+|Jump To|[`Go Back`](Input-Handling-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## MouseWheel( constant )
-*Implements:* [GenericInput()](https://github.com/Hyomoto/FASTv33/wiki/GenericInput)
-
 no description provided
 ```GML
 // no example provided
@@ -10,20 +8,20 @@ no description provided
 ## Arguments
 |Name|Type|Purpose|
 |---|---|---|
-|`constant`|undef||
+|constant|`undef`|none provided|
+No variables defined.
 ## Methods
-|Jump To|[`top`](#)|[down](#down)|
+|Jump To|[`top`](#)|[**down**](#down)|
 |---|---|---|
 > ### down()
-*Returns:* N/A (`undefined`)
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
+No description.
 ***
+
 ## Variables
 |Jump To|[`top`](#)|
 |---|---|
-
-No variables for this structure.
-

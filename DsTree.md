@@ -1,4 +1,4 @@
-|Jump To|[`Go Back`](https://github.com/Hyomoto/FASTv33/wiki/Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
+|Jump To|[`Go Back`](Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## DsTree()
 DsTree is a traversable tree-like data structure
@@ -11,95 +11,103 @@ DsTree is a traversable tree-like data structure
 |None|||
 
 ## Methods
-|Jump To|[`top`](#)|[seek](#seek-path-)|[lock](#lock-path-)|[unlock](#unlock-path-)|[destroy](#destroy)|[size](#size-links-)|[get](#get-path-undefined-)|[set](#set-path-value-type-)|[copy](#copy-target-)|[remove](#remove-key-)|
+|Jump To|[`top`](#)|[**seek**](#seek-_path-)|[**lock**](#lock-_path-)|[**unlock**](#unlock-_path-)|[**destroy**](#destroy)|[**size**](#size-_links-)|[**get**](#get-_path-_undefined-)|[**set**](#set-_path-_value-_type-)|[**copy**](#copy-_target-)|[**remove**](#remove-_key-)|
 |---|---|---|---|---|---|---|---|---|---|---|
-||[**is**](#is-type-)|[**toString**](#tostring)|
-> ### seek( path )
-*Returns:* N/A (`undefined`)
+[**is**](#is-_data_type-)|[**toString**](#toString)|
+> ### seek( _path )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`path`|undef||
+|_path|`undef`|none provided|
 
+No description.
 ***
-> ### lock( path )
-*Returns:* N/A (`undefined`)
+> ### lock( _path )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`path`|undef||
+|_path|`undef`|none provided|
 
+No description.
 ***
-> ### unlock( path )
-*Returns:* N/A (`undefined`)
+> ### unlock( _path )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`path`|undef||
+|_path|`undef`|none provided|
 
+No description.
 ***
 > ### destroy()
-*Returns:* N/A (`undefined`)
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
+No description.
 ***
-> ### size( links )
-*Returns:* N/A (`undefined`)
+> ### size( _links )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`links`|undef||
+|_links|`undef`|none provided|
 
+No description.
 ***
-> ### get( path, undefined )
-*Returns:* N/A (`undefined`)
+> ### get( _path, _undefined )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`path`|undef||
-|`undefined`|undef||
+|_path|`undef`|none provided|
+|_undefined|`undef`|none provided|
 
+No description.
 ***
-> ### set( path, value, type )
-*Returns:* N/A (`undefined`)
+> ### set( _path, _value, _type )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`path`|undef||
-|`value`|undef||
-|`type`|undef||
+|_path|`undef`|none provided|
+|_value|`undef`|none provided|
+|_type|`undef`|none provided|
 
+No description.
 ***
-> ### copy( target )
-*Returns:* N/A (`undefined`)
+> ### copy( _target )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`target`|undef||
+|_target|`undef`|none provided|
 
+No description.
 ***
-> ### remove( key )
-*Returns:* N/A (`undefined`)
+> ### remove( _key )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`key`|undef||
+|_key|`undef`|none provided|
 
+No description.
 ***
-> ### is( type )
-*Returns:* boolean (`true` or `false`)
+> ### is( _data_type )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`type`|struct id|The structure type to compare this against.|
+|_data_type|`undef`|none provided|
 
-Returns `true` if the provided type is DsTree.
+No description.
 ***
 > ### toString()
-*Returns:* string (`"string"`)
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-Returns the structure as a string.
+No description.
 ***
+
 ## Variables
 |Jump To|[`top`](#)|
 |---|---|
-
-* table - No description provided.
-* branch - No description provided.
-
+* table - none provided
+* branch - none provided

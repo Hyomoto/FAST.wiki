@@ -1,4 +1,4 @@
-|Jump To|[`Go Back`](https://github.com/Hyomoto/FASTv33/wiki/Logging-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
+|Jump To|[`Go Back`](Logging-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## Logger( name, length, Outputs... )
 no description provided
@@ -8,55 +8,58 @@ no description provided
 ## Arguments
 |Name|Type|Purpose|
 |---|---|---|
-|`name`|undef||
-|`length`|undef||
-|`Outputs...`|undef||
+|name|`undef`|none provided|
+|length|`undef`|none provided|
+|Outputs...|`undef`|none provided|
+
 ## Methods
-|Jump To|[`top`](#)|[toString](#tostring)|[write](#write-value-)|[close](#close-value-)|[clear](#clear-value-)|[is](#is-type-)|
+|Jump To|[`top`](#)|[**toString**](#toString)|[**write**](#write-_value-)|[**close**](#close-_value-)|[**clear**](#clear-_value-)|[**is**](#is-_data_type-)|
 |---|---|---|---|---|---|---|
 > ### toString()
-*Returns:* string (`"string"`)
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-Returns the structure as a string.
+No description.
 ***
-> ### write( value )
-*Returns:* N/A (`undefined`)
+> ### write( _value )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`value`|undef||
+|_value|`undef`|none provided|
 
+No description.
 ***
-> ### close( value )
-*Returns:* N/A (`undefined`)
+> ### close( _value )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`value`|undef||
+|_value|`undef`|none provided|
 
+No description.
 ***
-> ### clear( value )
-*Returns:* N/A (`undefined`)
+> ### clear( _value )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`value`|undef||
+|_value|`undef`|none provided|
 
+No description.
 ***
-> ### is( type )
-*Returns:* boolean (`true` or `false`)
+> ### is( _data_type )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`type`|struct id|The structure type to compare this against.|
+|_data_type|`undef`|none provided|
 
-Returns `true` if the provided type is Logger.
+No description.
 ***
+
 ## Variables
 |Jump To|[`top`](#)|
 |---|---|
-
-* outputs - No description provided.
-* name - No description provided.
-* length - No description provided.
-* writeAt - No description provided.
-
+* outputs - none provided
+* name - none provided
+* length - none provided
+* writeAt - none provided

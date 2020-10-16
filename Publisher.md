@@ -1,4 +1,4 @@
-|Jump To|[`Go Back`](https://github.com/Hyomoto/FASTv33/wiki/Publisher-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
+|Jump To|[`Go Back`](Publisher-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## Publisher()
 Creates a publisher-subscriber.
@@ -11,57 +11,61 @@ Creates a publisher-subscriber.
 |None|||
 
 ## Methods
-|Jump To|[`top`](#)|[channel_notify](#channel_notify-channel-message-)|[channel_add](#channel_add-channel-)|[channel_remove](#channel_remove-channel-)|[subscriber_add](#subscriber_add-channel-function-)|[subscriber_remove](#subscriber_remove-channel-subscriber-)|[toString](#tostring)|
+|Jump To|[`top`](#)|[**channel_notify**](#channel_notify-_channel-_message-)|[**channel_add**](#channel_add-_channel-)|[**channel_remove**](#channel_remove-_channel-)|[**subscriber_add**](#subscriber_add-_channel-_function-)|[**subscriber_remove**](#subscriber_remove-_channel-_subscriber-)|[**toString**](#toString)|
 |---|---|---|---|---|---|---|---|
-> ### channel_notify( channel, message )
-*Returns:* N/A (`undefined`)
+> ### channel_notify( _channel, _message )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`channel`|undef||
-|`message`|undef||
+|_channel|`undef`|none provided|
+|_message|`undef`|none provided|
 
+No description.
 ***
-> ### channel_add( channel )
-*Returns:* N/A (`undefined`)
+> ### channel_add( _channel )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`channel`|undef||
+|_channel|`undef`|none provided|
 
+No description.
 ***
-> ### channel_remove( channel )
-*Returns:* N/A (`undefined`)
+> ### channel_remove( _channel )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`channel`|undef||
+|_channel|`undef`|none provided|
 
+No description.
 ***
-> ### subscriber_add( channel, function )
-*Returns:* N/A (`undefined`)
+> ### subscriber_add( _channel, _function )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`channel`|undef||
-|`function`|undef||
+|_channel|`undef`|none provided|
+|_function|`undef`|none provided|
 
+No description.
 ***
-> ### subscriber_remove( channel, subscriber )
-*Returns:* N/A (`undefined`)
+> ### subscriber_remove( _channel, _subscriber )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`channel`|undef||
-|`subscriber`|undef||
+|_channel|`undef`|none provided|
+|_subscriber|`undef`|none provided|
 
+No description.
 ***
 > ### toString()
-*Returns:* string (`"string"`)
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-Returns the structure as a string.
+No description.
 ***
+
 ## Variables
 |Jump To|[`top`](#)|
 |---|---|
-
-* channels - No description provided.
-
+* channels - none provided

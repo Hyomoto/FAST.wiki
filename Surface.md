@@ -1,8 +1,9 @@
-|Jump To|[`Go Back`](https://github.com/Hyomoto/FASTv33/wiki/Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
+|Jump To|[`Go Back`](Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## Surface( width, height )
-Creates an internally managed surface with some optional optimizations.
+Creates an internally managed surface with some optional optimizations. In the example, the surface is cached and will only update when it's called to, or if the surface goes missing in memory.
 ```GML
+
  if ( surface.update() ) {
   surface.set();
     draw_clear( c_white );
@@ -13,26 +14,27 @@ surface.draw( 0, 0 );
 ## Arguments
 |Name|Type|Purpose|
 |---|---|---|
-|`width`|undef||
-|`height`|undef||
+|width|`int`|none provided|
+|height|`int`|none provided|
+
 ## Methods
-|Jump To|[`top`](#)|[create](#create)|[resize](#resize-width-height-)|[update](#update-forced-)|[draw](#draw-x-y-)|[draw_part](#draw_part-left-top-right-bottom-x-y-)|[set](#set)|[refresh](#refresh)|[reset](#reset)|[free](#free)|
+|Jump To|[`top`](#)|[**create**](#create)|[**resize**](#resize-_width-_height-)|[**update**](#update-forced-)|[**draw**](#draw-_x-_y-)|[**draw_part**](#draw_part-left-top-right-bottom-_x-_y-)|[**set**](#set)|[**reset**](#reset)|[**free**](#free)|[**is**](#is-_data_type-)|
 |---|---|---|---|---|---|---|---|---|---|---|
-||[**is**](#is-type-)|
+
 > ### create()
-*Returns:* N/A (`undefined`)
+*Returns:* N/A 'undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
 Recreates the internal surface
 ***
-> ### resize( width, height )
-*Returns:* N/A (`undefined`)
+> ### resize( _width, _height )
+*Returns:* N/A 'undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`width`|undef||
-|`height`|undef||
+|_width|`undef`|none provided|
+|_height|`undef`|none provided|
 
 Resizes the internal surface, will trigger a recreation of the surface.
 ***
@@ -40,49 +42,42 @@ Resizes the internal surface, will trigger a recreation of the surface.
 *Returns:* boolean (`true` or `false`)
 |Name|Type|Purpose|
 |---|---|---|
-|`forced`|bool|Forces the surface to update, Default: false|
+|forced|`bool`|Forces the surface to update, Default: false|
 
 Returns whether or not this surface needs to be updated.  This will return true if the internal surface has not been created, or has been freed, redraw is flagged, or `forced` is set to true.
 ***
-> ### draw( x, y )
-*Returns:* N/A (`undefined`)
+> ### draw( _x, _y )
+*Returns:* N/A 'undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`x`|undef||
-|`y`|undef||
+|_x|`undef`|none provided|
+|_y|`undef`|none provided|
 
 Draws the surface at the given coordinates
 ***
-> ### draw_part( left, top, right, bottom, x, y )
-*Returns:* N/A (`undefined`)
+> ### draw_part( left, top, right, bottom, _x, _y )
+*Returns:* N/A 'undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`left`|int|The left side of the part to draw|
-|`top`|int|The top side of the part to draw|
-|`right`|int|The right side of the part to draw|
-|`bottom`|int|The bottom side of the part to draw|
-|`x`|undef||
-|`y`|undef||
+|left|`int`|The left side of the part to draw|
+|top|`int`|The top side of the part to draw|
+|right|`int`|The right side of the part to draw|
+|bottom|`int`|The bottom side of the part to draw|
+|_x|`undef`|none provided|
+|_y|`undef`|none provided|
 
 Draws the defined part of the surface at the given coordinates
 ***
 > ### set()
-*Returns:* N/A (`undefined`)
+*Returns:* N/A 'undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
 The same as calling `surface_set_target( surface )`
 ***
-> ### refresh()
-*Returns:* N/A (`undefined`)
-|Name|Type|Purpose|
-|---|---|---|
-|None|||
-
-***
 > ### reset()
-*Returns:* N/A (`undefined`)
+*Returns:* N/A 'undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
@@ -90,27 +85,26 @@ The same as calling `surface_set_target( surface )`
 The same as calling `surface_set_target( surface )`
 ***
 > ### free()
-*Returns:* N/A (`undefined`)
+*Returns:* N/A 'undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
 Frees the internal surface.  Note, if you attempt to use the surface again it will be recreated.
 ***
-> ### is( type )
-*Returns:* boolean (`true` or `false`)
+> ### is( _data_type )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`type`|struct id|The structure type to compare this against.|
+|_data_type|`undef`|none provided|
 
-Returns `true` if the provided type is Surface.
+No description.
 ***
+
 ## Variables
 |Jump To|[`top`](#)|
 |---|---|
-
-* surface - No description provided.
-* width - No description provided.
-* height - No description provided.
-* redraw - No description provided.
-
+* surface - none provided
+* width - none provided
+* height - none provided
+* redraw - none provided

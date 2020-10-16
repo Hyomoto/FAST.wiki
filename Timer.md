@@ -1,8 +1,9 @@
-|Jump To|[`Go Back`](https://github.com/Hyomoto/FASTv33/wiki/Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
+|Jump To|[`Go Back`](Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## Timer( format, decimals )
 Timer provides the difference between two times in your program, when it is created and when it is checked. It can be used to get the elapsed time or as a formatted string.
 ```GML
+
 var _timer = new Timer( "$S seconds", 2 );
 
 if ( _timer.elapsed() > 100000 ) {
@@ -12,13 +13,14 @@ if ( _timer.elapsed() > 100000 ) {
 ## Arguments
 |Name|Type|Purpose|
 |---|---|---|
-|`format`|string|The display format, $H, $M and $S will be replaced with hours, minutes, and seconds|
-|`decimals`|int|How many decimals each time unit should contain|
+|format|`string`|The display format, $H, $M and $S will be replaced with hours, minutes, and seconds|
+|decimals|`int`|How many decimals each time unit should contain|
+
 ## Methods
-|Jump To|[`top`](#)|[reset](#reset)|[elapsed](#elapsed)|[toString](#tostring)|[is](#is-type-)|
+|Jump To|[`top`](#)|[**reset**](#reset)|[**elapsed**](#elapsed)|[**toString**](#toString)|[**is**](#is-_data_type-)|
 |---|---|---|---|---|---|
 > ### reset()
-*Returns:* N/A (`undefined`)
+*Returns:* N/A 'undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
@@ -34,25 +36,24 @@ Resets the elapsed time to the current moment.
 Returns the time elapsed between the start time and now, in microseconds.
 ***
 > ### toString()
-*Returns:* string (`"string"`)
+*Returns:* N/A 'undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
 Returns the elapsed time as a formatted StringTime-formatted string.
 ***
-> ### is( type )
-*Returns:* boolean (`true` or `false`)
+> ### is( _data_type )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`type`|struct id|The structure type to compare this against.|
+|_data_type|`undef`|none provided|
 
-Returns `true` if the provided type is Timer.
+No description.
 ***
+
 ## Variables
 |Jump To|[`top`](#)|
 |---|---|
-
-* content - the internal StringTime that is used to format the elapsed time
-* start - the moment the timer was last started, either when it was created or the last reset()
-
+* content - none provided
+* start - none provided

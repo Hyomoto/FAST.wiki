@@ -1,8 +1,6 @@
-|Jump To|[`Go Back`](https://github.com/Hyomoto/FASTv33/wiki/File-Handling-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
+|Jump To|[`Go Back`](File-Handling-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## FileBinary( filename, *read_only, *new? )
-*Implements:* [File()](https://github.com/Hyomoto/FASTv33/wiki/File)
-
 no description provided
 ```GML
 // no example provided
@@ -10,37 +8,40 @@ no description provided
 ## Arguments
 |Name|Type|Purpose|
 |---|---|---|
-|`filename`|undef||
-|`*read_only`|undef||
-|`*new?`|undef||
+|filename|`undef`|none provided|
+|*read_only|`undef`|none provided|
+|*new?|`undef`|none provided|
+
 ## Methods
-|Jump To|[`top`](#)|[type_by_key](#type_by_key-key-)|[type_by_value](#type_by_value-value-)|[save](#save)|
+|Jump To|[`top`](#)|[**type_by_key**](#type_by_key-_key-)|[**type_by_value**](#type_by_value-_value-)|[**save**](#save)|
 |---|---|---|---|---|
-> ### type_by_key( key )
-*Returns:* N/A (`undefined`)
+> ### type_by_key( _key )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`key`|undef||
+|_key|`undef`|none provided|
 
+No description.
 ***
-> ### type_by_value( value )
-*Returns:* N/A (`undefined`)
+> ### type_by_value( _value )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`value`|undef||
+|_value|`undef`|none provided|
 
+No description.
 ***
 > ### save()
-*Returns:* N/A (`undefined`)
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
+No description.
 ***
+
 ## Variables
 |Jump To|[`top`](#)|
 |---|---|
-
-* __types - No description provided.
-* name - No description provided.
-
+* __types - none provided
+* name - none provided

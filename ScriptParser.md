@@ -1,8 +1,6 @@
-|Jump To|[`Go Back`](https://github.com/Hyomoto/FASTv33/wiki/Scripting-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
+|Jump To|[`Go Back`](Scripting-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## ScriptParser( string )
-*Implements:* [Parser()](https://github.com/Hyomoto/FASTv33/wiki/Parser)
-
 no description provided
 ```GML
 // no example provided
@@ -10,20 +8,20 @@ no description provided
 ## Arguments
 |Name|Type|Purpose|
 |---|---|---|
-|`string`|undef||
+|string|`undef`|none provided|
+No variables defined.
 ## Methods
-|Jump To|[`top`](#)|[next](#next)|
+|Jump To|[`top`](#)|[**next**](#next)|
 |---|---|---|
 > ### next()
-*Returns:* N/A (`undefined`)
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
+No description.
 ***
+
 ## Variables
 |Jump To|[`top`](#)|
 |---|---|
-
-No variables for this structure.
-

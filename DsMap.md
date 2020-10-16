@@ -1,4 +1,4 @@
-|Jump To|[`Go Back`](https://github.com/Hyomoto/FASTv33/wiki/Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
+|Jump To|[`Go Back`](Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## DsMap()
 no description provided
@@ -11,100 +11,109 @@ no description provided
 |None|||
 
 ## Methods
-|Jump To|[`top`](#)|[add](#add-key-value-)|[empty](#empty)|[size](#size)|[find](#find-key-)|[replace](#replace-key-value-)|[first](#first)|[next](#next-key-)|[remove](#remove-key-)|[destroy](#destroy)|
+|Jump To|[`top`](#)|[**add**](#add-_key-_value-)|[**empty**](#empty)|[**size**](#size)|[**find**](#find-_key-)|[**replace**](#replace-_key-_value-)|[**first**](#first)|[**next**](#next-_key-)|[**remove**](#remove-_key-)|[**destroy**](#destroy)|
 |---|---|---|---|---|---|---|---|---|---|---|
-||[**read**](#read-string-)|[**is**](#is-type-)|[**toString**](#tostring)|
-> ### add( key, value )
-*Returns:* N/A (`undefined`)
+[**read**](#read-_string-)|[**is**](#is-_data_type-)|[**toString**](#toString)|
+> ### add( _key, _value )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`key`|undef||
-|`value`|undef||
+|_key|`undef`|none provided|
+|_value|`undef`|none provided|
 
+No description.
 ***
 > ### empty()
-*Returns:* N/A (`undefined`)
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
+No description.
 ***
 > ### size()
-*Returns:* N/A (`undefined`)
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
+No description.
 ***
-> ### find( key )
-*Returns:* N/A (`undefined`)
+> ### find( _key )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`key`|undef||
+|_key|`undef`|none provided|
 
+No description.
 ***
-> ### replace( key, value )
-*Returns:* N/A (`undefined`)
+> ### replace( _key, _value )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`key`|undef||
-|`value`|undef||
+|_key|`undef`|none provided|
+|_value|`undef`|none provided|
 
+No description.
 ***
 > ### first()
-*Returns:* N/A (`undefined`)
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
+No description.
 ***
-> ### next( key )
-*Returns:* N/A (`undefined`)
+> ### next( _key )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`key`|undef||
+|_key|`undef`|none provided|
 
+No description.
 ***
-> ### remove( key )
-*Returns:* N/A (`undefined`)
+> ### remove( _key )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`key`|undef||
+|_key|`undef`|none provided|
 
+No description.
 ***
 > ### destroy()
-*Returns:* N/A (`undefined`)
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
+No description.
 ***
-> ### read( string )
-*Returns:* N/A (`undefined`)
+> ### read( _string )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`string`|undef||
+|_string|`undef`|none provided|
 
+No description.
 ***
-> ### is( type )
-*Returns:* boolean (`true` or `false`)
+> ### is( _data_type )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`type`|struct id|The structure type to compare this against.|
+|_data_type|`undef`|none provided|
 
-Returns `true` if the provided type is DsMap.
+No description.
 ***
 > ### toString()
-*Returns:* string (`"string"`)
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-Returns the structure as a string.
+No description.
 ***
+
 ## Variables
 |Jump To|[`top`](#)|
 |---|---|
-
-* pointer - No description provided.
-
+* pointer - none provided

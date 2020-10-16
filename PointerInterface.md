@@ -8,152 +8,168 @@ no description provided
 ## Arguments
 |Name|Type|Purpose|
 |---|---|---|
-|`input`|undef||
-|`*shape`|undef||
+|input|`undef`|none provided|
+|*shape|`undef`|none provided|
+
 ## Methods
-|Jump To|[`top`](#)|[Element](#element-target-depth-interface-)|[disable](#disable)|[enable](#enable)|[inside](#inside-x-y-)|[enter](#enter)|[leave](#leave)|[seek](#seek-id-)|[set_enter](#set_enter-id-enter-)|[set_leave](#set_leave-id-leave-)|
+|Jump To|[`top`](#)|[**Element**](#Element-_target-_depth-_interface-)|[**disable**](#disable)|[**enable**](#enable)|[**inside**](#inside-_x-_y-)|[**enter**](#enter)|[**leave**](#leave)|[**seek**](#seek-_id-)|[**set_enter**](#set_enter-_id-_enter-)|[**set_leave**](#set_leave-_id-_leave-)|
 |---|---|---|---|---|---|---|---|---|---|---|
-||[**set_step**](#set_step-id-step-)|[**set_depth**](#set_depth-id-depth-)|[**sort**](#sort)|[**remove**](#remove-id-)|[**add**](#add-id-depth-interface-)|[**set_dirty**](#set_dirty)|[**update**](#update-x-y-)|[**toString**](#tostring)|
-> ### Element( target, depth, interface )
-*Returns:* N/A (`undefined`)
+[**set_step**](#set_step-_id-_step-)|[**set_depth**](#set_depth-_id-_depth-)|[**sort**](#sort)|[**remove**](#remove-_id-)|[**add**](#add-_id-_depth-_interface-)|[**set_dirty**](#set_dirty)|[**update**](#update-_x-_y-)|[**toString**](#toString)|
+> ### Element( _target, _depth, _interface )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`target`|undef||
-|`depth`|undef||
-|`interface`|undef||
+|_target|`undef`|none provided|
+|_depth|`undef`|none provided|
+|_interface|`undef`|none provided|
 
+No description.
 ***
 > ### disable()
-*Returns:* N/A (`undefined`)
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
+No description.
 ***
 > ### enable()
-*Returns:* N/A (`undefined`)
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
+No description.
 ***
-> ### inside( x, y )
-*Returns:* N/A (`undefined`)
+> ### inside( _x, _y )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`x`|undef||
-|`y`|undef||
+|_x|`undef`|none provided|
+|_y|`undef`|none provided|
 
+No description.
 ***
 > ### enter()
-*Returns:* N/A (`undefined`)
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
+No description.
 ***
 > ### leave()
-*Returns:* N/A (`undefined`)
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
+No description.
 ***
-> ### seek( id )
-*Returns:* N/A (`undefined`)
+> ### seek( _id )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`id`|undef||
+|_id|`undef`|none provided|
 
+No description.
 ***
-> ### set_enter( id, enter )
-*Returns:* N/A (`undefined`)
+> ### set_enter( _id, _enter )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`id`|undef||
-|`enter`|undef||
+|_id|`undef`|none provided|
+|_enter|`undef`|none provided|
 
+No description.
 ***
-> ### set_leave( id, leave )
-*Returns:* N/A (`undefined`)
+> ### set_leave( _id, _leave )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`id`|undef||
-|`leave`|undef||
+|_id|`undef`|none provided|
+|_leave|`undef`|none provided|
 
+No description.
 ***
-> ### set_step( id, step )
-*Returns:* N/A (`undefined`)
+> ### set_step( _id, _step )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`id`|undef||
-|`step`|undef||
+|_id|`undef`|none provided|
+|_step|`undef`|none provided|
 
+No description.
 ***
-> ### set_depth( id, depth )
-*Returns:* N/A (`undefined`)
+> ### set_depth( _id, _depth )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`id`|undef||
-|`depth`|undef||
+|_id|`undef`|none provided|
+|_depth|`undef`|none provided|
 
+No description.
 ***
 > ### sort()
-*Returns:* N/A (`undefined`)
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
+No description.
 ***
-> ### remove( id )
-*Returns:* N/A (`undefined`)
+> ### remove( _id )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`id`|undef||
+|_id|`undef`|none provided|
 
+No description.
 ***
-> ### add( id, depth, interface )
-*Returns:* N/A (`undefined`)
+> ### add( _id, _depth, _interface )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`id`|undef||
-|`depth`|undef||
-|`interface`|undef||
+|_id|`undef`|none provided|
+|_depth|`undef`|none provided|
+|_interface|`undef`|none provided|
 
+No description.
 ***
 > ### set_dirty()
-*Returns:* N/A (`undefined`)
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
+No description.
 ***
-> ### update( x, y )
-*Returns:* N/A (`undefined`)
+> ### update( _x, _y )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`x`|undef||
-|`y`|undef||
+|_x|`undef`|none provided|
+|_y|`undef`|none provided|
 
+No description.
 ***
 > ### toString()
-*Returns:* string (`"string"`)
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-Returns the structure as a string.
+No description.
 ***
+
 ## Variables
 |Jump To|[`top`](#)|
 |---|---|
-
-* shape - No description provided.
-* dirty - No description provided.
-* disabled - No description provided.
-* objects - No description provided.
-* size - No description provided.
-* target - No description provided.
-* last - No description provided.
-* active - No description provided.
-
+* shape - none provided
+* dirty - none provided
+* disabled - none provided
+* objects - none provided
+* size - none provided
+* target - none provided
+* last - none provided
+* active - none provided

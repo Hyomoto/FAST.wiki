@@ -8,70 +8,66 @@ no description provided
 ## Arguments
 |Name|Type|Purpose|
 |---|---|---|
-|`value`|undef||
+|value|`undef`|none provided|
+
 ## Methods
-|Jump To|[`top`](#)|[destroy](#destroy)|[is](#is-type-)|[copy](#copy-target-)|[lock](#lock)|[unlock](#unlock)|[is](#is-type-)|[toString](#tostring)|
-|---|---|---|---|---|---|---|---|---|
+|Jump To|[`top`](#)|[**destroy**](#destroy)|[**copy**](#copy-_target-)|[**lock**](#lock)|[**unlock**](#unlock)|[**is**](#is-_data_type-)|[**toString**](#toString)|
+|---|---|---|---|---|---|---|---|
 > ### destroy()
-*Returns:* N/A (`undefined`)
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
+No description.
 ***
-> ### is( type )
-*Returns:* boolean (`true` or `false`)
+> ### copy( _target )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`type`|struct id|The structure type to compare this against.|
+|_target|`undef`|none provided|
 
-Returns `true` if the provided type is DsTree_Value.
-***
-> ### copy( target )
-*Returns:* N/A (`undefined`)
-|Name|Type|Purpose|
-|---|---|---|
-|`target`|undef||
-
+No description.
 ***
 > ### lock()
-*Returns:* N/A (`undefined`)
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
+No description.
 ***
 > ### unlock()
-*Returns:* N/A (`undefined`)
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
+No description.
 ***
-> ### is( type )
-*Returns:* boolean (`true` or `false`)
+> ### is( _data_type )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`type`|struct id|The structure type to compare this against.|
+|_data_type|`undef`|none provided|
 
-Returns `true` if the provided type is DsTree_Value.
+No description.
 ***
 > ### toString()
-*Returns:* string (`"string"`)
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-Returns the structure as a string.
+No description.
 ***
+
 ## Variables
 |Jump To|[`top`](#)|
 |---|---|
-
-* total - No description provided.
-* base - No description provided.
-* value - No description provided.
-* writable - No description provided.
-* type - No description provided.
-* unique - No description provided.
-
+* total - none provided
+* base - none provided
+* value - none provided
+* writable - none provided
+* type - none provided
+* unique - none provided

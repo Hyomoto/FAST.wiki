@@ -1,8 +1,6 @@
-|Jump To|[`Go Back`](https://github.com/Hyomoto/FASTv33/wiki/Input-Handling-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
+|Jump To|[`Go Back`](Input-Handling-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## GamepadXbox()
-*Implements:* [Gamepad()](https://github.com/Hyomoto/FASTv33/wiki/Gamepad)
-
 provides a Gamepad interface that reflects the xbox controller layout
 ```GML
 // no example provided
@@ -15,28 +13,25 @@ provides a Gamepad interface that reflects the xbox controller layout
 ## Methods
 |Jump To|[`top`](#)|
 |---|---|
-
-No methods for this structure.
+No methods defined.
 ## Variables
 |Jump To|[`top`](#)|
 |---|---|
-
-* left - No description provided.
-* right - No description provided.
-* up - No description provided.
-* down - No description provided.
-* a - No description provided.
-* b - No description provided.
-* x - No description provided.
-* y - No description provided.
-* rb - No description provided.
-* lb - No description provided.
-* lclick - No description provided.
-* rclick - No description provided.
-* back - No description provided.
-* menu - No description provided.
-* rt - No description provided.
-* lt - No description provided.
-* lstick - No description provided.
-* rstick - No description provided.
-
+* left - none provided
+* right - none provided
+* up - none provided
+* down - none provided
+* a - none provided
+* b - none provided
+* x - none provided
+* y - none provided
+* rb - none provided
+* lb - none provided
+* lclick - none provided
+* rclick - none provided
+* back - none provided
+* menu - none provided
+* rt - none provided
+* lt - none provided
+* lstick - none provided
+* rstick - none provided

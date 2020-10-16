@@ -1,8 +1,9 @@
-|Jump To|[`Go Back`](https://github.com/Hyomoto/FASTv33/wiki/Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
+|Jump To|[`Go Back`](Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## Parser()
 Will break up strings based on white space, and allow them to be read from much like you would a text file. You can check if there is more to read, or request the new word in the string. Also serves as an interface for building use-case specific parsers such as the [ScriptParser](https://github.com/Hyomoto/FASTv33/wiki/ScriptParser).
 ```GML
+
 var _parser = new Parser().parse( "Hello World!" )
 
 while( _parser.has_next() ) {
@@ -15,9 +16,9 @@ while( _parser.has_next() ) {
 |None|||
 
 ## Methods
-|Jump To|[`top`](#)|[size](#size)|[parse](#parse-string-)|[clear](#clear)|[reset](#reset)|[has_next](#has_next)|[next](#next)|[next_line](#next_line)|[peek](#peek)|[toArray](#toarray)|
+|Jump To|[`top`](#)|[**size**](#size)|[**parse**](#parse-string-)|[**clear**](#clear)|[**reset**](#reset)|[**has_next**](#has_next)|[**next**](#next)|[**next_line**](#next_line)|[**peek**](#peek)|[**toArray**](#toArray)|
 |---|---|---|---|---|---|---|---|---|---|---|
-||[**toString**](#tostring)|[**is**](#is-type-)|
+[**toString**](#toString)|[**is**](#is-_data_type-)|
 > ### size()
 *Returns:* int (`0..`)
 |Name|Type|Purpose|
@@ -30,12 +31,12 @@ Returns the length of the internal string
 *Returns:* `self`
 |Name|Type|Purpose|
 |---|---|---|
-|`string`|string|The string to parse|
+|string|`string`|The string to parse|
 
 Readies a string for parsing
 ***
 > ### clear()
-*Returns:* N/A (`undefined`)
+*Returns:* N/A 'undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
@@ -43,7 +44,7 @@ Readies a string for parsing
 Clears the parser of input
 ***
 > ### reset()
-*Returns:* N/A (`undefined`)
+*Returns:* N/A 'undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
@@ -75,7 +76,7 @@ Returns the next word in the string, or `undefined` if there is nothing left to 
 Returns the rest of the unparsed string, or `undefined` if nothing is left.
 ***
 > ### peek()
-*Returns:* N/A (`undefined`)
+*Returns:* N/A 'undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
@@ -83,7 +84,7 @@ Returns the rest of the unparsed string, or `undefined` if nothing is left.
 Returns the next word in the string without advancing the parser.
 ***
 > ### toArray()
-*Returns:* array (`[values...]`)
+*Returns:* N/A 'undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
@@ -91,25 +92,24 @@ Returns the next word in the string without advancing the parser.
 Returns the internal string broken up into words as an array.
 ***
 > ### toString()
-*Returns:* string (`"string"`)
+*Returns:* N/A 'undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
 Returns the internal string.
 ***
-> ### is( type )
-*Returns:* boolean (`true` or `false`)
+> ### is( _data_type )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`type`|struct id|The structure type to compare this against.|
+|_data_type|`undef`|none provided|
 
-Returns `true` if the provided type is Parser.
+No description.
 ***
+
 ## Variables
 |Jump To|[`top`](#)|
 |---|---|
-
-* content - the internal string
-* last - the last position read from
-
+* content - none provided
+* last - none provided

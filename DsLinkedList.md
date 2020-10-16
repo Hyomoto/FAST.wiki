@@ -1,8 +1,6 @@
-|Jump To|[`Go Back`](https://github.com/Hyomoto/FASTv33/wiki/Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
+|Jump To|[`Go Back`](Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## DsLinkedList( values... )
-*Implements:* [DsChain()](https://github.com/Hyomoto/FASTv33/wiki/DsChain)
-
 A garbage-collected, linear-traversable linked-list.
 ```GML
 // no example provided
@@ -10,23 +8,24 @@ A garbage-collected, linear-traversable linked-list.
 ## Arguments
 |Name|Type|Purpose|
 |---|---|---|
-|`values...`|undef||
+|values...|`undef`|none provided|
+
 ## Methods
-|Jump To|[`top`](#)|[add](#add-value-)|[remove](#remove-link-)|[first](#first)|[has_next](#has_next-link-)|[next](#next-link-)|[find](#find-value-)|[is](#is-type-)|
+|Jump To|[`top`](#)|[**add**](#add-value-)|[**remove**](#remove-link-)|[**first**](#first)|[**has_next**](#has_next-link-)|[**next**](#next-link-)|[**find**](#find-value-)|[**is**](#is-_data_type-)|
 |---|---|---|---|---|---|---|---|---|
 > ### add( value )
 *Returns:* ChainLink
 |Name|Type|Purpose|
 |---|---|---|
-|`value`|mixed|The value to add to the list|
+|value|`mixed`|The value to add to the list|
 
 Adds the given value to the list, and returns the link that contains it.
 ***
 > ### remove( link )
-*Returns:* N/A (`undefined`)
+*Returns:* N/A 'undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`link`|ChainLink|The link to remove.|
+|link|`ChainLink`|The link to remove.|
 
 Removes the given link from the list
 ***
@@ -42,7 +41,7 @@ Returns the first link in the list.  Returns `undefined` if the list is empty.
 *Returns:* boolean (`true` or `false`)
 |Name|Type|Purpose|
 |---|---|---|
-|`link`|ChainLink|The link to check.|
+|link|`ChainLink`|The link to check.|
 
 Returns if there are more links after the specified one.
 ***
@@ -50,7 +49,7 @@ Returns if there are more links after the specified one.
 *Returns:* ChainLink (or `undefined`)
 |Name|Type|Purpose|
 |---|---|---|
-|`link`|ChainLink|The link to check.|
+|link|`ChainLink`|The link to check.|
 
 Returns the next link after the specified one, or `undefined` if this is the last one.
 ***
@@ -58,21 +57,20 @@ Returns the next link after the specified one, or `undefined` if this is the las
 *Returns:* ChainLink (or `undefined`)
 |Name|Type|Purpose|
 |---|---|---|
-|`value`|mixed|The value to check for|
+|value|`mixed`|The value to check for|
 
 Searches the list for the given value and returns the link holding it, or `undefined` if it isn't found.
 ***
-> ### is( type )
-*Returns:* boolean (`true` or `false`)
+> ### is( _data_type )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`type`|struct id|The structure type to compare this against.|
+|_data_type|`undef`|none provided|
 
-Returns `true` if the provided type is DsLinkedList.
+No description.
 ***
+
 ## Variables
 |Jump To|[`top`](#)|
 |---|---|
-
-* final - the final link in the list
-
+* final - none provided

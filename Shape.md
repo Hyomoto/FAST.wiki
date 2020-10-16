@@ -11,37 +11,20 @@ no description provided
 |None|||
 
 ## Methods
-|Jump To|[`top`](#)|[inside](#inside-x-y-)|[draw](#draw-x-y-outline-)|[set](#set-x-y-)|
-|---|---|---|---|---|
-> ### inside( x, y )
-*Returns:* N/A (`undefined`)
+|Jump To|[`top`](#)|[**inside**](#inside-_x-_y-)|
+|---|---|---|
+> ### inside( _x, _y )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`x`|undef||
-|`y`|undef||
+|_x|`undef`|none provided|
+|_y|`undef`|none provided|
 
+No description.
 ***
-> ### draw( x, y, outline )
-*Returns:* N/A (`undefined`)
-|Name|Type|Purpose|
-|---|---|---|
-|`x`|undef||
-|`y`|undef||
-|`outline`|undef||
 
-***
-> ### set( x, y )
-*Returns:* N/A (`undefined`)
-|Name|Type|Purpose|
-|---|---|---|
-|`x`|undef||
-|`y`|undef||
-
-***
 ## Variables
 |Jump To|[`top`](#)|
 |---|---|
-
-* x - No description provided.
-* y - No description provided.
-
+* x - none provided
+* y - none provided

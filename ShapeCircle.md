@@ -1,8 +1,6 @@
 |Jump To|[`Go Back`]()|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## ShapeCircle( x, y, radius )
-*Implements:* [Shape()](https://github.com/Hyomoto/FASTv33/wiki/Shape)
-
 no description provided
 ```GML
 // no example provided
@@ -10,34 +8,36 @@ no description provided
 ## Arguments
 |Name|Type|Purpose|
 |---|---|---|
-|`x`|undef||
-|`y`|undef||
-|`radius`|undef||
+|x|`undef`|none provided|
+|y|`undef`|none provided|
+|radius|`undef`|none provided|
+
 ## Methods
-|Jump To|[`top`](#)|[inside](#inside-x-y-)|[draw](#draw-x-y-outline-)|
+|Jump To|[`top`](#)|[**inside**](#inside-_x-_y-)|[**draw**](#draw-_x-_y-_outline-)|
 |---|---|---|---|
-> ### inside( x, y )
-*Returns:* N/A (`undefined`)
+> ### inside( _x, _y )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`x`|undef||
-|`y`|undef||
+|_x|`undef`|none provided|
+|_y|`undef`|none provided|
 
+No description.
 ***
-> ### draw( x, y, outline )
-*Returns:* N/A (`undefined`)
+> ### draw( _x, _y, _outline )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`x`|undef||
-|`y`|undef||
-|`outline`|undef||
+|_x|`undef`|none provided|
+|_y|`undef`|none provided|
+|_outline|`undef`|none provided|
 
+No description.
 ***
+
 ## Variables
 |Jump To|[`top`](#)|
 |---|---|
-
-* x - No description provided.
-* y - No description provided.
-* radius - No description provided.
-
+* x - none provided
+* y - none provided
+* radius - none provided

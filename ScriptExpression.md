@@ -1,8 +1,6 @@
-|Jump To|[`Go Back`](https://github.com/Hyomoto/FASTv33/wiki/Scripting-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
+|Jump To|[`Go Back`](Scripting-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## ScriptExpression( expression )
-*Implements:* [DsWalkable()](https://github.com/Hyomoto/FASTv33/wiki/DsWalkable)
-
 no description provided
 ```GML
 // no example provided
@@ -10,29 +8,30 @@ no description provided
 ## Arguments
 |Name|Type|Purpose|
 |---|---|---|
-|`expression`|undef||
+|expression|`undef`|none provided|
+No variables defined.
 ## Methods
-|Jump To|[`top`](#)|[validate](#validate-script-statement-)|[get](#get-engine-package-)|
+|Jump To|[`top`](#)|[**validate**](#validate-_script-_statement-)|[**get**](#get-_engine-_package-)|
 |---|---|---|---|
-> ### validate( script, statement )
-*Returns:* N/A (`undefined`)
+> ### validate( _script, _statement )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`script`|undef||
-|`statement`|undef||
+|_script|`undef`|none provided|
+|_statement|`undef`|none provided|
 
+No description.
 ***
-> ### get( engine, package )
-*Returns:* N/A (`undefined`)
+> ### get( _engine, _package )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`engine`|undef||
-|`package`|undef||
+|_engine|`undef`|none provided|
+|_package|`undef`|none provided|
 
+No description.
 ***
+
 ## Variables
 |Jump To|[`top`](#)|
 |---|---|
-
-No variables for this structure.
-

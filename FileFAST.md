@@ -1,8 +1,6 @@
-|Jump To|[`Go Back`](https://github.com/Hyomoto/FASTv33/wiki/Database-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
+|Jump To|[`Go Back`](Database-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
->## FileFAST( filename, *read_only )
-*Implements:* [File()](https://github.com/Hyomoto/FASTv33/wiki/File)
-
+>## FileFAST( filename, *read_only, _new )
 no description provided
 ```GML
 // no example provided
@@ -10,58 +8,63 @@ no description provided
 ## Arguments
 |Name|Type|Purpose|
 |---|---|---|
-|`filename`|undef||
-|`*read_only`|undef||
+|filename|`undef`|none provided|
+|*read_only|`undef`|none provided|
+|_new|`undef`|none provided|
+
 ## Methods
-|Jump To|[`top`](#)|[fragment](#fragment-string-file-line-)|[write](#write-value-)|[read](#read)|[save](#save)|[toString](#tostring)|
+|Jump To|[`top`](#)|[**fragment**](#fragment-_string-_file-_line-)|[**write**](#write-_value-)|[**read**](#read)|[**save**](#save)|[**toString**](#toString)|
 |---|---|---|---|---|---|---|
-> ### fragment( string, file, line )
-*Returns:* N/A (`undefined`)
+> ### fragment( _string, _file, _line )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`string`|undef||
-|`file`|undef||
-|`line`|undef||
+|_string|`undef`|none provided|
+|_file|`undef`|none provided|
+|_line|`undef`|none provided|
 
+No description.
 ***
-> ### write( value )
-*Returns:* N/A (`undefined`)
+> ### write( _value )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`value`|undef||
+|_value|`undef`|none provided|
 
+No description.
 ***
 > ### read()
-*Returns:* N/A (`undefined`)
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
+No description.
 ***
 > ### save()
-*Returns:* N/A (`undefined`)
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
+No description.
 ***
 > ### toString()
-*Returns:* string (`"string"`)
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-Returns the structure as a string.
+No description.
 ***
+
 ## Variables
 |Jump To|[`top`](#)|
 |---|---|
-
-* FASTformatter - No description provided.
-* FASTformatter.comment - No description provided.
-* write_File - No description provided.
-* read_File - No description provided.
-* save_File - No description provided.
-* includes - No description provided.
-* line - No description provided.
-
+* FASTformatter - none provided
+* FASTformatter.comment - none provided
+* write_File - none provided
+* read_File - none provided
+* save_File - none provided
+* includes - none provided
+* line - none provided

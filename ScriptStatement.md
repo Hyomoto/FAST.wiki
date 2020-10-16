@@ -1,4 +1,4 @@
-|Jump To|[`Go Back`](https://github.com/Hyomoto/FASTv33/wiki/Scripting-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
+|Jump To|[`Go Back`](Scripting-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## ScriptStatement( expression )
 no description provided
@@ -8,50 +8,52 @@ no description provided
 ## Arguments
 |Name|Type|Purpose|
 |---|---|---|
-|`expression`|undef||
+|expression|`undef`|none provided|
+
 ## Methods
-|Jump To|[`top`](#)|[validate](#validate-script-)|[toString](#tostring)|[execute](#execute-engine-package-)|
+|Jump To|[`top`](#)|[**validate**](#validate-_script-)|[**toString**](#toString)|[**execute**](#execute-_engine-_package-)|
 |---|---|---|---|---|
-> ### validate( script )
-*Returns:* N/A (`undefined`)
+> ### validate( _script )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`script`|undef||
+|_script|`undef`|none provided|
 
+No description.
 ***
 > ### toString()
-*Returns:* string (`"string"`)
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-Returns the structure as a string.
+No description.
 ***
-> ### execute( engine, package )
-*Returns:* N/A (`undefined`)
+> ### execute( _engine, _package )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`engine`|undef||
-|`package`|undef||
+|_engine|`undef`|none provided|
+|_package|`undef`|none provided|
 
+No description.
 ***
+
 ## Variables
 |Jump To|[`top`](#)|
 |---|---|
-
-* expression - No description provided.
-* target - No description provided.
-* ignore - No description provided.
-* local - No description provided.
-* open - No description provided.
-* close - No description provided.
-* ends - No description provided.
-* depth - No description provided.
-* goto - No description provided.
-* wait_on - No description provided.
-* line - No description provided.
-* errors - No description provided.
-* _keyword - No description provided.
-* keyword - No description provided.
-* expression - No description provided.
-
+* expression - none provided
+* target - none provided
+* ignore - none provided
+* local - none provided
+* open - none provided
+* close - none provided
+* ends - none provided
+* depth - none provided
+* goto - none provided
+* wait_on - none provided
+* line - none provided
+* errors - none provided
+* _keyword - none provided
+* keyword - none provided
+* expression - none provided

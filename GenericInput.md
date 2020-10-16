@@ -1,4 +1,4 @@
-|Jump To|[`Go Back`](https://github.com/Hyomoto/FASTv33/wiki/Input-Handling-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
+|Jump To|[`Go Back`](Input-Handling-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## GenericInput( constant )
 no description provided
@@ -8,20 +8,21 @@ no description provided
 ## Arguments
 |Name|Type|Purpose|
 |---|---|---|
-|`constant`|undef||
+|constant|`undef`|none provided|
+
 ## Methods
-|Jump To|[`top`](#)|[down](#down)|
+|Jump To|[`top`](#)|[**down**](#down)|
 |---|---|---|
 > ### down()
-*Returns:* N/A (`undefined`)
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
+No description.
 ***
+
 ## Variables
 |Jump To|[`top`](#)|
 |---|---|
-
-* constant - No description provided.
-
+* constant - none provided

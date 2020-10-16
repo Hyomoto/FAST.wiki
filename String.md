@@ -1,19 +1,22 @@
-|Jump To|[`Go Back`](https://github.com/Hyomoto/FASTv33/wiki/Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
+|Jump To|[`Go Back`](Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## String( string )
 Provides a wrapper for the basic string data type, as well as an interface for implementing extended String types.
 ```GML
+
 var _string = new String( "Hello World!" );
 ```
 ## Arguments
 |Name|Type|Purpose|
 |---|---|---|
-|`string`|string|Sets the initial contents of this String|
+|string|`string`|Sets the initial contents of this String|
+
 ## Methods
-|Jump To|[`top`](#)|[size](#size)|[set](#set-string-)|[draw](#draw-x-y-font-color-)|[draw_ext](#draw_ext-x-y-font-color-halign-valign-)|[width](#width-font-)|[height](#height-font-)|[is](#is-type-)|[toArray](#toarray)|[toString](#tostring)|
+|Jump To|[`top`](#)|[**size**](#size)|[**set**](#set-string-)|[**draw**](#draw-_x-_y-_font-_color-)|[**draw_ext**](#draw_ext-_x-_y-_font-_color-_halign-_valign-)|[**width**](#width-_font-)|[**height**](#height-_font-)|[**is**](#is-_data_type-)|[**toArray**](#toArray)|[**toString**](#toString)|
 |---|---|---|---|---|---|---|---|---|---|---|
+
 > ### size()
-*Returns:* N/A (`undefined`)
+*Returns:* N/A 'undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
@@ -21,75 +24,79 @@ var _string = new String( "Hello World!" );
 returns the number of characters in the String
 ***
 > ### set( string )
-*Returns:* N/A (`undefined`)
+*Returns:* N/A 'undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`string`|string|Sets the contents of this String|
+|string|`string`|Sets the contents of this String|
 
+no description provided
 ***
-> ### draw( x, y, font, color )
-*Returns:* N/A (`undefined`)
+> ### draw( _x, _y, _font, _color )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`x`|undef||
-|`y`|undef||
-|`font`|undef||
-|`color`|undef||
+|_x|`undef`|none provided|
+|_y|`undef`|none provided|
+|_font|`undef`|none provided|
+|_color|`undef`|none provided|
 
+No description.
 ***
-> ### draw_ext( x, y, font, color, halign, valign )
-*Returns:* N/A (`undefined`)
+> ### draw_ext( _x, _y, _font, _color, _halign, _valign )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`x`|undef||
-|`y`|undef||
-|`font`|undef||
-|`color`|undef||
-|`halign`|undef||
-|`valign`|undef||
+|_x|`undef`|none provided|
+|_y|`undef`|none provided|
+|_font|`undef`|none provided|
+|_color|`undef`|none provided|
+|_halign|`undef`|none provided|
+|_valign|`undef`|none provided|
 
+No description.
 ***
-> ### width( font )
-*Returns:* N/A (`undefined`)
+> ### width( _font )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`font`|undef||
+|_font|`undef`|none provided|
 
+No description.
 ***
-> ### height( font )
-*Returns:* N/A (`undefined`)
+> ### height( _font )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`font`|undef||
+|_font|`undef`|none provided|
 
+No description.
 ***
-> ### is( type )
-*Returns:* boolean (`true` or `false`)
+> ### is( _data_type )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`type`|struct id|The structure type to compare this against.|
+|_data_type|`undef`|none provided|
 
-Returns `true` if the provided type is String.
+No description.
 ***
 > ### toArray()
-*Returns:* array (`[values...]`)
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-Returns the structure as a array.
+No description.
 ***
 > ### toString()
-*Returns:* string (`"string"`)
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-Returns the structure as a string.
+No description.
 ***
+
 ## Variables
 |Jump To|[`top`](#)|
 |---|---|
-
-* content - No description provided.
-
+* content - none provided

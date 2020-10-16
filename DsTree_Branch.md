@@ -1,8 +1,6 @@
 |Jump To|[`Go Back`]()|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## DsTree_Branch( value )
-*Implements:* [DsTree_Value()](https://github.com/Hyomoto/FASTv33/wiki/DsTree_Value)
-
 no description provided
 ```GML
 // no example provided
@@ -10,29 +8,31 @@ no description provided
 ## Arguments
 |Name|Type|Purpose|
 |---|---|---|
-|`value`|undef||
+|value|`undef`|none provided|
+
 ## Methods
-|Jump To|[`top`](#)|[destroy](#destroy)|[copy](#copy-target-)|
+|Jump To|[`top`](#)|[**destroy**](#destroy)|[**copy**](#copy-_target-)|
 |---|---|---|---|
 > ### destroy()
-*Returns:* N/A (`undefined`)
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
+No description.
 ***
-> ### copy( target )
-*Returns:* N/A (`undefined`)
+> ### copy( _target )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`target`|undef||
+|_target|`undef`|none provided|
 
+No description.
 ***
+
 ## Variables
 |Jump To|[`top`](#)|
 |---|---|
-
-* copySuper - No description provided.
-* base - No description provided.
-* type - No description provided.
-
+* copySuper - none provided
+* base - none provided
+* type - none provided

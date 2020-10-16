@@ -1,4 +1,4 @@
-|Jump To|[`Go Back`](https://github.com/Hyomoto/FASTv33/wiki/Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
+|Jump To|[`Go Back`](Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## Feature( name, version, date, struct )
 no description provided
@@ -8,27 +8,27 @@ no description provided
 ## Arguments
 |Name|Type|Purpose|
 |---|---|---|
-|`name`|undef||
-|`version`|undef||
-|`date`|undef||
-|`struct`|undef||
+|name|`undef`|none provided|
+|version|`undef`|none provided|
+|date|`undef`|none provided|
+|struct|`undef`|none provided|
+
 ## Methods
-|Jump To|[`top`](#)|[toString](#tostring)|
+|Jump To|[`top`](#)|[**toString**](#toString)|
 |---|---|---|
 > ### toString()
-*Returns:* string (`"string"`)
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-Returns the structure as a string.
+No description.
 ***
+
 ## Variables
 |Jump To|[`top`](#)|
 |---|---|
-
-* name - No description provided.
-* version - No description provided.
-* date - No description provided.
-* struct - No description provided.
-
+* name - none provided
+* version - none provided
+* date - none provided
+* struct - none provided

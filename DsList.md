@@ -1,4 +1,4 @@
-|Jump To|[`Go Back`](https://github.com/Hyomoto/FASTv33/wiki/Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
+|Jump To|[`Go Back`](Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## DsList()
 no description provided
@@ -11,115 +11,117 @@ no description provided
 |None|||
 
 ## Methods
-|Jump To|[`top`](#)|[add](#add)|[insert](#insert-value-index-)|[remove_value](#remove_value-value-)|[remove_index](#remove_index-index-)|[size](#size)|[empty](#empty)|[sort](#sort-ascending-)|[swap](#swap-sourceindex-targetindex-)|[find_value](#find_value-value-)|
+|Jump To|[`top`](#)|[**add**](#add)|[**insert**](#insert-_value-_index-)|[**remove_value**](#remove_value-_value-)|[**remove_index**](#remove_index-_index-)|[**size**](#size)|[**empty**](#empty)|[**sort**](#sort-_ascending-)|[**swap**](#swap-_source_index-_target_index-)|[**find_value**](#find_value-_value-)|
 |---|---|---|---|---|---|---|---|---|---|---|
-||[**find_index**](#find_index-index-)|[**destroy**](#destroy)|[**is**](#is-type-)|[**toArray**](#toarray)|[**toString**](#tostring)|
+[**find_index**](#find_index-_index-)|[**destroy**](#destroy)|[**toArray**](#toArray)|[**toString**](#toString)|
 > ### add()
-*Returns:* N/A (`undefined`)
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
+No description.
 ***
-> ### insert( value, index )
-*Returns:* N/A (`undefined`)
+> ### insert( _value, _index )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`value`|undef||
-|`index`|undef||
+|_value|`undef`|none provided|
+|_index|`undef`|none provided|
 
+No description.
 ***
-> ### remove_value( value )
-*Returns:* N/A (`undefined`)
+> ### remove_value( _value )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`value`|undef||
+|_value|`undef`|none provided|
 
+No description.
 ***
-> ### remove_index( index )
-*Returns:* N/A (`undefined`)
+> ### remove_index( _index )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`index`|undef||
+|_index|`undef`|none provided|
 
+No description.
 ***
 > ### size()
-*Returns:* N/A (`undefined`)
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
+No description.
 ***
 > ### empty()
-*Returns:* N/A (`undefined`)
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
+No description.
 ***
-> ### sort( ascending )
-*Returns:* N/A (`undefined`)
+> ### sort( _ascending )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`ascending`|undef||
+|_ascending|`undef`|none provided|
 
+No description.
 ***
-> ### swap( sourceindex, targetindex )
-*Returns:* N/A (`undefined`)
+> ### swap( _source_index, _target_index )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`sourceindex`|undef||
-|`targetindex`|undef||
+|_source_index|`undef`|none provided|
+|_target_index|`undef`|none provided|
 
+No description.
 ***
-> ### find_value( value )
-*Returns:* N/A (`undefined`)
+> ### find_value( _value )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`value`|undef||
+|_value|`undef`|none provided|
 
+No description.
 ***
-> ### find_index( index )
-*Returns:* N/A (`undefined`)
+> ### find_index( _index )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`index`|undef||
+|_index|`undef`|none provided|
 
+No description.
 ***
 > ### destroy()
-*Returns:* N/A (`undefined`)
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-***
-> ### is( type )
-*Returns:* boolean (`true` or `false`)
-|Name|Type|Purpose|
-|---|---|---|
-|`type`|struct id|The structure type to compare this against.|
-
-Returns `true` if the provided type is DsList.
+No description.
 ***
 > ### toArray()
-*Returns:* array (`[values...]`)
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-Returns the structure as a array.
+No description.
 ***
 > ### toString()
-*Returns:* string (`"string"`)
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-Returns the structure as a string.
+No description.
 ***
+
 ## Variables
 |Jump To|[`top`](#)|
 |---|---|
-
-* pointer - No description provided.
-
+* pointer - none provided

@@ -1,8 +1,6 @@
-|Jump To|[`Go Back`](https://github.com/Hyomoto/FASTv33/wiki/Scripting-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
+|Jump To|[`Go Back`](Scripting-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## Script()
-*Implements:* [DsChain()](https://github.com/Hyomoto/FASTv33/wiki/DsChain)
-
 no description provided
 ```GML
 // no example provided
@@ -13,92 +11,99 @@ no description provided
 |None|||
 
 ## Methods
-|Jump To|[`top`](#)|[execute](#execute-engine-)|[validate](#validate-engine-quiet-)|[toString](#tostring)|[first](#first)|[has_next](#has_next-last-)|[next](#next-last-)|[find](#find-value-)|[add](#add-value-)|[clear](#clear)|
+|Jump To|[`top`](#)|[**execute**](#execute-_engine-)|[**validate**](#validate-_engine-_quiet-)|[**toString**](#toString)|[**first**](#first)|[**has_next**](#has_next-_last-)|[**next**](#next-_last-)|[**find**](#find-_value-)|[**add**](#add-_value-)|[**clear**](#clear)|
 |---|---|---|---|---|---|---|---|---|---|---|
-||[**is**](#is-type-)|
-> ### execute( engine )
-*Returns:* N/A (`undefined`)
+[**is**](#is-_data_type-)|
+> ### execute( _engine )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`engine`|undef||
+|_engine|`undef`|none provided|
 
+No description.
 ***
-> ### validate( engine, quiet )
-*Returns:* N/A (`undefined`)
+> ### validate( _engine, _quiet )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`engine`|undef||
-|`quiet`|undef||
+|_engine|`undef`|none provided|
+|_quiet|`undef`|none provided|
 
+No description.
 ***
 > ### toString()
-*Returns:* string (`"string"`)
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-Returns the structure as a string.
+No description.
 ***
 > ### first()
-*Returns:* N/A (`undefined`)
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
+No description.
 ***
-> ### has_next( last )
-*Returns:* N/A (`undefined`)
+> ### has_next( _last )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`last`|undef||
+|_last|`undef`|none provided|
 
+No description.
 ***
-> ### next( last )
-*Returns:* N/A (`undefined`)
+> ### next( _last )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`last`|undef||
+|_last|`undef`|none provided|
 
+No description.
 ***
-> ### find( value )
-*Returns:* N/A (`undefined`)
+> ### find( _value )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`value`|undef||
+|_value|`undef`|none provided|
 
+No description.
 ***
-> ### add( value )
-*Returns:* N/A (`undefined`)
+> ### add( _value )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`value`|undef||
+|_value|`undef`|none provided|
 
+No description.
 ***
 > ### clear()
-*Returns:* N/A (`undefined`)
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
+No description.
 ***
-> ### is( type )
-*Returns:* boolean (`true` or `false`)
+> ### is( _data_type )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`type`|struct id|The structure type to compare this against.|
+|_data_type|`undef`|none provided|
 
-Returns `true` if the provided type is Script.
+No description.
 ***
+
 ## Variables
 |Jump To|[`top`](#)|
 |---|---|
-
-* clearSuper - No description provided.
-* name - No description provided.
-* source - No description provided.
-* final - No description provided.
-* args - No description provided.
-* errors - No description provided.
-* lines - No description provided.
-* isFunction - No description provided.
-
+* clearSuper - none provided
+* name - none provided
+* source - none provided
+* final - none provided
+* args - none provided
+* errors - none provided
+* lines - none provided
+* isFunction - none provided

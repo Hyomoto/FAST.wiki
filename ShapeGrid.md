@@ -1,8 +1,6 @@
 |Jump To|[`Go Back`]()|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## ShapeGrid( x, y, width, height, columns, rows )
-*Implements:* [ShapeRectangle()](https://github.com/Hyomoto/FASTv33/wiki/ShapeRectangle)
-
 Returns -1 if point is outside of Shape, otherwise returns the index of the grid point
 ```GML
 // no example provided
@@ -10,30 +8,31 @@ Returns -1 if point is outside of Shape, otherwise returns the index of the grid
 ## Arguments
 |Name|Type|Purpose|
 |---|---|---|
-|`x`|undef||
-|`y`|undef||
-|`width`|undef||
-|`height`|undef||
-|`columns`|undef||
-|`rows`|undef||
+|x|`undef`|none provided|
+|y|`undef`|none provided|
+|width|`undef`|none provided|
+|height|`undef`|none provided|
+|columns|`undef`|none provided|
+|rows|`undef`|none provided|
+
 ## Methods
-|Jump To|[`top`](#)|[inside](#inside-x-y-)|
+|Jump To|[`top`](#)|[**inside**](#inside-_x-_y-)|
 |---|---|---|
-> ### inside( x, y )
-*Returns:* N/A (`undefined`)
+> ### inside( _x, _y )
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|`x`|undef||
-|`y`|undef||
+|_x|`undef`|none provided|
+|_y|`undef`|none provided|
 
+No description.
 ***
+
 ## Variables
 |Jump To|[`top`](#)|
 |---|---|
-
-* insideSuper - No description provided.
-* col - No description provided.
-* row - No description provided.
-* gw - No description provided.
-* gh - No description provided.
-
+* insideSuper - none provided
+* col - none provided
+* row - none provided
+* gw - none provided
+* gh - none provided
