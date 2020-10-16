@@ -13,18 +13,19 @@ no description provided
 |*new?|`undef`|none provided|
 
 ## Methods
-|Jump To|[`top`](#)|[**save**](#save-_append-)|
+|Jump To|[`top`](#)|[**save**](#save-append-)|
 |---|---|---|
-> ### save( _append )
-*Returns:* N/A `undefined`
+> ### save( append )
+*Returns:* N/A 'undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|_append|`undef`|none provided|
+|append|`bool`|Whether to append or rewrite the file.|
 
-No description.
+Saves the file to disk.  If append is `true`, entries will be appended after the last position the file was written from.
 ***
 
 ## Variables
 |Jump To|[`top`](#)|
 |---|---|
-* name - none provided
+
+No variables defined.

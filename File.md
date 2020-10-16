@@ -1,7 +1,7 @@
 |Jump To|[`Go Back`](Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
->## File( *read_only )
-generic File handling object
+>## File( read_only )
+A generic file handling interface, should be inherited by new file types to ensure compatibility with FAST file handling functions.
 ```GML
 
  var _file = new File();
@@ -11,116 +11,116 @@ generic File handling object
 ## Arguments
 |Name|Type|Purpose|
 |---|---|---|
-|*read_only|`undef`|none provided|
+|read_only|`bool`|optional: whether or not this file should be written to, default: false|
 
 ## Methods
 |Jump To|[`top`](#)|[**reset**](#reset)|[**size**](#size)|[**exists**](#exists)|[**read**](#read)|[**peek**](#peek-_index-)|[**poke**](#poke-_index-_value-)|[**write**](#write-_value-)|[**remaining**](#remaining)|[**eof**](#eof)|
 |---|---|---|---|---|---|---|---|---|---|---|
 [**save**](#save)|[**close**](#close)|[**discard**](#discard)|[**clear**](#clear)|[**is**](#is-_data_type-)|[**toArray**](#toArray)|[**toString**](#toString)|
 > ### reset()
-*Returns:* N/A `undefined`
+*Returns:* N/A 'undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-No description.
+Resets the read position of the file back to the start.
 ***
 > ### size()
-*Returns:* N/A `undefined`
+*Returns:* inp
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-No description.
+Returns the "size" of the file. Context relies on the type of file.
 ***
 > ### exists()
-*Returns:* N/A `undefined`
+*Returns:* boolean (`true` or `false`)
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-No description.
+Returns `true` if the source file exists.
 ***
 > ### read()
-*Returns:* N/A `undefined`
+*Returns:* mixed, or `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-No description.
+Advances the position in the file and returns the next piece of it, or `undefined` if the end of file has been reached.
 ***
 > ### peek( _index )
-*Returns:* N/A `undefined`
+*Returns:* mixed, or `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |_index|`undef`|none provided|
 
-No description.
+Returns the data located in the file a the given index, or `undefined` if it doesn't exist.
 ***
 > ### poke( _index, _value )
-*Returns:* N/A `undefined`
+*Returns:* N/A 'undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |_index|`undef`|none provided|
 |_value|`undef`|none provided|
 
-No description.
+Inserts the given value into the file at the given index.
 ***
 > ### write( _value )
-*Returns:* N/A `undefined`
+*Returns:* mixed
 |Name|Type|Purpose|
 |---|---|---|
 |_value|`undef`|none provided|
 
-No description.
+Writes the given value to the end of the file.
 ***
 > ### remaining()
-*Returns:* N/A `undefined`
+*Returns:* inp
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-No description.
+Returns how many more reads() until the end of file.
 ***
 > ### eof()
-*Returns:* N/A `undefined`
+*Returns:* boolean (`true` or `false`)
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-No description.
+Returns whether or not the end of the file has been reached.
 ***
 > ### save()
-*Returns:* N/A `undefined`
+*Returns:* boolean (`true` or `false`)
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-No description.
+Returns `true` if file is writable, otherwise logs a file handling error. Inheritable by child structs to check if the file is wirtable.
 ***
 > ### close()
-*Returns:* N/A `undefined`
+*Returns:* N/A 'undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-No description.
+Saves and cleans up the internal structures so the File can be garbage-collected safely.
 ***
 > ### discard()
-*Returns:* N/A `undefined`
+*Returns:* N/A 'undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-No description.
+Cleans up the internal structures so the File can be garbage-collected safely.
 ***
 > ### clear()
-*Returns:* N/A `undefined`
+*Returns:* N/A 'undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-No description.
+Clears the file, thus making it "empty".
 ***
 > ### is( _data_type )
 *Returns:* N/A `undefined`

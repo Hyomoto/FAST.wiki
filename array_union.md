@@ -1,12 +1,15 @@
-|Jump To|[`Go Back`]()|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
+|Jump To|[`Go Back`](Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
->## array_union( arrays )
-no description provided
+>## array_union( arrays... )
+Returns the unique entries of the given arrays combined into one.
 ```GML
-// no example provided
+
+var _union = array_union( [ 10, 20 ], [ 10, 20, 30 ] );
+
+show_debug_message( _union );
 ```
 ## Arguments
 |Name|Type|Purpose|
 |---|---|---|
-|arrays|`undef`|none provided|
+|arrays...|`array`|none provided|
 

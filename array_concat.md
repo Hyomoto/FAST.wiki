@@ -1,12 +1,15 @@
-|Jump To|[`Go Back`]()|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
+|Jump To|[`Go Back`](Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## array_concat( arrays... )
-no description provided
+Returns the given arrays combined into one.
 ```GML
-// no example provided
+
+var _concat = array_concat( [ 10, 20 ], [ "a, "b" ] );
+
+show_debug_message( _concat );
 ```
 ## Arguments
 |Name|Type|Purpose|
 |---|---|---|
-|arrays...|`undef`|none provided|
+|arrays...|`array`|none provided|
 

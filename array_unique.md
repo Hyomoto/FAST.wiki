@@ -1,12 +1,15 @@
-|Jump To|[`Go Back`]()|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
+|Jump To|[`Go Back`](Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
->## array_unique( array )
-no description provided
+>## array_unique( arrays )
+Returns the unique entries in the given array.
 ```GML
-// no example provided
+
+var _unique = array_unique( [ 10, 10, 20 ] );
+
+show_debug_message( _unqiue );
 ```
 ## Arguments
 |Name|Type|Purpose|
 |---|---|---|
-|array|`undef`|none provided|
+|arrays|`array`|none provided|
 

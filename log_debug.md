@@ -1,14 +1,15 @@
 |Jump To|[`Go Back`](Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## log_debug( id, event, values... )
-no description provided
+Writes `values...` to the system output when ERROR_LEVEL >= ERROR_DEBUG
 ```GML
-// no example provided
+
+log_debug( id, "load", "Could not load, ", _value, ". File doesn't exist." )
 ```
 ## Arguments
 |Name|Type|Purpose|
 |---|---|---|
-|id|`undef`|none provided|
-|event|`undef`|none provided|
-|values...|`undef`|none provided|
+|id|`intp`|the source instance, should be an instance|
+|event|`string`|the name of the event that should be logged|
+|values...|`mixed`|any number of values|
 

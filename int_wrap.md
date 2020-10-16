@@ -1,9 +1,12 @@
-|Jump To|[`Go Back`]()|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
+|Jump To|[`Go Back`](Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## int_wrap( value, min, max )
-no description provided
+Returns the given integer "wrapped" around min and max. This can be used to get overflow behavior out of GML's integer type, but will properly wrap as long as min < max.  >Note: Wrap happens at `max`, thus max is the value that wraps back to min
 ```GML
-// no example provided
+
+var _int = int_wrap( 16, 0, 16 );
+
+show_debug_message( _int );
 ```
 ## Arguments
 |Name|Type|Purpose|

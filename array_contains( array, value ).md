@@ -1,13 +1,16 @@
-|Jump To|[`Go Back`]()|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
+|Jump To|[`Go Back`](Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## array_contains( array, value )
-no description provided
+Returns the index of the first found instance of `value` in `array`.  If it does not exist, returns `-1` instead.
 ```GML
-// no example provided
+
+var _contains	= array_contains( [ "eggs", "bread", "milk" ], "bread" );
+
+show_debug_message( _contains );
 ```
 ## Arguments
 |Name|Type|Purpose|
 |---|---|---|
-|array|`undef`|none provided|
-|value|`undef`|none provided|
+|array|`array`|none provided|
+|value|`mixed`|none provided|
 

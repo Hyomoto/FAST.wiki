@@ -1,13 +1,13 @@
-|Jump To|[`Go Back`]()|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
+|Jump To|[`Go Back`](Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## array_to_string( array, divider )
-no description provided
+Returns the entries in the given array converted to a string, with `divider` separating them.
 ```GML
 // no example provided
 ```
 ## Arguments
 |Name|Type|Purpose|
 |---|---|---|
-|array|`undef`|none provided|
-|divider|`undef`|none provided|
+|array|`array`|none provided|
+|divider|`string`|optional: The string to use to divide entries.  Default: " "|
 
