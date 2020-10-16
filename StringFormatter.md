@@ -13,7 +13,7 @@ show_debug_message( _formatter.format( "  Hello	World!" ) );
 |---|---|---|
 |format_rules|`string`|The rules to use when formatting strings|
 |_functions|`undef`|none provided|
-No variables defined.
+
 ## Methods
 |Jump To|[`top`](#)|[**rules**](#rules-rules-)|[**format**](#format-input-)|
 |---|---|---|---|
@@ -36,4 +36,4 @@ Takes the input, applies the ruleset, and returns the modified string.
 
 ## Variables
 |Jump To|[`top`](#)|
-|---|---|
+|---|---|No variables defined.

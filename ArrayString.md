@@ -13,7 +13,7 @@ array.sort( true );
 |---|---|---|
 |size|`undef`|none provided|
 |*default|`undef`|none provided|
-No variables defined.
+
 ## Methods
 |Jump To|[`top`](#)|[**sort**](#sort-ascending-)|
 |---|---|---|
@@ -28,4 +28,4 @@ Sorts the array in alphabetical order.
 
 ## Variables
 |Jump To|[`top`](#)|
-|---|---|
+|---|---|No variables defined.

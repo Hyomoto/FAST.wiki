@@ -9,7 +9,7 @@ no description provided
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
-No variables defined.
+
 ## Methods
 |Jump To|[`top`](#)|[**notify**](#notify-_message-)|[**is**](#is-_data_type-)|
 |---|---|---|---|
@@ -32,4 +32,4 @@ No description.
 
 ## Variables
 |Jump To|[`top`](#)|
-|---|---|
+|---|---|No variables defined.

@@ -9,7 +9,7 @@ no description provided
 |Name|Type|Purpose|
 |---|---|---|
 |expression|`undef`|none provided|
-No variables defined.
+
 ## Methods
 |Jump To|[`top`](#)|[**validate**](#validate-_script-_statement-)|[**get**](#get-_engine-_package-)|
 |---|---|---|---|
@@ -34,4 +34,4 @@ No description.
 
 ## Variables
 |Jump To|[`top`](#)|
-|---|---|
+|---|---|No variables defined.

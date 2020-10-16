@@ -13,7 +13,7 @@ show_debug_message( stack.pop() );
 |Name|Type|Purpose|
 |---|---|---|
 |values...|`mixed`|The initial values to be pushed to the stack.|
-No variables defined.
+
 ## Methods
 |Jump To|[`top`](#)|[**push**](#push-values...-)|[**top**](#top-values...-)|[**pop**](#pop-values...-)|[**is**](#is-_data_type-)|
 |---|---|---|---|---|---|
@@ -52,4 +52,4 @@ No description.
 
 ## Variables
 |Jump To|[`top`](#)|
-|---|---|
+|---|---|No variables defined.

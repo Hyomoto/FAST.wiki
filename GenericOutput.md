@@ -9,7 +9,7 @@ inheritable template, provides a standardized way for dealing with /		structures
 |Name|Type|Purpose|
 |---|---|---|
 |*function|`method`|if provided, overrides the "write" function|
-No variables defined.
+
 ## Methods
 |Jump To|[`top`](#)|[**write**](#write)|
 |---|---|---|
@@ -24,4 +24,4 @@ No description.
 
 ## Variables
 |Jump To|[`top`](#)|
-|---|---|
+|---|---|No variables defined.

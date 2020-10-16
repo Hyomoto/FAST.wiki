@@ -9,7 +9,7 @@ no description provided
 |Name|Type|Purpose|
 |---|---|---|
 |string|`undef`|none provided|
-No variables defined.
+
 ## Methods
 |Jump To|[`top`](#)|[**next**](#next)|
 |---|---|---|
@@ -24,4 +24,4 @@ No description.
 
 ## Variables
 |Jump To|[`top`](#)|
-|---|---|
+|---|---|No variables defined.
