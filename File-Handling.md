@@ -1,10 +1,10 @@
 The File interface is designed to open a file, read its contents into an internal data structure, and then close the file.  This allows for files read into the game to be manipulated more easily, and provides a consistent interface no matter what format the file that is being read from may be written in.
 
-Dependencies: [Core](https://github.com/Hyomoto/FASTv33/wiki/Core-(3.3)), Logging([Logger](https://github.com/Hyomoto/FASTv33/wiki/Logging-(3.3)#logger-name-length-output-))
+Dependencies: [Core](https://github.com/Hyomoto/FASTv33/wiki/Core), Logging([Logger](https://github.com/Hyomoto/FASTv33/wiki/Logging)
 ## Contents
-* [File](#file-read_only-)
-* [FileText](#filetext-filename-read_only-new-)
-* [FileBinary](#filebinary-filename-read_only-new-)
+* [File](https://github.com/Hyomoto/FASTv33/wiki/File)
+* [FileText](https://github.com/Hyomoto/FASTv33/wiki/FileText)
+* [FileBinary](https://github.com/Hyomoto/FASTv33/wiki/FileBinary)
 
 ## Structures
 ### File( read_only? )
