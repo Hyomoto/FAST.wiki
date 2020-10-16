@@ -14,6 +14,7 @@ provides a Gamepad interface that reflects the xbox controller layout
 |Jump To|[`top`](#)|
 |---|---|
 
+
 No methods defined.
 ## Variables
 |Jump To|[`top`](#)|

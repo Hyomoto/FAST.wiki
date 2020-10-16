@@ -29,4 +29,5 @@ Sorts the array in alphabetical order.
 ## Variables
 |Jump To|[`top`](#)|
 |---|---|
+
 No variables defined.

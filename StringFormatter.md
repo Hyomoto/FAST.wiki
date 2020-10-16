@@ -37,4 +37,5 @@ Takes the input, applies the ruleset, and returns the modified string.
 ## Variables
 |Jump To|[`top`](#)|
 |---|---|
+
 No variables defined.
