@@ -3,14 +3,12 @@
 </p>
 
 ## Getting Started
-Welcome to the Flexible Assistant Toolkit (FAST) user manual! This document is divided into nine sections covering each of the modules available in FAST. 
+Welcome to the Flexible Assistant Toolkit (FAST) user manual! This document is divided into seven sections covering each of the modules available in FAST. 
 Each section includes a brief overview, descriptions of each structure or function and examples. The manual exposes the inner workings of every piece of FAST to help you get the most out of it, but users should find it very easy to use even if you only glance over the documentation!
 ## Contents
 * [Core](https://github.com/Hyomoto/FASTv33/wiki/Core)
 * [Database](https://github.com/Hyomoto/FASTv33/wiki/Database)
-* [File Handling](https://github.com/Hyomoto/FASTv33/wiki/File-Handling)
 * [Input Handling](https://github.com/Hyomoto/FASTv33/wiki/Input-Handling)
-* [Logging](https://github.com/Hyomoto/FASTv33/wiki/Logging)
 * Pointer
 * Publisher
 * Render
