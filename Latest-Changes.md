@@ -12,7 +12,7 @@ Renamed Scripts -> Structs
 Merged File Handling and Logger into Core
 * Originally the were separated out in the name of making FAST more modular, but they are core features.  Logging relies on File Handling, and all modules use Logging.
 
-# RC3
+## RC3
 Parser
 * Added 'divider' to make it easie to direct the basic parser to break at different places.
 
