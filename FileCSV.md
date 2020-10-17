@@ -3,9 +3,15 @@
 >## FileCSV( filename, read_only?, new? )
 *Implements:* [File](https://github.com/Hyomoto/FASTv33/wiki/File)
 
-no description provided
+Used for creating, reading and save CSV files. Files are written on a per-column basis, and you must use writeln() to advance to a new row.
 ```GML
-// no example provided
+
+var _csv = new FileCSV( "my.csv", true, true );
+
+_csv.write( "Sword", 10, 10 );
+_csv.writeln( "Armor", 20, 30 );
+
+_csv.close();
 ```
 ## Arguments
 |Name|Type|Purpose|
@@ -15,10 +21,10 @@ no description provided
 |new?|`bool`|optional: whether this file should be blank. Default: false|
 
 ## Methods
-|Jump To|[`top`](#)|[**read**](#read)|[**write**](#write-values...-)|[**writeln**](#writeln)|[**save**](#save-append-)|
-|---|---|---|---|---|---|
+|Jump To|[`top`](#)|[**read**](#read)|[**write**](#write-values...-)|[**writeln**](#writeln)|[**readln**](#readln)|[**eol**](#eol)|[**save**](#save-append-)|
+|---|---|---|---|---|---|---|---|
 > ### read()
-*Returns:* string (`"string"`), or `undefined`
+*Returns:* real (`0.00`), string (`"string"`), or `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
@@ -40,6 +46,22 @@ Writes `value` to the end of the file
 |None|||
 
 Starts a new line in the file.
+***
+> ### readln()
+*Returns:* N/A 'undefined`
+|Name|Type|Purpose|
+|---|---|---|
+|None|||
+
+Advances the read position to the next line
+***
+> ### eol()
+*Returns:* boolean (`true` or `false`)
+|Name|Type|Purpose|
+|---|---|---|
+|None|||
+
+Returns `true` if the end of the current line has been reached
 ***
 > ### save( append )
 *Returns:* N/A 'undefined`
