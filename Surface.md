@@ -1,6 +1,8 @@
 |Jump To|[`Go Back`](Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## Surface( width, height )
+*Implements:* None
+
 Creates an internally managed surface with some optional optimizations. In the example, the surface is cached and will only update when it's called to, or if the surface goes missing in memory.
 ```GML
 

@@ -1,6 +1,8 @@
 |Jump To|[`Go Back`](Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## DsList()
+*Implements:* None
+
 no description provided
 ```GML
 // no example provided
@@ -13,7 +15,7 @@ no description provided
 ## Methods
 |Jump To|[`top`](#)|[**add**](#add)|[**insert**](#insert-_value-_index-)|[**remove_value**](#remove_value-_value-)|[**remove_index**](#remove_index-_index-)|[**size**](#size)|[**empty**](#empty)|[**sort**](#sort-_ascending-)|[**swap**](#swap-_source_index-_target_index-)|[**find_value**](#find_value-_value-)|
 |---|---|---|---|---|---|---|---|---|---|---|
-[**find_index**](#find_index-_index-)|[**destroy**](#destroy)|[**toArray**](#toArray)|[**toString**](#toString)|
+[**find_index**](#find_index-_index-)|[**clear**](#clear)|[**toArray**](#toArray)|[**toString**](#toString)|[**is**](#is-_data_type-)|
 > ### add()
 *Returns:* N/A `undefined`
 |Name|Type|Purpose|
@@ -96,7 +98,7 @@ No description.
 
 No description.
 ***
-> ### destroy()
+> ### clear()
 *Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
@@ -117,6 +119,14 @@ No description.
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
+
+No description.
+***
+> ### is( _data_type )
+*Returns:* N/A `undefined`
+|Name|Type|Purpose|
+|---|---|---|
+|_data_type|`undef`|none provided|
 
 No description.
 ***

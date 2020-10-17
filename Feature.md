@@ -1,6 +1,8 @@
 |Jump To|[`Go Back`](Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## Feature( name, version, date, struct )
+*Implements:* None
+
 no description provided
 ```GML
 // no example provided

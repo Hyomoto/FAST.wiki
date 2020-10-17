@@ -1,6 +1,8 @@
 |Jump To|[`Go Back`](Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## DsTree()
+*Implements:* None
+
 DsTree is a traversable tree-like data structure
 ```GML
 // no example provided

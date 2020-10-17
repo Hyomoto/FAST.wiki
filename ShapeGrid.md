@@ -1,6 +1,8 @@
 |Jump To|[`Go Back`]()|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## ShapeGrid( x, y, width, height, columns, rows )
+*Implements:* [ShapeRectangle](https://github.com/Hyomoto/FASTv33/wiki/ShapeRectangle)
+
 Returns -1 if point is outside of Shape, otherwise returns the index of the grid point
 ```GML
 // no example provided

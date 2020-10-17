@@ -1,6 +1,8 @@
 |Jump To|[`Go Back`]()|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## ScriptEngine_Value( _value, _type )
+*Implements:* None
+
 No description.
 ```GML
 // no example

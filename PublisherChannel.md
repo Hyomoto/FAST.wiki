@@ -1,6 +1,8 @@
 |Jump To|[`Go Back`](Publisher-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## PublisherChannel()
+*Implements:* [DsLinkedList](https://github.com/Hyomoto/FASTv33/wiki/DsLinkedList)
+
 no description provided
 ```GML
 // no example provided

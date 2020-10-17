@@ -1,6 +1,8 @@
 |Jump To|[`Go Back`](Scripting-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## ScriptEngine( name, filepath, *debug? )
+*Implements:* None
+
 no description provided
 ```GML
 // no example provided

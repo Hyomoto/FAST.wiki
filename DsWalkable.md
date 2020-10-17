@@ -1,6 +1,8 @@
 |Jump To|[`Go Back`](Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## DsWalkable( values... )
+*Implements:* [DsLinkedList](https://github.com/Hyomoto/FASTv33/wiki/DsLinkedList)
+
 A garbage-collected, linear-traversable linked-list with state memory. DsWalkable is designed /		for iterable data that is designed to be read in one direction, such as a list of points in a /		path. Reading past the end will result in the list looping, thus it will reset itself once it has /		been read through fully, otherwise start() must be called to reset.
 ```GML
 
@@ -16,8 +18,8 @@ while( walker.has_next() ) {
 |values...|`undef`|none provided|
 
 ## Methods
-|Jump To|[`top`](#)|[**start**](#start-at-)|[**has_next**](#has_next)|[**remaining**](#remaining)|[**next**](#next)|[**peek**](#peek)|[**is**](#is-_data_type-)|
-|---|---|---|---|---|---|---|---|
+|Jump To|[`top`](#)|[**start**](#start-at-)|[**has_next**](#has_next)|[**remaining**](#remaining)|[**next**](#next)|[**peek**](#peek)|[**copy**](#copy)|[**is**](#is-_data_type-)|
+|---|---|---|---|---|---|---|---|---|
 > ### start( at )
 *Returns:* N/A 'undefined`
 |Name|Type|Purpose|
@@ -57,6 +59,14 @@ Returns the next value in the list
 |None|||
 
 Returns the value at the current read position without advancing it
+***
+> ### copy()
+*Returns:* [DsWalkable](https://github.com/Hyomoto/FASTv33/wiki/DsWalkable)
+|Name|Type|Purpose|
+|---|---|---|
+|None|||
+
+Returns a copy of this DsWalkable.
 ***
 > ### is( _data_type )
 *Returns:* N/A `undefined`

@@ -14,7 +14,6 @@
 * [DsMap()](https://github.com/Hyomoto/FASTv33/wiki/DsMap)
 * [DsQueue( values... )](https://github.com/Hyomoto/FASTv33/wiki/DsQueue)
 * [DsStack( values... )](https://github.com/Hyomoto/FASTv33/wiki/DsStack)
-* [DsTable()](https://github.com/Hyomoto/FASTv33/wiki/DsTable)
 * [DsTree()](https://github.com/Hyomoto/FASTv33/wiki/DsTree)
 * [DsWalkable( values... )](https://github.com/Hyomoto/FASTv33/wiki/DsWalkable)
 ### Functions
@@ -53,8 +52,9 @@
 ### Files
 * [File( read_only )](https://github.com/Hyomoto/FASTv33/wiki/File)
 * [FileBinary( filename, *read_only, *new? )](https://github.com/Hyomoto/FASTv33/wiki/FileBinary)
+* [FileCSV( filename, read_only?, new? )](https://github.com/Hyomoto/FASTv33/wiki/FileCSV)
 * [FileManager()](https://github.com/Hyomoto/FASTv33/wiki/FileManager)
-* [FileText( filename, *read_only, *new? )](https://github.com/Hyomoto/FASTv33/wiki/FileText)
+* [FileText( filename, read_only?, new? )](https://github.com/Hyomoto/FASTv33/wiki/FileText)
 * [file_get_directory( directory, mask, sub )](https://github.com/Hyomoto/FASTv33/wiki/file_get_directory)
 ### Default
 * [Feature( name, version, date, struct )](https://github.com/Hyomoto/FASTv33/wiki/Feature)

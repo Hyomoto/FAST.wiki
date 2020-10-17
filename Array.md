@@ -1,6 +1,8 @@
 |Jump To|[`Go Back`](Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## Array( array/size, default )
+*Implements:* None
+
 A wrapper for primitive arrays and an interface for building more complex ones.
 ```GML
 

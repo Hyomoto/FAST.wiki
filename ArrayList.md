@@ -1,6 +1,8 @@
 |Jump To|[`Go Back`](Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## ArrayList( size, *default )
+*Implements:* [Array](https://github.com/Hyomoto/FASTv33/wiki/Array)
+
 An array that has the same functionality as a list. The array size is managed internally, and when entries are added or removed, the array will grow to accomidate future values.  It does not deallocate when shrunk.  Thus you should alway use methods to interact with the array to ensure it is not destabilized.  You can change the `aggressiveness` to affect how much space is allocated when the array grows.
 ```GML
 

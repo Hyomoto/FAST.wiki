@@ -1,6 +1,8 @@
 |Jump To|[`Go Back`]()|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## PointerDevice()
+*Implements:* [InputDevice](https://github.com/Hyomoto/FASTv33/wiki/InputDevice)
+
 behaves as a mouse by default, but can be inherited or overriden to use other /		input sources.
 ```GML
 // no example provided

@@ -1,6 +1,8 @@
 |Jump To|[`Go Back`](Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## DsQueue( values... )
+*Implements:* [DsChain](https://github.com/Hyomoto/FASTv33/wiki/DsChain)
+
 A garbage-collected queue.
 ```GML
 
@@ -15,8 +17,8 @@ show_debug_message( queue.dequeue() );
 |values...|`mixed`|The initial values to be pushed to the queue|
 
 ## Methods
-|Jump To|[`top`](#)|[**enqueue**](#enqueue-values...-)|[**enqueue_at_head**](#enqueue_at_head-values...-)|[**dequeue**](#dequeue-values...-)|[**head**](#head-values...-)|[**tail**](#tail-values...-)|[**is**](#is-_data_type-)|
-|---|---|---|---|---|---|---|---|
+|Jump To|[`top`](#)|[**enqueue**](#enqueue-values...-)|[**enqueue_at_head**](#enqueue_at_head-values...-)|[**dequeue**](#dequeue-values...-)|[**head**](#head-values...-)|[**tail**](#tail-values...-)|[**copy**](#copy)|[**is**](#is-_data_type-)|
+|---|---|---|---|---|---|---|---|---|
 > ### enqueue( values... )
 *Returns:* N/A 'undefined`
 |Name|Type|Purpose|
@@ -56,6 +58,14 @@ no description provided
 |values...|`mixed`|Removes the value at the tail of the queue and returns it|
 
 no description provided
+***
+> ### copy()
+*Returns:* [DsQueue](https://github.com/Hyomoto/FASTv33/wiki/DsQueue)
+|Name|Type|Purpose|
+|---|---|---|
+|None|||
+
+Returns a copy of this DsQueue.
 ***
 > ### is( _data_type )
 *Returns:* N/A `undefined`

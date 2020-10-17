@@ -1,6 +1,8 @@
 |Jump To|[`Go Back`](Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## StringFormatter( format_rules, _functions )
+*Implements:* None
+
 Used to define a set of rules that can be used to format strings, such as stripping off uneccessary characters, and adding line breaks. By default the formatter accepts a few rules, but it is also possible to write your own rule libraries which can then be used instead. The built-in rules are:\n ##### strip, push, pull, ignore, pre_indent, post_indent\n >*NOTE: StringFormatter makes use of dynamic resources, and so should always be destroyed when no longer needed to prevent memory leaks which will slow down and eventually crash your game.*
 ```GML
 

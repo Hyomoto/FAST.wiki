@@ -1,6 +1,8 @@
 |Jump To|[`Go Back`]()|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## ShapeEllipses( x, y, w, h )
+*Implements:* [Shape](https://github.com/Hyomoto/FASTv33/wiki/Shape)
+
 no description provided
 ```GML
 // no example provided

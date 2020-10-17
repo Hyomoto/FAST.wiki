@@ -1,6 +1,8 @@
 |Jump To|[`Go Back`](Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## Vec2( x, y )
+*Implements:* None
+
 A simple, garbage-collected two-dimensional vector.
 ```GML
 

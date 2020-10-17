@@ -1,6 +1,8 @@
 |Jump To|[`Go Back`](Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## String( string )
+*Implements:* None
+
 Provides a wrapper for the basic string data type, as well as an interface for implementing extended String types.
 ```GML
 

@@ -1,6 +1,8 @@
 |Jump To|[`Go Back`](Publisher-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## Publisher()
+*Implements:* None
+
 Creates a publisher-subscriber.
 ```GML
 // no example provided

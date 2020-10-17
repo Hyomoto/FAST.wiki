@@ -1,6 +1,8 @@
 |Jump To|[`Go Back`](Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## DsLinkedList( values... )
+*Implements:* [DsChain](https://github.com/Hyomoto/FASTv33/wiki/DsChain)
+
 A garbage-collected, linear-traversable linked-list.
 ```GML
 // no example provided
@@ -11,8 +13,8 @@ A garbage-collected, linear-traversable linked-list.
 |values...|`undef`|none provided|
 
 ## Methods
-|Jump To|[`top`](#)|[**add**](#add-value-)|[**remove**](#remove-link-)|[**first**](#first)|[**has_next**](#has_next-link-)|[**next**](#next-link-)|[**find**](#find-value-)|[**is**](#is-_data_type-)|
-|---|---|---|---|---|---|---|---|---|
+|Jump To|[`top`](#)|[**add**](#add-value-)|[**remove**](#remove-link-)|[**first**](#first)|[**has_next**](#has_next-link-)|[**next**](#next-link-)|[**find**](#find-value-)|[**copy**](#copy)|[**is**](#is-_data_type-)|
+|---|---|---|---|---|---|---|---|---|---|
 > ### add( value )
 *Returns:* ChainLink
 |Name|Type|Purpose|
@@ -60,6 +62,14 @@ Returns the next link after the specified one, or `undefined` if this is the las
 |value|`mixed`|The value to check for|
 
 Searches the list for the given value and returns the link holding it, or `undefined` if it isn't found.
+***
+> ### copy()
+*Returns:* [DsLinkedList](https://github.com/Hyomoto/FASTv33/wiki/DsLinkedList)
+|Name|Type|Purpose|
+|---|---|---|
+|None|||
+
+Returns a copy of this DsLinkedList.
 ***
 > ### is( _data_type )
 *Returns:* N/A `undefined`

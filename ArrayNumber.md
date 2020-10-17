@@ -1,6 +1,8 @@
 |Jump To|[`Go Back`](Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## ArrayNumber( size, *default )
+*Implements:* [Array](https://github.com/Hyomoto/FASTv33/wiki/Array)
+
 no description provided
 ```GML
 // no example provided

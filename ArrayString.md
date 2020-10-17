@@ -1,6 +1,8 @@
 |Jump To|[`Go Back`](Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## ArrayString( size, *default )
+*Implements:* [Array](https://github.com/Hyomoto/FASTv33/wiki/Array)
+
 An Array wrapper specifically for holding and sorting strings.
 ```GML
 

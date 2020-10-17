@@ -1,6 +1,8 @@
 |Jump To|[`Go Back`](Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## Parser()
+*Implements:* None
+
 Will break up strings based on white space, and allow them to be read from much like you would a text file. You can check if there is more to read, or request the new word in the string. Also serves as an interface for building use-case specific parsers such as the [ScriptParser](https://github.com/Hyomoto/FASTv33/wiki/ScriptParser).
 ```GML
 
@@ -112,4 +114,5 @@ No description.
 |Jump To|[`top`](#)|
 |---|---|
 * content - none provided
+* divider - none provided
 * last - none provided

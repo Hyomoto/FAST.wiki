@@ -1,6 +1,8 @@
 |Jump To|[`Go Back`](Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## GenericOutput( *function )
+*Implements:* None
+
 inheritable template, provides a standardized way for dealing with /		structures that can be written to
 ```GML
 // no example provided

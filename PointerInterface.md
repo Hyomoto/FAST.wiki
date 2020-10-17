@@ -1,6 +1,8 @@
 |Jump To|[`Go Back`]()|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## PointerInterface( input, *shape )
+*Implements:* None
+
 no description provided
 ```GML
 // no example provided

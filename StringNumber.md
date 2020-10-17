@@ -1,6 +1,8 @@
 |Jump To|[`Go Back`]()|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## StringNumber( value, format )
+*Implements:* [String](https://github.com/Hyomoto/FASTv33/wiki/String)
+
 A wrapper for Numbers-as-strings.  Provides custom formatting options such as comma insertion and suffixes.
 ```GML
 // no example provided

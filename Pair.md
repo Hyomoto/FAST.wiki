@@ -1,6 +1,8 @@
 |Jump To|[`Go Back`](Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## Pair( a, b )
+*Implements:* None
+
 A simple garbage-collected pair of values.
 ```GML
 
