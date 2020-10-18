@@ -10,7 +10,6 @@ Each section includes a brief overview, descriptions of each structure or functi
 * [Database](https://github.com/Hyomoto/FASTv33/wiki/Database)
 * [Input Handling](https://github.com/Hyomoto/FASTv33/wiki/Input-Handling)
 * Pointer
-* Publisher
 * Render
 * [Scripting](https://github.com/Hyomoto/FASTv33/wiki/Scripting)
 ## A Brief Overview
