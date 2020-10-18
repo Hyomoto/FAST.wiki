@@ -106,7 +106,7 @@ No description.
 ## Variables
 |Jump To|[`top`](#)|
 |---|---|
-* surface - none provided
-* width - none provided
-* height - none provided
-* redraw - none provided
+* surface - the internal surface
+* width - the width of the surface, note: changing this will _not_ resize the surface! use resize() instead
+* height - the width of the surface, note: changing this will _not_ resize the surface! use resize() instead
+* redraw - when set to `true`, will trigger a surface redraw on the next frame

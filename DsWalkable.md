@@ -80,5 +80,5 @@ No description.
 ## Variables
 |Jump To|[`top`](#)|
 |---|---|
-* step - none provided
-* steps - none provided
+* step - the current link being read, or `undefined` if the list has not started yet
+* steps - the number of steps that have been taken through the list

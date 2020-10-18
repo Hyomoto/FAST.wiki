@@ -32,5 +32,5 @@ Will format the provided seconds into a formatted time string.
 ## Variables
 |Jump To|[`top`](#)|
 |---|---|
-* format - none provided
-* decimals - none provided
+* format - the format as provided by the format argument
+* decimals - the decimals as provided by the decimals argument

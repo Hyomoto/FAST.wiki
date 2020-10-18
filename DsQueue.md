@@ -79,4 +79,4 @@ No description.
 ## Variables
 |Jump To|[`top`](#)|
 |---|---|
-* tail_link - none provided
+* tail_link - the value at the tail_link of the queue

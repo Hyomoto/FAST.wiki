@@ -57,10 +57,10 @@ No description.
 ## Variables
 |Jump To|[`top`](#)|
 |---|---|
-* tick - none provided
-* tock - none provided
-* repeats - none provided
-* func - none provided
-* params - none provided
-* list - none provided
-* ignore - none provided
+* tick - how many frames this event has been alive
+* tock - what tick this event should fire on
+* repeats - if `true`, will loop after the event fires. otherwise it is discarded.
+* func - the function this event calls
+* params - the parameters that are passed to the function
+* list - the event list this event was added to
+* ignore - if `true`, this event will not fire, it will still cycle and/or discard

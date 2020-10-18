@@ -85,5 +85,5 @@ No description.
 ## Variables
 |Jump To|[`top`](#)|
 |---|---|
-* chain - none provided
-* links - none provided
+* chain - the first link the chain
+* links - the number of links in the chain

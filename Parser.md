@@ -113,6 +113,6 @@ No description.
 ## Variables
 |Jump To|[`top`](#)|
 |---|---|
-* content - none provided
-* divider - none provided
-* last - none provided
+* content - the internal string
+* divider - The character string used to find the next breakpoint. Default: " \t" (whitespace)
+* last - the last position read from

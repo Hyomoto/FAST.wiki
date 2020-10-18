@@ -85,5 +85,5 @@ Saves the file to disk.  If append is `true`, entries will be appended after the
 ## Variables
 |Jump To|[`top`](#)|
 |---|---|
-* writeIndex - none provided
-* readIndex - none provided
+* writeIndex - The point at which the file is currently being written to.
+* readIndex - The index at which the file is currently being read from.

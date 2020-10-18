@@ -40,5 +40,5 @@ No description.
 ## Variables
 |Jump To|[`top`](#)|
 |---|---|
-* a - none provided
-* b - none provided
+* a - the a value
+* b - the b value

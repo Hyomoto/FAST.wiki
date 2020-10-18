@@ -57,5 +57,5 @@ No description.
 ## Variables
 |Jump To|[`top`](#)|
 |---|---|
-* content - none provided
-* start - none provided
+* content - the internal StringTime that is used to format the elapsed time
+* start - the moment the timer was last started, either when it was created or the last reset()

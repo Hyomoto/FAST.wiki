@@ -86,5 +86,5 @@ No description.
 ## Variables
 |Jump To|[`top`](#)|
 |---|---|
-* x - none provided
-* y - none provided
+* x - the x position of this vector
+* y - the y position of this vector

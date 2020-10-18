@@ -49,4 +49,4 @@ Adds a value to the end of the array, growing it if necessarry.
 ## Variables
 |Jump To|[`top`](#)|
 |---|---|
-* aggression - none provided
+* aggression - A multiplier for many extra elements will be allocated when the array resizes. Default: 1.33

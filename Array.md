@@ -122,4 +122,4 @@ No description.
 ## Variables
 |Jump To|[`top`](#)|
 |---|---|
-* content - none provided
+* content - the internal array
