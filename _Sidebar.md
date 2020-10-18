@@ -8,6 +8,8 @@
 
 [Latest Changes](https://github.com/Hyomoto/FASTv33/wiki/Latest-Changes)
 
+[Releases](https://github.com/Hyomoto/FASTv33/releases)
+
 ***
 [Manual](https://github.com/Hyomoto/FASTv33/wiki/Manual)
 * [Core](https://github.com/Hyomoto/FASTv33/wiki/Core)
