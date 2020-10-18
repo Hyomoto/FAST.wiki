@@ -68,9 +68,9 @@ wait until target.x == 0
 ## Macros
 |Name|Type|Value|Description|
 |---|---|---|---|
-|SCRIPT_EXPRESSION_TYPE_OTHER|int|0|Indicates a expression fragment is of type OTHER.|
-|SCRIPT_EXPRESSION_TYPE_STRING|int|1|Indicates a expression fragment is of type STRING.|
-|SCRIPT_EXPRESSION_TYPE_NUMBER|int|2|Indicates a expression fragment is of type NUMBER.|
-|SCRIPT_EXPRESSION_TYPE_VARIABLE|int|3|Indicates a expression fragment is of type VARIABLE.|
-|SCRIPT_EXPRESSION_TYPE_OPERAND|int|4|Indicates a expression fragment is of type OPERAND.|
-|SCRIPT_EXPRESSION_TYPE_FUNCTION|int|5|Indicates a expression fragment is of type FUNCTION.|
+|SCRIPT_EXPRESSION_TYPE_OTHER|int|0|Indicates an expression fragment is of type OTHER.|
+|SCRIPT_EXPRESSION_TYPE_STRING|int|1|Indicates an expression fragment is of type STRING.|
+|SCRIPT_EXPRESSION_TYPE_NUMBER|int|2|Indicates an expression fragment is of type NUMBER.|
+|SCRIPT_EXPRESSION_TYPE_VARIABLE|int|3|Indicates an expression fragment is of type VARIABLE.|
+|SCRIPT_EXPRESSION_TYPE_OPERAND|int|4|Indicates an expression fragment is of type OPERAND.|
+|SCRIPT_EXPRESSION_TYPE_FUNCTION|int|5|Indicates an expression fragment is of type FUNCTION.|
