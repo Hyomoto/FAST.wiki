@@ -1,6 +1,8 @@
 |Jump To|[`Go Back`](Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## log_critical( id, event, values... )
+*Returns:* N/A `undefined`
+
 Writes `values...` to the system output and log/nonfatal.txt when ERROR_LEVEL >= ERROR_CRITICAL
 ```GML
 

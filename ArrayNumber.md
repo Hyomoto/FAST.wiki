@@ -1,17 +1,17 @@
 |Jump To|[`Go Back`](Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
->## ArrayNumber( size, *default )
+>## ArrayNumber( array/size, default )
 *Implements:* [Array](https://github.com/Hyomoto/FASTv33/wiki/Array)
 
-No description.
+An array that specializes in dealing with numbers. _array = new Array( [ 10, 20, 30 ] );  show_debug_message( _array.sum() );
 ```GML
 // no example
 ```
 ## Arguments
 |Name|Type|Purpose|
 |---|---|---|
-|size|`undef`|none provided|
-|*default|`undef`|none provided|
+|array/size|`undef`|{mixed}	Either the starting array to use, or the size of the array to create.|
+|default|`undef`|{mixed}	optional: if provided, will fill the newly created array. Default: `undefined`|
 
 ## Methods
 |Jump To|[`top`](#)|[**set**](#set-_index-_value-)|[**sum**](#sum)|[**lowest**](#lowest)|[**highest**](#highest)|[**average**](#average)|[**sort**](#sort-_ascending-)|

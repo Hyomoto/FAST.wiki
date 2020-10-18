@@ -1,7 +1,9 @@
 |Jump To|[`Go Back`](Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## file_get_directory( directory, mask, sub )
-Searches the given directory for all matching files, and if sub is `true`, all sub-directories. The list of files is returned in a DsQueue.
+*Returns:* [DsQueue](https://github.com/Hyomoto/FASTv33/wiki/DsQueue)
+
+Searches the given directory for all matching files, and if sub is `true`, all sub-directories and returns them in a [DsQueue](https://github.com/Hyomoto/FASTv33/wiki/DsQueue)
 ```GML
 
 var _files = file_get_directory( working_directory, "*.txt", false );

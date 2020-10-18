@@ -1,6 +1,6 @@
 |Jump To|[`Go Back`](Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
->## GenericOutput( *function )
+>## GenericOutput( function )
 *Implements:* None
 
 inheritable template, provides a standardized way for dealing with /		structures that can be written to
@@ -10,7 +10,7 @@ inheritable template, provides a standardized way for dealing with /		structures
 ## Arguments
 |Name|Type|Purpose|
 |---|---|---|
-|*function|`method`|if provided, overrides the "write" function|
+|function|`func`|If provided, overrides the "write" function.|
 
 ## Methods
 |Jump To|[`top`](#)|[**write**](#write)|
@@ -21,7 +21,7 @@ inheritable template, provides a standardized way for dealing with /		structures
 |---|---|---|
 |None|||
 
-
+Used to write to an output.
 ***
 
 ## Variables

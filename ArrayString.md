@@ -1,20 +1,22 @@
 |Jump To|[`Go Back`](Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
->## ArrayString( size, *default )
+>## ArrayString( array/size, default )
 *Implements:* [Array](https://github.com/Hyomoto/FASTv33/wiki/Array)
 
 An Array wrapper specifically for holding and sorting strings.
 ```GML
 
-array = new ArrayString( "Hello", "Amanda", "Cars", "Banana" );
+var _array = new ArrayString( "Hello", "Amanda", "Cars", "Banana" );
 
-array.sort( true );
+_array.sort( true );
+
+show_debug_message( _array );
 ```
 ## Arguments
 |Name|Type|Purpose|
 |---|---|---|
-|size|`undef`|none provided|
-|*default|`undef`|none provided|
+|array/size|`undef`|{mixed}	Either the starting array to use, or the size of the array to create.|
+|default|`undef`|{mixed}	optional: if provided, will fill the newly created array. Default: `undefined`|
 
 ## Methods
 |Jump To|[`top`](#)|[**sort**](#sort-ascending-)|

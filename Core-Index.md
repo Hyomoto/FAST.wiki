@@ -4,9 +4,9 @@
 
 ### Arrays
 * [Array( array/size, default )](https://github.com/Hyomoto/FASTv33/wiki/Array)
-* [ArrayList( size, *default )](https://github.com/Hyomoto/FASTv33/wiki/ArrayList)
-* [ArrayNumber( size, *default )](https://github.com/Hyomoto/FASTv33/wiki/ArrayNumber)
-* [ArrayString( size, *default )](https://github.com/Hyomoto/FASTv33/wiki/ArrayString)
+* [ArrayList( array/size, default )](https://github.com/Hyomoto/FASTv33/wiki/ArrayList)
+* [ArrayNumber( array/size, default )](https://github.com/Hyomoto/FASTv33/wiki/ArrayNumber)
+* [ArrayString( array/size, default )](https://github.com/Hyomoto/FASTv33/wiki/ArrayString)
 ### Data Structures
 * [DsChain()](https://github.com/Hyomoto/FASTv33/wiki/DsChain)
 * [DsLinkedList( values... )](https://github.com/Hyomoto/FASTv33/wiki/DsLinkedList)
@@ -16,6 +16,10 @@
 * [DsStack( values... )](https://github.com/Hyomoto/FASTv33/wiki/DsStack)
 * [DsTree()](https://github.com/Hyomoto/FASTv33/wiki/DsTree)
 * [DsWalkable( values... )](https://github.com/Hyomoto/FASTv33/wiki/DsWalkable)
+### Publisher
+* [Publisher( channels... )](https://github.com/Hyomoto/FASTv33/wiki/Publisher)
+* [PublisherChannel()](https://github.com/Hyomoto/FASTv33/wiki/PublisherChannel)
+* [PublisherManager()](https://github.com/Hyomoto/FASTv33/wiki/PublisherManager)
 ### Functions
 * [array_concat( arrays... )](https://github.com/Hyomoto/FASTv33/wiki/array_concat)
 * [array_contains( array, value )](https://github.com/Hyomoto/FASTv33/wiki/array_contains)
@@ -51,14 +55,14 @@
 * [log_notify( id, event, values... )](https://github.com/Hyomoto/FASTv33/wiki/log_notify)
 ### Files
 * [File( read_only )](https://github.com/Hyomoto/FASTv33/wiki/File)
-* [FileBinary( filename, *read_only, *new? )](https://github.com/Hyomoto/FASTv33/wiki/FileBinary)
+* [FileBinary( filename, read_only?, new? )](https://github.com/Hyomoto/FASTv33/wiki/FileBinary)
 * [FileCSV( filename, read_only?, new? )](https://github.com/Hyomoto/FASTv33/wiki/FileCSV)
 * [FileManager()](https://github.com/Hyomoto/FASTv33/wiki/FileManager)
 * [FileText( filename, read_only?, new? )](https://github.com/Hyomoto/FASTv33/wiki/FileText)
 * [file_get_directory( directory, mask, sub )](https://github.com/Hyomoto/FASTv33/wiki/file_get_directory)
 ### Default
 * [Feature( name, version, date, struct )](https://github.com/Hyomoto/FASTv33/wiki/Feature)
-* [GenericOutput( *function )](https://github.com/Hyomoto/FASTv33/wiki/GenericOutput)
+* [GenericOutput( function )](https://github.com/Hyomoto/FASTv33/wiki/GenericOutput)
 * [Pair( a, b )](https://github.com/Hyomoto/FASTv33/wiki/Pair)
 * [Surface( width, height )](https://github.com/Hyomoto/FASTv33/wiki/Surface)
 * [SystemOutput()](https://github.com/Hyomoto/FASTv33/wiki/SystemOutput)

@@ -18,39 +18,31 @@ debug.write( "Hello World!" );
 |Outputs...|`GenericOutput`|The outputs that this Logger will write to|
 
 ## Methods
-|Jump To|[`top`](#)|[**toString**](#toString)|[**write**](#write-_value-)|[**close**](#close-_value-)|[**clear**](#clear-_value-)|[**is**](#is-type-)|
-|---|---|---|---|---|---|---|
+|Jump To|[`top`](#)|[**write**](#write-value-)|[**close**](#close)|[**toString**](#toString)|[**is**](#is-type-)|
+|---|---|---|---|---|---|
+> ### write( value )
+*Returns:* N/A `undefined`
+|Name|Type|Purpose|
+|---|---|---|
+|value|`mixed`|The value to write to the output. Will be converted to a string.|
+
+Writes `value` to the outputs. If the string to be written is longer than the max length of the Logger, the string will be split at the nearest space, tab or hyphen.
+***
+> ### close()
+*Returns:* N/A `undefined`
+|Name|Type|Purpose|
+|---|---|---|
+|None|||
+
+Calls close() on all of the provided outputs.
+***
 > ### toString()
 *Returns:* string (`"string"`)
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-Returns the structure as a string.
-***
-> ### write( _value )
-*Returns:* N/A `undefined`
-|Name|Type|Purpose|
-|---|---|---|
-|_value|`undef`|none provided|
-
-
-***
-> ### close( _value )
-*Returns:* N/A `undefined`
-|Name|Type|Purpose|
-|---|---|---|
-|_value|`undef`|none provided|
-
-
-***
-> ### clear( _value )
-*Returns:* N/A `undefined`
-|Name|Type|Purpose|
-|---|---|---|
-|_value|`undef`|none provided|
-
-
+Returns the name of this Logger, for debugging purposes.
 ***
 > ### is( type )
 *Returns:* boolean (`true` or `false`)
@@ -64,7 +56,8 @@ Returns `true` if the provided type is Logger.
 ## Variables
 |Jump To|[`top`](#)|
 |---|---|
-* outputs - none provided
-* name - none provided
-* length - none provided
-* writeAt - none provided
+* outputs - An array of the outputs this Logger writes to.
+* name - The name of this Logger.
+* length - The max characters before a string should be split to a new line.
+* writeAt - How many entries before save() is called on the outputs. Settings this to 0 will disable this behavior.
+* written - How many entries have been written to this Logger since the last save

@@ -1,9 +1,9 @@
-|Jump To|[`Go Back`](Publisher-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
+|Jump To|[`Go Back`](Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## PublisherChannel()
 *Implements:* [DsLinkedList](https://github.com/Hyomoto/FASTv33/wiki/DsLinkedList)
 
-No description.
+A simple publisher-subscriber framework.
 ```GML
 // no example
 ```
@@ -13,15 +13,23 @@ No description.
 |None|||
 
 ## Methods
-|Jump To|[`top`](#)|[**notify**](#notify-_message-)|[**is**](#is-type-)|
-|---|---|---|---|
-> ### notify( _message )
+|Jump To|[`top`](#)|[**add**](#add-method-)|[**notify**](#notify-message-)|[**is**](#is-type-)|
+|---|---|---|---|---|
+> ### add( method )
+*Returns:* ChainLink
+|Name|Type|Purpose|
+|---|---|---|
+|method|`func`|The method to add to the list.|
+
+Adds the given method to the list, and returns the link that contains it. If the provided argument is not a method, an error will be logged and the method will not be added.
+***
+> ### notify( message )
 *Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|_message|`undef`|none provided|
+|message|`mixed`|The message to pass to the subscribers.|
 
-
+Calls each of the subscriber methods with `message` as an argument.
 ***
 > ### is( type )
 *Returns:* boolean (`true` or `false`)

@@ -1,6 +1,8 @@
 |Jump To|[`Go Back`]()|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## draw_bubble( sprite, index, x, y, width )
+*Returns:* N/A `undefined`
+
 
 ```GML
 // no example

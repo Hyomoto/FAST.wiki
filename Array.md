@@ -13,8 +13,8 @@ A wrapper for primitive arrays and an interface for building more complex ones.
 ## Arguments
 |Name|Type|Purpose|
 |---|---|---|
-|array/size|`undef`|none provided|
-|default|`undef`|none provided|
+|array/size|`undef`|{mixed}	Either the starting array to use, or the size of the array to create.|
+|default|`undef`|{mixed}	optional: if provided, will fill the newly created array. Default: `undefined`|
 
 ## Methods
 |Jump To|[`top`](#)|[**sort**](#sort)|[**unique**](#unique)|[**concat**](#concat-target-)|[**difference**](#difference-target-)|[**union**](#union-target-)|[**contains**](#contains-value-)|[**set**](#set-index-value-)|[**get**](#get-index-)|[**resize**](#resize-size-default-)|
@@ -122,4 +122,4 @@ Returns `true` if the provided type is Array.
 ## Variables
 |Jump To|[`top`](#)|
 |---|---|
-* content - the internal array
+* content - The internal array.

@@ -1,6 +1,8 @@
 |Jump To|[`Go Back`](Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## log_debug( id, event, values... )
+*Returns:* N/A `undefined`
+
 Writes `values...` to the system output when ERROR_LEVEL >= ERROR_DEBUG
 ```GML
 

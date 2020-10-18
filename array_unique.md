@@ -1,6 +1,8 @@
 |Jump To|[`Go Back`](Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## array_unique( arrays )
+*Returns:* array (`[values...]`)
+
 Returns the unique entries in the given array.
 ```GML
 

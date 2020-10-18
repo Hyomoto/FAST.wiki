@@ -1,6 +1,8 @@
 |Jump To|[`Go Back`]()|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## test_validator( string, subject, steps, do )
+*Returns:* N/A `undefined`
+
 
 ```GML
 // no example

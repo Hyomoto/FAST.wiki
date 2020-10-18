@@ -1,6 +1,8 @@
 |Jump To|[`Go Back`](Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## array_union( arrays... )
+*Returns:* array (`[values...]`)
+
 Returns the unique entries of the given arrays combined into one.
 ```GML
 

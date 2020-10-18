@@ -3,9 +3,14 @@
 >## DsTree()
 *Implements:* None
 
-DsTree is a traversable tree-like data structure
+DsTree is a traversable tree-like data structure. It starts from a root node which can be traversed through branches to find leaves. Additionally, every branch is itself a DsTree, which means you can return a branch, and then use that as a root for further searching.
 ```GML
-// no example
+
+var _tree	= new DsTree();
+
+_tree.set( "branch.value", 10 );
+
+show_debug_message( tree.get( "branch.value" ) );
 ```
 ## Arguments
 |Name|Type|Purpose|
@@ -111,5 +116,5 @@ Returns the structure as a string.
 ## Variables
 |Jump To|[`top`](#)|
 |---|---|
-* table - none provided
-* branch - none provided
+* table - A map of the branches and leaves connected to this tree.
+* branch - Set to `true` to indicate this branch contains paths to other branches.

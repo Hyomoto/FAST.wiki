@@ -84,7 +84,7 @@ The same as calling `surface_set_target( surface )`
 |---|---|---|
 |None|||
 
-The same as calling `surface_set_target( surface )`
+The same as calling `surface_reset_target()`
 ***
 > ### free()
 *Returns:* N/A `undefined`

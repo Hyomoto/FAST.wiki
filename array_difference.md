@@ -1,6 +1,8 @@
 |Jump To|[`Go Back`](Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## array_difference( array, arrays... )
+*Returns:* array (`[values...]`)
+
 Returns the first array with the entries of subsequent arrays removed.
 ```GML
 

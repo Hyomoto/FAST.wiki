@@ -1,6 +1,8 @@
 |Jump To|[`Go Back`]()|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## draw_bar( sprite, index, x, y, width, percent )
+*Returns:* N/A `undefined`
+
 
 ```GML
 // no example

@@ -1,6 +1,8 @@
 |Jump To|[`Go Back`](Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## array_quicksort( array, start, end, ascending?, *pivot, *compare )
+*Returns:* N/A `undefined`
+
 An array, sort-in-place algorithm. The default pivot is simply the value of the array index, otherwise you can provide a method that will be passed that value and you can choose what it returns. Similarly, the default compare is simply to compare the two values and return which one is larger (if `ascending` is true). However, it can be overridden as well, and is passed the value, pivot value, and `ascending`.  See ArrayString for an example of how to override the pivot and function to change the sort behavior.
 ```GML
 

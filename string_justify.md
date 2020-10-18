@@ -1,6 +1,8 @@
 |Jump To|[`Go Back`](Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## string_justify( string, spaces, alignment, *character )
+*Returns:* string (`"string"`)
+
 string string_justify( string, spaces, alignment, *character )
 ```GML
 // no example

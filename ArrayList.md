@@ -1,21 +1,23 @@
 |Jump To|[`Go Back`](Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
->## ArrayList( size, *default )
+>## ArrayList( array/size, default )
 *Implements:* [Array](https://github.com/Hyomoto/FASTv33/wiki/Array)
 
 An array that has the same functionality as a list. The array size is managed internally, and when entries are added or removed, the array will grow to accomidate future values.  It does not deallocate when shrunk.  Thus you should alway use methods to interact with the array to ensure it is not destabilized.  You can change the `aggressiveness` to affect how much space is allocated when the array grows.
 ```GML
 
-array = new ArrayList( 10, 0 );
+var _array = new ArrayList( 10, 0 );
 
-array.insert( 5, 10 );
-array.remove( 0 );
+_array.insert( 5, 10 );
+_array.remove( 0 );
+
+show_debug_message( _array );
 ```
 ## Arguments
 |Name|Type|Purpose|
 |---|---|---|
-|size|`undef`|none provided|
-|*default|`undef`|none provided|
+|array/size|`undef`|{mixed}	Either the starting array to use, or the size of the array to create.|
+|default|`undef`|{mixed}	optional: if provided, will fill the newly created array. Default: `undefined`|
 
 ## Methods
 |Jump To|[`top`](#)|[**insert**](#insert-index-value-)|[**remove**](#remove-index-)|[**add**](#add-value-)|
