@@ -5,8 +5,6 @@ The Input Handling module is concerned with combining and consolidating inputs. 
 
 Dependencies: [Core](https://github.com/Hyomoto/FASTv33/wiki/Core-Index))
 ## Contents
-* [Index](https://github.com/Hyomoto/FASTv33/wiki/Input-Handling-Index)
-## Macros
->**#GAMEPAD_MAXIMUM_VIRTUAL_PORTS**
-
-Default: 4, the number of virtual ports gamepads can plug into
+|Name|Type|Value|Description|
+|---|---|---|---|
+|GAMEPAD_MAXIMUM_VIRTUAL_PORTS|int|4|The number of virtual ports gamepads can plug into|
