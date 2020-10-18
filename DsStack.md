@@ -20,28 +20,28 @@ show_debug_message( stack.pop() );
 |Jump To|[`top`](#)|[**push**](#push-values...-)|[**top**](#top-values...-)|[**pop**](#pop-values...-)|[**copy**](#copy)|[**is**](#is-_data_type-)|
 |---|---|---|---|---|---|---|
 > ### push( values... )
-*Returns:* N/A 'undefined`
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |values...|`mixed`|The values to be pushed onto the stack.|
 
-no description provided
+No description.
 ***
 > ### top( values... )
-*Returns:* N/A 'undefined`
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |values...|`mixed`|Returns the value on top of the stack.|
 
-no description provided
+No description.
 ***
 > ### pop( values... )
-*Returns:* N/A 'undefined`
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |values...|`mixed`|Removes the value on top of the stack and returns it.|
 
-no description provided
+No description.
 ***
 > ### copy()
 *Returns:* [DsStack](https://github.com/Hyomoto/FASTv33/wiki/DsStack)

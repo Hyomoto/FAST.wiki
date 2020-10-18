@@ -5,7 +5,7 @@
 
 Creates a publisher-subscriber.
 ```GML
-// no example provided
+// no example
 ```
 ## Arguments
 |Name|Type|Purpose|

@@ -3,7 +3,7 @@
 >## string_explode( string, divider, trim )
 takes a string, and converts it into an array based on the specified divider
 ```GML
-// no example provided
+// no example
 ```
 ## Arguments
 |Name|Type|Purpose|

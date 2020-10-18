@@ -3,9 +3,9 @@
 >## ShapeCircle( x, y, radius )
 *Implements:* [Shape](https://github.com/Hyomoto/FASTv33/wiki/Shape)
 
-no description provided
+No description.
 ```GML
-// no example provided
+// no example
 ```
 ## Arguments
 |Name|Type|Purpose|

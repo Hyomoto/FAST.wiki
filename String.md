@@ -18,7 +18,7 @@ var _string = new String( "Hello World!" );
 |---|---|---|---|---|---|---|---|---|---|---|
 
 > ### size()
-*Returns:* N/A 'undefined`
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
@@ -26,12 +26,12 @@ var _string = new String( "Hello World!" );
 returns the number of characters in the String
 ***
 > ### set( string )
-*Returns:* N/A 'undefined`
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |string|`string`|Sets the contents of this String|
 
-no description provided
+No description.
 ***
 > ### draw( _x, _y, _font, _color )
 *Returns:* N/A `undefined`

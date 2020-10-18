@@ -5,7 +5,7 @@
 
 provides a Gamepad interface that reflects the xbox controller layout
 ```GML
-// no example provided
+// no example
 ```
 ## Arguments
 |Name|Type|Purpose|

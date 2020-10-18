@@ -5,7 +5,7 @@
 
 inheritable template, provides a standardized way for dealing with /		structures that can be written to
 ```GML
-// no example provided
+// no example
 ```
 ## Arguments
 |Name|Type|Purpose|

@@ -3,9 +3,9 @@
 >## DsTable()
 *Implements:* None
 
-no description provided
+No description.
 ```GML
-// no example provided
+// no example
 ```
 ## Arguments
 |Name|Type|Purpose|
@@ -42,13 +42,13 @@ No description.
 No description.
 ***
 > ### find_value_by_key( key, *undefined )
-*Returns:* N/A 'undefined`
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |key|`undef`|none provided|
 |*undefined|`undef`|none provided|
 
-no description provided
+No description.
 ***
 > ### find_key_by_value( _value )
 *Returns:* N/A `undefined`

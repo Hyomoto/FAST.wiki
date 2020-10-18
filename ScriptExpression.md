@@ -3,9 +3,9 @@
 >## ScriptExpression( expression )
 *Implements:* [DsWalkable](https://github.com/Hyomoto/FASTv33/wiki/DsWalkable)
 
-no description provided
+No description.
 ```GML
-// no example provided
+// no example
 ```
 ## Arguments
 |Name|Type|Purpose|

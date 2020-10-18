@@ -1,9 +1,9 @@
 |Jump To|[`Go Back`](Render-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## RenderManager( *render_object )
-no description provided
+No description.
 ```GML
-// no example provided
+// no example
 ```
 ## Arguments
 |Name|Type|Purpose|

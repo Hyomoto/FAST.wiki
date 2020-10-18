@@ -20,7 +20,7 @@ array.sort( true );
 |Jump To|[`top`](#)|[**sort**](#sort-ascending-)|
 |---|---|---|
 > ### sort( ascending )
-*Returns:* N/A 'undefined`
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |ascending|`bool`|If true, will sort from A-Z, otherwise Z-A|

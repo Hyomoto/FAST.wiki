@@ -30,7 +30,7 @@ event = new FrameEvent( FAST.STEP, 30, undefined, function() {
 Tells the event it should only be run once. Can be called when the event is created, as it will still return the event.
 ***
 > ### discard()
-*Returns:* N/A 'undefined`
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
@@ -38,7 +38,7 @@ Tells the event it should only be run once. Can be called when the event is crea
 Destroys the event.
 ***
 > ### toString()
-*Returns:* N/A 'undefined`
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||

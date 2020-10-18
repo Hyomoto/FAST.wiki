@@ -21,7 +21,7 @@ A wrapper for primitive arrays and an interface for building more complex ones.
 |---|---|---|---|---|---|---|---|---|---|---|
 [**toArray**](#toArray)|[**toString**](#toString-divider-)|[**is**](#is-_data_type-)|
 > ### sort()
-*Returns:* N/A 'undefined`
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
@@ -29,7 +29,7 @@ A wrapper for primitive arrays and an interface for building more complex ones.
 Used as a template interface for constructors that inherit Array
 ***
 > ### unique()
-*Returns:* N/A 'undefined`
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
@@ -86,13 +86,13 @@ Used to set an element in the array.
 Used to get an element from the array.
 ***
 > ### resize( size, default )
-*Returns:* N/A 'undefined`
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |size|`int`|The new size for the array|
 |default|`mixed`|optional: the value the array any new elements will be populated with. Default is `undefined`|
 
-no description provided
+No description.
 ***
 > ### toArray()
 *Returns:* N/A `undefined`
@@ -103,7 +103,7 @@ no description provided
 No description.
 ***
 > ### toString( divider )
-*Returns:* N/A 'undefined`
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |divider|`string`|optional: The divider between each element. Default: ", "|

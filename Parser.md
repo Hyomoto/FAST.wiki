@@ -38,7 +38,7 @@ Returns the length of the internal string
 Readies a string for parsing
 ***
 > ### clear()
-*Returns:* N/A 'undefined`
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
@@ -46,7 +46,7 @@ Readies a string for parsing
 Clears the parser of input
 ***
 > ### reset()
-*Returns:* N/A 'undefined`
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
@@ -78,7 +78,7 @@ Returns the next word in the string, or `undefined` if there is nothing left to 
 Returns the rest of the unparsed string, or `undefined` if nothing is left.
 ***
 > ### peek()
-*Returns:* N/A 'undefined`
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
@@ -86,7 +86,7 @@ Returns the rest of the unparsed string, or `undefined` if nothing is left.
 Returns the next word in the string without advancing the parser.
 ***
 > ### toArray()
-*Returns:* N/A 'undefined`
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
@@ -94,7 +94,7 @@ Returns the next word in the string without advancing the parser.
 Returns the internal string broken up into words as an array.
 ***
 > ### toString()
-*Returns:* N/A 'undefined`
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||

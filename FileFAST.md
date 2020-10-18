@@ -3,9 +3,9 @@
 >## FileFAST( filename, *read_only, _new )
 *Implements:* [File](https://github.com/Hyomoto/FASTv33/wiki/File)
 
-no description provided
+No description.
 ```GML
-// no example provided
+// no example
 ```
 ## Arguments
 |Name|Type|Purpose|

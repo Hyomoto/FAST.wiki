@@ -3,7 +3,7 @@
 >## ds_tree_dump( node, *level, *output )
 dumps the contents of a node
 ```GML
-// no example provided
+// no example
 ```
 ## Arguments
 |Name|Type|Purpose|

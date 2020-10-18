@@ -20,7 +20,7 @@ show_debug_message( _pair.a + _pair.b );
 |Jump To|[`top`](#)|[**equals**](#equals-a-b-)|[**is**](#is-_data_type-)|
 |---|---|---|---|
 > ### equals( a, b )
-*Returns:* N/A 'undefined`
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |a|`any`|The value to compare a to|

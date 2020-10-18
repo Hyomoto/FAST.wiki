@@ -21,7 +21,7 @@ while( walker.has_next() ) {
 |Jump To|[`top`](#)|[**start**](#start-at-)|[**has_next**](#has_next)|[**remaining**](#remaining)|[**next**](#next)|[**peek**](#peek)|[**copy**](#copy)|[**is**](#is-_data_type-)|
 |---|---|---|---|---|---|---|---|---|
 > ### start( at )
-*Returns:* N/A 'undefined`
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |at|`int`|optional: The index to start at. Default: 0|

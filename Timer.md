@@ -22,7 +22,7 @@ if ( _timer.elapsed() > 100000 ) {
 |Jump To|[`top`](#)|[**reset**](#reset)|[**elapsed**](#elapsed)|[**toString**](#toString)|[**is**](#is-_data_type-)|
 |---|---|---|---|---|---|
 > ### reset()
-*Returns:* N/A 'undefined`
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
@@ -38,7 +38,7 @@ Resets the elapsed time to the current moment.
 Returns the time elapsed between the start time and now, in microseconds.
 ***
 > ### toString()
-*Returns:* N/A 'undefined`
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||

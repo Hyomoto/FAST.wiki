@@ -5,7 +5,7 @@
 
 behaves as a mouse by default, but can be inherited or overriden to use other /		input sources.
 ```GML
-// no example provided
+// no example
 ```
 ## Arguments
 |Name|Type|Purpose|

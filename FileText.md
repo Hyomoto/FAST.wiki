@@ -5,7 +5,7 @@
 
 Used for creating, reading and saving text files. Files are written on a per-line basis, and calling read() will return the next line in the file.
 ```GML
-// no example provided
+// no example
 ```
 ## Arguments
 |Name|Type|Purpose|
@@ -18,7 +18,7 @@ Used for creating, reading and saving text files. Files are written on a per-lin
 |Jump To|[`top`](#)|[**save**](#save-append-)|
 |---|---|---|
 > ### save( append )
-*Returns:* N/A 'undefined`
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |append|`bool`|Whether to append or rewrite the file.|

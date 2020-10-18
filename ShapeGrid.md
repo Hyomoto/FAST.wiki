@@ -5,7 +5,7 @@
 
 Returns -1 if point is outside of Shape, otherwise returns the index of the grid point
 ```GML
-// no example provided
+// no example
 ```
 ## Arguments
 |Name|Type|Purpose|

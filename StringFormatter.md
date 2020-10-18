@@ -20,7 +20,7 @@ show_debug_message( _formatter.format( "  Hello	World!" ) );
 |Jump To|[`top`](#)|[**rules**](#rules-rules-)|[**format**](#format-input-)|
 |---|---|---|---|
 > ### rules( rules )
-*Returns:* N/A 'undefined`
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |rules|`string`|A comma-separated list of rules to use when formatting the string. The rules are defined as part of the rules library.|

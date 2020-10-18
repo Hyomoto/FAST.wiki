@@ -42,7 +42,7 @@ show_debug_message( _csv.red() );
 Reads the next value in the file, if it exists, otherwise returns `undefined`.
 ***
 > ### readln()
-*Returns:* N/A 'undefined`
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
@@ -50,7 +50,7 @@ Reads the next value in the file, if it exists, otherwise returns `undefined`.
 Advances the read position to the next line
 ***
 > ### write( values... )
-*Returns:* N/A 'undefined`
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |values...|`mixed`|The values to write to the file|
@@ -58,7 +58,7 @@ Advances the read position to the next line
 Writes `value` to the end of the file
 ***
 > ### writeln()
-*Returns:* N/A 'undefined`
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
@@ -74,7 +74,7 @@ Starts a new line in the file.
 Returns `true` if the end of the current line has been reached
 ***
 > ### save( append )
-*Returns:* N/A 'undefined`
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |append|`bool`|Whether to append or rewrite the file.|

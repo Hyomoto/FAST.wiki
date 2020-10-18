@@ -5,7 +5,7 @@
 
 DsTree is a traversable tree-like data structure
 ```GML
-// no example provided
+// no example
 ```
 ## Arguments
 |Name|Type|Purpose|

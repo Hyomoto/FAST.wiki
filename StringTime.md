@@ -21,7 +21,7 @@ show_debug_message( _time );
 |Jump To|[`top`](#)|[**set**](#set-seconds-)|
 |---|---|---|
 > ### set( seconds )
-*Returns:* N/A 'undefined`
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |seconds|`int`|The number of seconds to set the time to|

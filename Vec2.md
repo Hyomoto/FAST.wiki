@@ -18,7 +18,7 @@ var _vec2 = new Vec2( 32, 20 );
 |Jump To|[`top`](#)|[**set**](#set-x-y-)|[**add**](#add-Vec2-)|[**multiply**](#multiply-Vec2-)|[**divide**](#divide-Vec2-)|[**dot**](#dot-Vec2-)|[**toArray**](#toArray)|[**toString**](#toString)|[**is**](#is-_data_type-)|
 |---|---|---|---|---|---|---|---|---|---|
 > ### set( x, y )
-*Returns:* N/A 'undefined`
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |x|`real`|The x position to set this vector|
@@ -32,7 +32,7 @@ Used to set both the x and y coordinates in this vector with a single method.
 |---|---|---|
 |Vec2|`Vec2`|The vector to subtract from this one.|
 
-no description provided
+No description.
 ***
 > ### multiply( Vec2 )
 *Returns:* Vec2
@@ -40,7 +40,7 @@ no description provided
 |---|---|---|
 |Vec2|`Vec2`|The vector to multiply this one with.|
 
-no description provided
+No description.
 ***
 > ### divide( Vec2 )
 *Returns:* Vec2
@@ -48,7 +48,7 @@ no description provided
 |---|---|---|
 |Vec2|`Vec2`|The vector to divide this one by.|
 
-no description provided
+No description.
 ***
 > ### dot( Vec2 )
 *Returns:* real (`0.00`)
@@ -56,7 +56,7 @@ no description provided
 |---|---|---|
 |Vec2|`Vec2`|The vector to get the dot product with.|
 
-no description provided
+No description.
 ***
 > ### toArray()
 *Returns:* array (`[ x, y ]`)

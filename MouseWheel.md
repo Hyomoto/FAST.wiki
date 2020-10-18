@@ -3,9 +3,9 @@
 >## MouseWheel( constant )
 *Implements:* [GenericInput](https://github.com/Hyomoto/FASTv33/wiki/GenericInput)
 
-no description provided
+No description.
 ```GML
-// no example provided
+// no example
 ```
 ## Arguments
 |Name|Type|Purpose|

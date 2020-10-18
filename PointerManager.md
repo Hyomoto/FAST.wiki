@@ -3,7 +3,7 @@
 >## PointerManager()
 PointerManager
 ```GML
-// no example provided
+// no example
 ```
 ## Arguments
 |Name|Type|Purpose|

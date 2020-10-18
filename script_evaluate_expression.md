@@ -1,9 +1,9 @@
 |Jump To|[`Go Back`](Scripting-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## script_evaluate_expression( engine, local, ScriptExpression )
-no description provided
+No description.
 ```GML
-// no example provided
+// no example
 ```
 ## Arguments
 |Name|Type|Purpose|

@@ -3,7 +3,7 @@
 >## string_find_first( chars, string, start )
 returns: the position of the first found char or 0 if nothing was found
 ```GML
-// no example provided
+// no example
 ```
 ## Arguments
 |Name|Type|Purpose|

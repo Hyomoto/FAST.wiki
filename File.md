@@ -20,7 +20,7 @@ A generic file handling interface, should be inherited by new file types to ensu
 |---|---|---|---|---|---|---|---|---|---|---|
 [**save**](#save)|[**close**](#close)|[**discard**](#discard)|[**clear**](#clear)|[**is**](#is-_data_type-)|[**toArray**](#toArray)|[**toString**](#toString)|
 > ### reset()
-*Returns:* N/A 'undefined`
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
@@ -60,7 +60,7 @@ Advances the position in the file and returns the next piece of it, or `undefine
 Returns the data located in the file a the given index, or `undefined` if it doesn't exist.
 ***
 > ### poke( _index, _value )
-*Returns:* N/A 'undefined`
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |_index|`undef`|none provided|
@@ -101,7 +101,7 @@ Returns whether or not the end of the file has been reached.
 Returns `true` if file is writable, otherwise logs a file handling error. Inheritable by child structs to check if the file is wirtable.
 ***
 > ### close()
-*Returns:* N/A 'undefined`
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
@@ -109,7 +109,7 @@ Returns `true` if file is writable, otherwise logs a file handling error. Inheri
 Saves and cleans up the internal structures so the File can be garbage-collected safely.
 ***
 > ### discard()
-*Returns:* N/A 'undefined`
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
@@ -117,7 +117,7 @@ Saves and cleans up the internal structures so the File can be garbage-collected
 Cleans up the internal structures so the File can be garbage-collected safely.
 ***
 > ### clear()
-*Returns:* N/A 'undefined`
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||

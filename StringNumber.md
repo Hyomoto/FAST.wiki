@@ -5,7 +5,7 @@
 
 A wrapper for Numbers-as-strings.  Provides custom formatting options such as comma insertion and suffixes.
 ```GML
-// no example provided
+// no example
 ```
 ## Arguments
 |Name|Type|Purpose|

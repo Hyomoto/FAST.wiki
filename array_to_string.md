@@ -3,7 +3,7 @@
 >## array_to_string( array, divider )
 Returns the entries in the given array converted to a string, with `divider` separating them.
 ```GML
-// no example provided
+// no example
 ```
 ## Arguments
 |Name|Type|Purpose|

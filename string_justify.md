@@ -3,7 +3,7 @@
 >## string_justify( string, spaces, alignment, *character )
 string string_justify( string, spaces, alignment, *character )
 ```GML
-// no example provided
+// no example
 ```
 ## Arguments
 |Name|Type|Purpose|

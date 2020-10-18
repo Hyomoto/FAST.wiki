@@ -24,7 +24,7 @@ surface.draw( 0, 0 );
 |---|---|---|---|---|---|---|---|---|---|---|
 
 > ### create()
-*Returns:* N/A 'undefined`
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
@@ -32,7 +32,7 @@ surface.draw( 0, 0 );
 Recreates the internal surface
 ***
 > ### resize( _width, _height )
-*Returns:* N/A 'undefined`
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |_width|`undef`|none provided|
@@ -49,7 +49,7 @@ Resizes the internal surface, will trigger a recreation of the surface.
 Returns whether or not this surface needs to be updated.  This will return true if the internal surface has not been created, or has been freed, redraw is flagged, or `forced` is set to true.
 ***
 > ### draw( _x, _y )
-*Returns:* N/A 'undefined`
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |_x|`undef`|none provided|
@@ -58,7 +58,7 @@ Returns whether or not this surface needs to be updated.  This will return true 
 Draws the surface at the given coordinates
 ***
 > ### draw_part( left, top, right, bottom, _x, _y )
-*Returns:* N/A 'undefined`
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |left|`int`|The left side of the part to draw|
@@ -71,7 +71,7 @@ Draws the surface at the given coordinates
 Draws the defined part of the surface at the given coordinates
 ***
 > ### set()
-*Returns:* N/A 'undefined`
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
@@ -79,7 +79,7 @@ Draws the defined part of the surface at the given coordinates
 The same as calling `surface_set_target( surface )`
 ***
 > ### reset()
-*Returns:* N/A 'undefined`
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
@@ -87,7 +87,7 @@ The same as calling `surface_set_target( surface )`
 The same as calling `surface_set_target( surface )`
 ***
 > ### free()
-*Returns:* N/A 'undefined`
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||

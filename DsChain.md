@@ -5,7 +5,7 @@
 
 inheritable template, provides a standardized interface for dealing with linked /		data structures
 ```GML
-// no example provided
+// no example
 ```
 ## Arguments
 |Name|Type|Purpose|
@@ -24,7 +24,7 @@ inheritable template, provides a standardized interface for dealing with linked 
 A structure for holding and linking values as part of a DsChain.
 ***
 > ### clear()
-*Returns:* N/A 'undefined`
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
@@ -40,7 +40,7 @@ Clears the chain, removing all links.
 Returns `true` if the structure has no links.
 ***
 > ### size()
-*Returns:* N/A 'undefined`
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
@@ -48,7 +48,7 @@ Returns `true` if the structure has no links.
 Returns the number of links in the structure.
 ***
 > ### copy( the, the, the )
-*Returns:* N/A 'undefined`
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |the|`Struct`|structure that will be copied to, or `undefined` if a new one should be created|
@@ -66,7 +66,7 @@ Returns a copy of this DsChain, or copies to `target` if provided. / #returns st
 No description.
 ***
 > ### toString( divider )
-*Returns:* N/A 'undefined`
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |divider|`string`|optional: The divider between each element. Default: ", "|

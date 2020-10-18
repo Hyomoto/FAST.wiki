@@ -20,20 +20,20 @@ show_debug_message( queue.dequeue() );
 |Jump To|[`top`](#)|[**enqueue**](#enqueue-values...-)|[**enqueue_at_head**](#enqueue_at_head-values...-)|[**dequeue**](#dequeue-values...-)|[**head**](#head-values...-)|[**tail**](#tail-values...-)|[**copy**](#copy)|[**is**](#is-_data_type-)|
 |---|---|---|---|---|---|---|---|---|
 > ### enqueue( values... )
-*Returns:* N/A 'undefined`
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |values...|`mixed`|Enqueues the values at the tail of the queue|
 
-no description provided
+No description.
 ***
 > ### enqueue_at_head( values... )
-*Returns:* N/A 'undefined`
+*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |values...|`mixed`|Enqueues the values at the head of the queue|
 
-no description provided
+No description.
 ***
 > ### dequeue( values... )
 *Returns:* Mixed
@@ -41,7 +41,7 @@ no description provided
 |---|---|---|
 |values...|`mixed`|Removes the value at the front of the queue and returns it|
 
-no description provided
+No description.
 ***
 > ### head( values... )
 *Returns:* Mixed
@@ -49,7 +49,7 @@ no description provided
 |---|---|---|
 |values...|`mixed`|Returns the value at the head of the queue|
 
-no description provided
+No description.
 ***
 > ### tail( values... )
 *Returns:* Mixed
@@ -57,7 +57,7 @@ no description provided
 |---|---|---|
 |values...|`mixed`|Removes the value at the tail of the queue and returns it|
 
-no description provided
+No description.
 ***
 > ### copy()
 *Returns:* [DsQueue](https://github.com/Hyomoto/FASTv33/wiki/DsQueue)

@@ -3,9 +3,9 @@
 >## Shape()
 *Implements:* None
 
-no description provided
+No description.
 ```GML
-// no example provided
+// no example
 ```
 ## Arguments
 |Name|Type|Purpose|

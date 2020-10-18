@@ -3,9 +3,9 @@
 >## DsTree_Link( value )
 *Implements:* [DsTree_Value](https://github.com/Hyomoto/FASTv33/wiki/DsTree_Value)
 
-no description provided
+No description.
 ```GML
-// no example provided
+// no example
 ```
 ## Arguments
 |Name|Type|Purpose|
