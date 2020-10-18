@@ -17,7 +17,7 @@ show_debug_message( stack.pop() );
 |values...|`mixed`|The initial values to be pushed to the stack.|
 
 ## Methods
-|Jump To|[`top`](#)|[**push**](#push-values...-)|[**top**](#top-values...-)|[**pop**](#pop-values...-)|[**copy**](#copy)|[**is**](#is-_data_type-)|
+|Jump To|[`top`](#)|[**push**](#push-values...-)|[**top**](#top-values...-)|[**pop**](#pop-values...-)|[**copy**](#copy)|[**is**](#is-type-)|
 |---|---|---|---|---|---|---|
 > ### push( values... )
 *Returns:* N/A `undefined`
@@ -25,7 +25,7 @@ show_debug_message( stack.pop() );
 |---|---|---|
 |values...|`mixed`|The values to be pushed onto the stack.|
 
-No description.
+
 ***
 > ### top( values... )
 *Returns:* N/A `undefined`
@@ -33,7 +33,7 @@ No description.
 |---|---|---|
 |values...|`mixed`|Returns the value on top of the stack.|
 
-No description.
+
 ***
 > ### pop( values... )
 *Returns:* N/A `undefined`
@@ -41,7 +41,7 @@ No description.
 |---|---|---|
 |values...|`mixed`|Removes the value on top of the stack and returns it.|
 
-No description.
+
 ***
 > ### copy()
 *Returns:* [DsStack](https://github.com/Hyomoto/FASTv33/wiki/DsStack)
@@ -51,13 +51,13 @@ No description.
 
 Returns a copy of this DsStack.
 ***
-> ### is( _data_type )
-*Returns:* N/A `undefined`
+> ### is( type )
+*Returns:* boolean (`true` or `false`)
 |Name|Type|Purpose|
 |---|---|---|
-|_data_type|`undef`|none provided|
+|type|``|: "Constructor", desc : "The Constructor to compare this against.", name : "type" }|
 
-No description.
+Returns `true` if the provided type is DsStack.
 ***
 
 ## Variables

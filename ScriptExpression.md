@@ -22,7 +22,7 @@ No description.
 |_script|`undef`|none provided|
 |_statement|`undef`|none provided|
 
-No description.
+
 ***
 > ### get( _engine, _package )
 *Returns:* N/A `undefined`
@@ -31,7 +31,7 @@ No description.
 |_engine|`undef`|none provided|
 |_package|`undef`|none provided|
 
-No description.
+
 ***
 
 ## Variables

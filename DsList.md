@@ -15,14 +15,14 @@ No description.
 ## Methods
 |Jump To|[`top`](#)|[**add**](#add)|[**insert**](#insert-_value-_index-)|[**remove_value**](#remove_value-_value-)|[**remove_index**](#remove_index-_index-)|[**size**](#size)|[**empty**](#empty)|[**sort**](#sort-_ascending-)|[**swap**](#swap-_source_index-_target_index-)|[**find_value**](#find_value-_value-)|
 |---|---|---|---|---|---|---|---|---|---|---|
-[**find_index**](#find_index-_index-)|[**clear**](#clear)|[**toArray**](#toArray)|[**toString**](#toString)|[**is**](#is-_data_type-)|
+[**find_index**](#find_index-_index-)|[**clear**](#clear)|[**toArray**](#toArray)|[**toString**](#toString)|[**is**](#is-type-)|
 > ### add()
 *Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-No description.
+
 ***
 > ### insert( _value, _index )
 *Returns:* N/A `undefined`
@@ -31,7 +31,7 @@ No description.
 |_value|`undef`|none provided|
 |_index|`undef`|none provided|
 
-No description.
+
 ***
 > ### remove_value( _value )
 *Returns:* N/A `undefined`
@@ -39,7 +39,7 @@ No description.
 |---|---|---|
 |_value|`undef`|none provided|
 
-No description.
+
 ***
 > ### remove_index( _index )
 *Returns:* N/A `undefined`
@@ -47,7 +47,7 @@ No description.
 |---|---|---|
 |_index|`undef`|none provided|
 
-No description.
+
 ***
 > ### size()
 *Returns:* N/A `undefined`
@@ -55,7 +55,7 @@ No description.
 |---|---|---|
 |None|||
 
-No description.
+
 ***
 > ### empty()
 *Returns:* N/A `undefined`
@@ -63,7 +63,7 @@ No description.
 |---|---|---|
 |None|||
 
-No description.
+
 ***
 > ### sort( _ascending )
 *Returns:* N/A `undefined`
@@ -71,7 +71,7 @@ No description.
 |---|---|---|
 |_ascending|`undef`|none provided|
 
-No description.
+
 ***
 > ### swap( _source_index, _target_index )
 *Returns:* N/A `undefined`
@@ -80,7 +80,7 @@ No description.
 |_source_index|`undef`|none provided|
 |_target_index|`undef`|none provided|
 
-No description.
+
 ***
 > ### find_value( _value )
 *Returns:* N/A `undefined`
@@ -88,7 +88,7 @@ No description.
 |---|---|---|
 |_value|`undef`|none provided|
 
-No description.
+
 ***
 > ### find_index( _index )
 *Returns:* N/A `undefined`
@@ -96,7 +96,7 @@ No description.
 |---|---|---|
 |_index|`undef`|none provided|
 
-No description.
+
 ***
 > ### clear()
 *Returns:* N/A `undefined`
@@ -104,31 +104,31 @@ No description.
 |---|---|---|
 |None|||
 
-No description.
+
 ***
 > ### toArray()
-*Returns:* N/A `undefined`
+*Returns:* array (`[values...]`)
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-No description.
+Returns the structure as a array.
 ***
 > ### toString()
-*Returns:* N/A `undefined`
+*Returns:* string (`"string"`)
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-No description.
+Returns the structure as a string.
 ***
-> ### is( _data_type )
-*Returns:* N/A `undefined`
+> ### is( type )
+*Returns:* boolean (`true` or `false`)
 |Name|Type|Purpose|
 |---|---|---|
-|_data_type|`undef`|none provided|
+|type|``|: "Constructor", desc : "The Constructor to compare this against.", name : "type" }|
 
-No description.
+Returns `true` if the provided type is DsList.
 ***
 
 ## Variables

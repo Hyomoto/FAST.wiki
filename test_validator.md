@@ -1,7 +1,7 @@
 |Jump To|[`Go Back`]()|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## test_validator( string, subject, steps, do )
-No description.
+
 ```GML
 // no example
 ```

@@ -23,7 +23,7 @@ No description.
 |_index|`undef`|none provided|
 |_value|`undef`|none provided|
 
-No description.
+
 ***
 > ### sum()
 *Returns:* N/A `undefined`
@@ -31,7 +31,7 @@ No description.
 |---|---|---|
 |None|||
 
-No description.
+
 ***
 > ### lowest()
 *Returns:* N/A `undefined`
@@ -39,7 +39,7 @@ No description.
 |---|---|---|
 |None|||
 
-No description.
+
 ***
 > ### highest()
 *Returns:* N/A `undefined`
@@ -47,7 +47,7 @@ No description.
 |---|---|---|
 |None|||
 
-No description.
+
 ***
 > ### average()
 *Returns:* N/A `undefined`
@@ -55,7 +55,7 @@ No description.
 |---|---|---|
 |None|||
 
-No description.
+
 ***
 > ### sort( _ascending )
 *Returns:* N/A `undefined`
@@ -63,7 +63,7 @@ No description.
 |---|---|---|
 |_ascending|`undef`|none provided|
 
-No description.
+
 ***
 
 ## Variables

@@ -21,7 +21,7 @@ No description.
 |---|---|---|
 |None|||
 
-No description.
+
 ***
 > ### down()
 *Returns:* N/A `undefined`
@@ -29,7 +29,7 @@ No description.
 |---|---|---|
 |None|||
 
-No description.
+
 ***
 
 ## Variables

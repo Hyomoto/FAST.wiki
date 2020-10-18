@@ -22,7 +22,7 @@ A wrapper for Numbers-as-strings.  Provides custom formatting options such as co
 |---|---|---|
 |_string|`undef`|none provided|
 
-No description.
+
 ***
 
 ## Variables

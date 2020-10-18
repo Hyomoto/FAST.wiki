@@ -19,7 +19,7 @@ A wrapper for primitive arrays and an interface for building more complex ones.
 ## Methods
 |Jump To|[`top`](#)|[**sort**](#sort)|[**unique**](#unique)|[**concat**](#concat-target-)|[**difference**](#difference-target-)|[**union**](#union-target-)|[**contains**](#contains-value-)|[**set**](#set-index-value-)|[**get**](#get-index-)|[**resize**](#resize-size-default-)|
 |---|---|---|---|---|---|---|---|---|---|---|
-[**toArray**](#toArray)|[**toString**](#toString-divider-)|[**is**](#is-_data_type-)|
+[**toArray**](#toArray)|[**toString**](#toString-divider-)|[**is**](#is-type-)|
 > ### sort()
 *Returns:* N/A `undefined`
 |Name|Type|Purpose|
@@ -92,31 +92,31 @@ Used to get an element from the array.
 |size|`int`|The new size for the array|
 |default|`mixed`|optional: the value the array any new elements will be populated with. Default is `undefined`|
 
-No description.
+
 ***
 > ### toArray()
-*Returns:* N/A `undefined`
+*Returns:* array (`[values...]`)
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-No description.
+Returns the structure as a array.
 ***
 > ### toString( divider )
-*Returns:* N/A `undefined`
+*Returns:* string (`"string"`)
 |Name|Type|Purpose|
 |---|---|---|
 |divider|`string`|optional: The divider between each element. Default: ", "|
 
 Returns a comma-separated string(by default) of all values in the array.
 ***
-> ### is( _data_type )
-*Returns:* N/A `undefined`
+> ### is( type )
+*Returns:* boolean (`true` or `false`)
 |Name|Type|Purpose|
 |---|---|---|
-|_data_type|`undef`|none provided|
+|type|``|: "Constructor", desc : "The Constructor to compare this against.", name : "type" }|
 
-No description.
+Returns `true` if the provided type is Array.
 ***
 
 ## Variables

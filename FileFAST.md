@@ -25,7 +25,7 @@ No description.
 |_file|`undef`|none provided|
 |_line|`undef`|none provided|
 
-No description.
+
 ***
 > ### write( _value )
 *Returns:* N/A `undefined`
@@ -33,7 +33,7 @@ No description.
 |---|---|---|
 |_value|`undef`|none provided|
 
-No description.
+
 ***
 > ### read()
 *Returns:* N/A `undefined`
@@ -41,7 +41,7 @@ No description.
 |---|---|---|
 |None|||
 
-No description.
+
 ***
 > ### save()
 *Returns:* N/A `undefined`
@@ -49,15 +49,15 @@ No description.
 |---|---|---|
 |None|||
 
-No description.
+
 ***
 > ### toString()
-*Returns:* N/A `undefined`
+*Returns:* string (`"string"`)
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-No description.
+Returns the structure as a string.
 ***
 
 ## Variables

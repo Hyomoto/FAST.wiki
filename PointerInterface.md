@@ -25,7 +25,7 @@ No description.
 |_depth|`undef`|none provided|
 |_interface|`undef`|none provided|
 
-No description.
+
 ***
 > ### disable()
 *Returns:* N/A `undefined`
@@ -33,7 +33,7 @@ No description.
 |---|---|---|
 |None|||
 
-No description.
+
 ***
 > ### enable()
 *Returns:* N/A `undefined`
@@ -41,7 +41,7 @@ No description.
 |---|---|---|
 |None|||
 
-No description.
+
 ***
 > ### inside( _x, _y )
 *Returns:* N/A `undefined`
@@ -50,7 +50,7 @@ No description.
 |_x|`undef`|none provided|
 |_y|`undef`|none provided|
 
-No description.
+
 ***
 > ### enter()
 *Returns:* N/A `undefined`
@@ -58,7 +58,7 @@ No description.
 |---|---|---|
 |None|||
 
-No description.
+
 ***
 > ### leave()
 *Returns:* N/A `undefined`
@@ -66,7 +66,7 @@ No description.
 |---|---|---|
 |None|||
 
-No description.
+
 ***
 > ### seek( _id )
 *Returns:* N/A `undefined`
@@ -74,7 +74,7 @@ No description.
 |---|---|---|
 |_id|`undef`|none provided|
 
-No description.
+
 ***
 > ### set_enter( _id, _enter )
 *Returns:* N/A `undefined`
@@ -83,7 +83,7 @@ No description.
 |_id|`undef`|none provided|
 |_enter|`undef`|none provided|
 
-No description.
+
 ***
 > ### set_leave( _id, _leave )
 *Returns:* N/A `undefined`
@@ -92,7 +92,7 @@ No description.
 |_id|`undef`|none provided|
 |_leave|`undef`|none provided|
 
-No description.
+
 ***
 > ### set_step( _id, _step )
 *Returns:* N/A `undefined`
@@ -101,7 +101,7 @@ No description.
 |_id|`undef`|none provided|
 |_step|`undef`|none provided|
 
-No description.
+
 ***
 > ### set_depth( _id, _depth )
 *Returns:* N/A `undefined`
@@ -110,7 +110,7 @@ No description.
 |_id|`undef`|none provided|
 |_depth|`undef`|none provided|
 
-No description.
+
 ***
 > ### sort()
 *Returns:* N/A `undefined`
@@ -118,7 +118,7 @@ No description.
 |---|---|---|
 |None|||
 
-No description.
+
 ***
 > ### remove( _id )
 *Returns:* N/A `undefined`
@@ -126,7 +126,7 @@ No description.
 |---|---|---|
 |_id|`undef`|none provided|
 
-No description.
+
 ***
 > ### add( _id, _depth, _interface )
 *Returns:* N/A `undefined`
@@ -136,7 +136,7 @@ No description.
 |_depth|`undef`|none provided|
 |_interface|`undef`|none provided|
 
-No description.
+
 ***
 > ### set_dirty()
 *Returns:* N/A `undefined`
@@ -144,7 +144,7 @@ No description.
 |---|---|---|
 |None|||
 
-No description.
+
 ***
 > ### update( _x, _y )
 *Returns:* N/A `undefined`
@@ -153,15 +153,15 @@ No description.
 |_x|`undef`|none provided|
 |_y|`undef`|none provided|
 
-No description.
+
 ***
 > ### toString()
-*Returns:* N/A `undefined`
+*Returns:* string (`"string"`)
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-No description.
+Returns the structure as a string.
 ***
 
 ## Variables

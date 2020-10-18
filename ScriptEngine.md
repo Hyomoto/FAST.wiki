@@ -17,14 +17,14 @@ No description.
 ## Methods
 |Jump To|[`top`](#)|[**inherit**](#inherit)|[**execute_string**](#execute_string-_expression-)|[**execute**](#execute-_name-)|[**load_async**](#load_async-_filename-_reload-_period-_format-_sub-)|[**load**](#load-_filename-_reload-_format-_sub-)|[**log**](#log-_event-)|[**get_value**](#get_value-_key-)|[**set_value**](#set_value-_key-_value-)|[**get_queue**](#get_queue)|
 |---|---|---|---|---|---|---|---|---|---|---|
-[**set_queue**](#set_queue-_queue-)|[**proceed**](#proceed)|[**is_running**](#is_running)|[**is_waiting**](#is_waiting)|[**is**](#is-_data_type-)|[**toString**](#toString)|
+[**set_queue**](#set_queue-_queue-)|[**proceed**](#proceed)|[**is_running**](#is_running)|[**is_waiting**](#is_waiting)|[**is**](#is-type-)|[**toString**](#toString)|
 > ### inherit()
 *Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-No description.
+
 ***
 > ### execute_string( _expression )
 *Returns:* N/A `undefined`
@@ -32,7 +32,7 @@ No description.
 |---|---|---|
 |_expression|`undef`|none provided|
 
-No description.
+
 ***
 > ### execute( _name )
 *Returns:* N/A `undefined`
@@ -40,7 +40,7 @@ No description.
 |---|---|---|
 |_name|`undef`|none provided|
 
-No description.
+
 ***
 > ### load_async( _filename, _reload, _period, _format, _sub )
 *Returns:* N/A `undefined`
@@ -52,7 +52,7 @@ No description.
 |_format|`undef`|none provided|
 |_sub|`undef`|none provided|
 
-No description.
+
 ***
 > ### load( _filename, _reload, _format, _sub )
 *Returns:* N/A `undefined`
@@ -63,7 +63,7 @@ No description.
 |_format|`undef`|none provided|
 |_sub|`undef`|none provided|
 
-No description.
+
 ***
 > ### log( _event )
 *Returns:* N/A `undefined`
@@ -71,7 +71,7 @@ No description.
 |---|---|---|
 |_event|`undef`|none provided|
 
-No description.
+
 ***
 > ### get_value( _key )
 *Returns:* N/A `undefined`
@@ -79,7 +79,7 @@ No description.
 |---|---|---|
 |_key|`undef`|none provided|
 
-No description.
+
 ***
 > ### set_value( _key, _value )
 *Returns:* N/A `undefined`
@@ -88,7 +88,7 @@ No description.
 |_key|`undef`|none provided|
 |_value|`undef`|none provided|
 
-No description.
+
 ***
 > ### get_queue()
 *Returns:* N/A `undefined`
@@ -96,7 +96,7 @@ No description.
 |---|---|---|
 |None|||
 
-No description.
+
 ***
 > ### set_queue( _queue )
 *Returns:* N/A `undefined`
@@ -104,7 +104,7 @@ No description.
 |---|---|---|
 |_queue|`undef`|none provided|
 
-No description.
+
 ***
 > ### proceed()
 *Returns:* N/A `undefined`
@@ -112,7 +112,7 @@ No description.
 |---|---|---|
 |None|||
 
-No description.
+
 ***
 > ### is_running()
 *Returns:* N/A `undefined`
@@ -120,7 +120,7 @@ No description.
 |---|---|---|
 |None|||
 
-No description.
+
 ***
 > ### is_waiting()
 *Returns:* N/A `undefined`
@@ -128,23 +128,23 @@ No description.
 |---|---|---|
 |None|||
 
-No description.
+
 ***
-> ### is( _data_type )
-*Returns:* N/A `undefined`
+> ### is( type )
+*Returns:* boolean (`true` or `false`)
 |Name|Type|Purpose|
 |---|---|---|
-|_data_type|`undef`|none provided|
+|type|``|: "Constructor", desc : "The Constructor to compare this against.", name : "type" }|
 
-No description.
+Returns `true` if the provided type is ScriptEngine.
 ***
 > ### toString()
-*Returns:* N/A `undefined`
+*Returns:* string (`"string"`)
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-No description.
+Returns the structure as a string.
 ***
 
 ## Variables

@@ -15,14 +15,14 @@ DsTree is a traversable tree-like data structure
 ## Methods
 |Jump To|[`top`](#)|[**seek**](#seek-_path-)|[**lock**](#lock-_path-)|[**unlock**](#unlock-_path-)|[**destroy**](#destroy)|[**size**](#size-_links-)|[**get**](#get-_path-_undefined-)|[**set**](#set-_path-_value-_type-)|[**copy**](#copy-_target-)|[**remove**](#remove-_key-)|
 |---|---|---|---|---|---|---|---|---|---|---|
-[**is**](#is-_data_type-)|[**toString**](#toString)|
+[**is**](#is-type-)|[**toString**](#toString)|
 > ### seek( _path )
 *Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |_path|`undef`|none provided|
 
-No description.
+
 ***
 > ### lock( _path )
 *Returns:* N/A `undefined`
@@ -30,7 +30,7 @@ No description.
 |---|---|---|
 |_path|`undef`|none provided|
 
-No description.
+
 ***
 > ### unlock( _path )
 *Returns:* N/A `undefined`
@@ -38,7 +38,7 @@ No description.
 |---|---|---|
 |_path|`undef`|none provided|
 
-No description.
+
 ***
 > ### destroy()
 *Returns:* N/A `undefined`
@@ -46,7 +46,7 @@ No description.
 |---|---|---|
 |None|||
 
-No description.
+
 ***
 > ### size( _links )
 *Returns:* N/A `undefined`
@@ -54,7 +54,7 @@ No description.
 |---|---|---|
 |_links|`undef`|none provided|
 
-No description.
+
 ***
 > ### get( _path, _undefined )
 *Returns:* N/A `undefined`
@@ -63,7 +63,7 @@ No description.
 |_path|`undef`|none provided|
 |_undefined|`undef`|none provided|
 
-No description.
+
 ***
 > ### set( _path, _value, _type )
 *Returns:* N/A `undefined`
@@ -73,7 +73,7 @@ No description.
 |_value|`undef`|none provided|
 |_type|`undef`|none provided|
 
-No description.
+
 ***
 > ### copy( _target )
 *Returns:* N/A `undefined`
@@ -81,7 +81,7 @@ No description.
 |---|---|---|
 |_target|`undef`|none provided|
 
-No description.
+
 ***
 > ### remove( _key )
 *Returns:* N/A `undefined`
@@ -89,23 +89,23 @@ No description.
 |---|---|---|
 |_key|`undef`|none provided|
 
-No description.
+
 ***
-> ### is( _data_type )
-*Returns:* N/A `undefined`
+> ### is( type )
+*Returns:* boolean (`true` or `false`)
 |Name|Type|Purpose|
 |---|---|---|
-|_data_type|`undef`|none provided|
+|type|``|: "Constructor", desc : "The Constructor to compare this against.", name : "type" }|
 
-No description.
+Returns `true` if the provided type is DsTree.
 ***
 > ### toString()
-*Returns:* N/A `undefined`
+*Returns:* string (`"string"`)
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-No description.
+Returns the structure as a string.
 ***
 
 ## Variables

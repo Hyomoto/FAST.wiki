@@ -13,7 +13,7 @@ inheritable template, provides a standardized interface for dealing with linked 
 |None|||
 
 ## Methods
-|Jump To|[`top`](#)|[**ChainLink**](#ChainLink-value-)|[**clear**](#clear)|[**empty**](#empty)|[**size**](#size)|[**copy**](#copy-the-the-the-)|[**toArray**](#toArray)|[**toString**](#toString-divider-)|[**is**](#is-_data_type-)|
+|Jump To|[`top`](#)|[**ChainLink**](#ChainLink-value-)|[**clear**](#clear)|[**empty**](#empty)|[**size**](#size)|[**copy**](#copy-the-the-the-)|[**toArray**](#toArray)|[**toString**](#toString-divider-)|[**is**](#is-type-)|
 |---|---|---|---|---|---|---|---|---|---|
 > ### ChainLink( value )
 *Returns:* ChainLink
@@ -58,28 +58,28 @@ Returns the number of links in the structure.
 Returns a copy of this DsChain, or copies to `target` if provided. / #returns struct
 ***
 > ### toArray()
-*Returns:* N/A `undefined`
+*Returns:* array (`[values...]`)
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-No description.
+Returns the structure as a array.
 ***
 > ### toString( divider )
-*Returns:* N/A `undefined`
+*Returns:* string (`"string"`)
 |Name|Type|Purpose|
 |---|---|---|
 |divider|`string`|optional: The divider between each element. Default: ", "|
 
 Returns a comma-separated string(by default) of all values in the array.
 ***
-> ### is( _data_type )
-*Returns:* N/A `undefined`
+> ### is( type )
+*Returns:* boolean (`true` or `false`)
 |Name|Type|Purpose|
 |---|---|---|
-|_data_type|`undef`|none provided|
+|type|``|: "Constructor", desc : "The Constructor to compare this against.", name : "type" }|
 
-No description.
+Returns `true` if the provided type is DsChain.
 ***
 
 ## Variables

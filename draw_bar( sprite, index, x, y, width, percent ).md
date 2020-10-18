@@ -1,7 +1,7 @@
 |Jump To|[`Go Back`]()|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## draw_bar( sprite, index, x, y, width, percent )
-No description.
+
 ```GML
 // no example
 ```

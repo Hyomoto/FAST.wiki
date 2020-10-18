@@ -13,7 +13,7 @@ No description.
 |None|||
 
 ## Methods
-|Jump To|[`top`](#)|[**notify**](#notify-_message-)|[**is**](#is-_data_type-)|
+|Jump To|[`top`](#)|[**notify**](#notify-_message-)|[**is**](#is-type-)|
 |---|---|---|---|
 > ### notify( _message )
 *Returns:* N/A `undefined`
@@ -21,15 +21,15 @@ No description.
 |---|---|---|
 |_message|`undef`|none provided|
 
-No description.
+
 ***
-> ### is( _data_type )
-*Returns:* N/A `undefined`
+> ### is( type )
+*Returns:* boolean (`true` or `false`)
 |Name|Type|Purpose|
 |---|---|---|
-|_data_type|`undef`|none provided|
+|type|``|: "Constructor", desc : "The Constructor to compare this against.", name : "type" }|
 
-No description.
+Returns `true` if the provided type is PublisherChannel.
 ***
 
 ## Variables

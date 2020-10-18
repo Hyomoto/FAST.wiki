@@ -17,7 +17,7 @@ show_debug_message( queue.dequeue() );
 |values...|`mixed`|The initial values to be pushed to the queue|
 
 ## Methods
-|Jump To|[`top`](#)|[**enqueue**](#enqueue-values...-)|[**enqueue_at_head**](#enqueue_at_head-values...-)|[**dequeue**](#dequeue-values...-)|[**head**](#head-values...-)|[**tail**](#tail-values...-)|[**copy**](#copy)|[**is**](#is-_data_type-)|
+|Jump To|[`top`](#)|[**enqueue**](#enqueue-values...-)|[**enqueue_at_head**](#enqueue_at_head-values...-)|[**dequeue**](#dequeue-values...-)|[**head**](#head-values...-)|[**tail**](#tail-values...-)|[**copy**](#copy)|[**is**](#is-type-)|
 |---|---|---|---|---|---|---|---|---|
 > ### enqueue( values... )
 *Returns:* N/A `undefined`
@@ -25,7 +25,7 @@ show_debug_message( queue.dequeue() );
 |---|---|---|
 |values...|`mixed`|Enqueues the values at the tail of the queue|
 
-No description.
+
 ***
 > ### enqueue_at_head( values... )
 *Returns:* N/A `undefined`
@@ -33,7 +33,7 @@ No description.
 |---|---|---|
 |values...|`mixed`|Enqueues the values at the head of the queue|
 
-No description.
+
 ***
 > ### dequeue( values... )
 *Returns:* Mixed
@@ -41,7 +41,7 @@ No description.
 |---|---|---|
 |values...|`mixed`|Removes the value at the front of the queue and returns it|
 
-No description.
+
 ***
 > ### head( values... )
 *Returns:* Mixed
@@ -49,7 +49,7 @@ No description.
 |---|---|---|
 |values...|`mixed`|Returns the value at the head of the queue|
 
-No description.
+
 ***
 > ### tail( values... )
 *Returns:* Mixed
@@ -57,7 +57,7 @@ No description.
 |---|---|---|
 |values...|`mixed`|Removes the value at the tail of the queue and returns it|
 
-No description.
+
 ***
 > ### copy()
 *Returns:* [DsQueue](https://github.com/Hyomoto/FASTv33/wiki/DsQueue)
@@ -67,13 +67,13 @@ No description.
 
 Returns a copy of this DsQueue.
 ***
-> ### is( _data_type )
-*Returns:* N/A `undefined`
+> ### is( type )
+*Returns:* boolean (`true` or `false`)
 |Name|Type|Purpose|
 |---|---|---|
-|_data_type|`undef`|none provided|
+|type|``|: "Constructor", desc : "The Constructor to compare this against.", name : "type" }|
 
-No description.
+Returns `true` if the provided type is DsQueue.
 ***
 
 ## Variables

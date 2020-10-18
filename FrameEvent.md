@@ -19,7 +19,7 @@ event = new FrameEvent( FAST.STEP, 30, undefined, function() {
 |function|`func`|The function to call when the delay has passed|
 
 ## Methods
-|Jump To|[`top`](#)|[**once**](#once)|[**discard**](#discard)|[**toString**](#toString)|[**is**](#is-_data_type-)|
+|Jump To|[`top`](#)|[**once**](#once)|[**discard**](#discard)|[**toString**](#toString)|[**is**](#is-type-)|
 |---|---|---|---|---|---|
 > ### once()
 *Returns:* `self`
@@ -38,20 +38,20 @@ Tells the event it should only be run once. Can be called when the event is crea
 Destroys the event.
 ***
 > ### toString()
-*Returns:* N/A `undefined`
+*Returns:* string (`"string"`)
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
 Returns the event as a string, for debugging.
 ***
-> ### is( _data_type )
-*Returns:* N/A `undefined`
+> ### is( type )
+*Returns:* boolean (`true` or `false`)
 |Name|Type|Purpose|
 |---|---|---|
-|_data_type|`undef`|none provided|
+|type|``|: "Constructor", desc : "The Constructor to compare this against.", name : "type" }|
 
-No description.
+Returns `true` if the provided type is FrameEvent.
 ***
 
 ## Variables

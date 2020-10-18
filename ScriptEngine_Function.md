@@ -22,15 +22,15 @@ No description.
 |_engine|`undef`|none provided|
 |_package|`undef`|none provided|
 
-No description.
+
 ***
 > ### toString()
-*Returns:* N/A `undefined`
+*Returns:* string (`"string"`)
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-No description.
+Returns the structure as a string.
 ***
 
 ## Variables

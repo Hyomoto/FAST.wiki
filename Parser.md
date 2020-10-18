@@ -20,7 +20,7 @@ while( _parser.has_next() ) {
 ## Methods
 |Jump To|[`top`](#)|[**size**](#size)|[**parse**](#parse-string-)|[**clear**](#clear)|[**reset**](#reset)|[**has_next**](#has_next)|[**next**](#next)|[**next_line**](#next_line)|[**peek**](#peek)|[**toArray**](#toArray)|
 |---|---|---|---|---|---|---|---|---|---|---|
-[**toString**](#toString)|[**is**](#is-_data_type-)|
+[**toString**](#toString)|[**is**](#is-type-)|
 > ### size()
 *Returns:* int (`0..`)
 |Name|Type|Purpose|
@@ -86,7 +86,7 @@ Returns the rest of the unparsed string, or `undefined` if nothing is left.
 Returns the next word in the string without advancing the parser.
 ***
 > ### toArray()
-*Returns:* N/A `undefined`
+*Returns:* array (`[values...]`)
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
@@ -94,20 +94,20 @@ Returns the next word in the string without advancing the parser.
 Returns the internal string broken up into words as an array.
 ***
 > ### toString()
-*Returns:* N/A `undefined`
+*Returns:* string (`"string"`)
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
 Returns the internal string.
 ***
-> ### is( _data_type )
-*Returns:* N/A `undefined`
+> ### is( type )
+*Returns:* boolean (`true` or `false`)
 |Name|Type|Purpose|
 |---|---|---|
-|_data_type|`undef`|none provided|
+|type|``|: "Constructor", desc : "The Constructor to compare this against.", name : "type" }|
 
-No description.
+Returns `true` if the provided type is Parser.
 ***
 
 ## Variables

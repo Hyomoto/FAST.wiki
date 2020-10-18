@@ -21,7 +21,7 @@ inheritable template, provides a standardized way for dealing with /		structures
 |---|---|---|
 |None|||
 
-No description.
+
 ***
 
 ## Variables

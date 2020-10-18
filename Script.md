@@ -15,14 +15,14 @@ No description.
 ## Methods
 |Jump To|[`top`](#)|[**execute**](#execute-_engine-)|[**validate**](#validate-_engine-_quiet-)|[**toString**](#toString)|[**first**](#first)|[**has_next**](#has_next-_last-)|[**next**](#next-_last-)|[**find**](#find-_value-)|[**add**](#add-_value-)|[**clear**](#clear)|
 |---|---|---|---|---|---|---|---|---|---|---|
-[**is**](#is-_data_type-)|
+[**is**](#is-type-)|
 > ### execute( _engine )
 *Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |_engine|`undef`|none provided|
 
-No description.
+
 ***
 > ### validate( _engine, _quiet )
 *Returns:* N/A `undefined`
@@ -31,15 +31,15 @@ No description.
 |_engine|`undef`|none provided|
 |_quiet|`undef`|none provided|
 
-No description.
+
 ***
 > ### toString()
-*Returns:* N/A `undefined`
+*Returns:* string (`"string"`)
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-No description.
+Returns the structure as a string.
 ***
 > ### first()
 *Returns:* N/A `undefined`
@@ -47,7 +47,7 @@ No description.
 |---|---|---|
 |None|||
 
-No description.
+
 ***
 > ### has_next( _last )
 *Returns:* N/A `undefined`
@@ -55,7 +55,7 @@ No description.
 |---|---|---|
 |_last|`undef`|none provided|
 
-No description.
+
 ***
 > ### next( _last )
 *Returns:* N/A `undefined`
@@ -63,7 +63,7 @@ No description.
 |---|---|---|
 |_last|`undef`|none provided|
 
-No description.
+
 ***
 > ### find( _value )
 *Returns:* N/A `undefined`
@@ -71,7 +71,7 @@ No description.
 |---|---|---|
 |_value|`undef`|none provided|
 
-No description.
+
 ***
 > ### add( _value )
 *Returns:* N/A `undefined`
@@ -79,7 +79,7 @@ No description.
 |---|---|---|
 |_value|`undef`|none provided|
 
-No description.
+
 ***
 > ### clear()
 *Returns:* N/A `undefined`
@@ -87,15 +87,15 @@ No description.
 |---|---|---|
 |None|||
 
-No description.
+
 ***
-> ### is( _data_type )
-*Returns:* N/A `undefined`
+> ### is( type )
+*Returns:* boolean (`true` or `false`)
 |Name|Type|Purpose|
 |---|---|---|
-|_data_type|`undef`|none provided|
+|type|``|: "Constructor", desc : "The Constructor to compare this against.", name : "type" }|
 
-No description.
+Returns `true` if the provided type is Script.
 ***
 
 ## Variables

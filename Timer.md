@@ -19,7 +19,7 @@ if ( _timer.elapsed() > 100000 ) {
 |decimals|`int`|How many decimals each time unit should contain|
 
 ## Methods
-|Jump To|[`top`](#)|[**reset**](#reset)|[**elapsed**](#elapsed)|[**toString**](#toString)|[**is**](#is-_data_type-)|
+|Jump To|[`top`](#)|[**reset**](#reset)|[**elapsed**](#elapsed)|[**toString**](#toString)|[**is**](#is-type-)|
 |---|---|---|---|---|---|
 > ### reset()
 *Returns:* N/A `undefined`
@@ -38,20 +38,20 @@ Resets the elapsed time to the current moment.
 Returns the time elapsed between the start time and now, in microseconds.
 ***
 > ### toString()
-*Returns:* N/A `undefined`
+*Returns:* string (`"string"`)
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
 Returns the elapsed time as a formatted StringTime-formatted string.
 ***
-> ### is( _data_type )
-*Returns:* N/A `undefined`
+> ### is( type )
+*Returns:* boolean (`true` or `false`)
 |Name|Type|Purpose|
 |---|---|---|
-|_data_type|`undef`|none provided|
+|type|``|: "Constructor", desc : "The Constructor to compare this against.", name : "type" }|
 
-No description.
+Returns `true` if the provided type is Timer.
 ***
 
 ## Variables

@@ -24,7 +24,7 @@ No description.
 |_x|`undef`|none provided|
 |_y|`undef`|none provided|
 
-No description.
+
 ***
 > ### draw( _x, _y, _outline )
 *Returns:* N/A `undefined`
@@ -34,7 +34,7 @@ No description.
 |_y|`undef`|none provided|
 |_outline|`undef`|none provided|
 
-No description.
+
 ***
 
 ## Variables

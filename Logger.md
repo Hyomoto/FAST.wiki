@@ -18,15 +18,15 @@ debug.write( "Hello World!" );
 |Outputs...|`GenericOutput`|The outputs that this Logger will write to|
 
 ## Methods
-|Jump To|[`top`](#)|[**toString**](#toString)|[**write**](#write-_value-)|[**close**](#close-_value-)|[**clear**](#clear-_value-)|[**is**](#is-_data_type-)|
+|Jump To|[`top`](#)|[**toString**](#toString)|[**write**](#write-_value-)|[**close**](#close-_value-)|[**clear**](#clear-_value-)|[**is**](#is-type-)|
 |---|---|---|---|---|---|---|
 > ### toString()
-*Returns:* N/A `undefined`
+*Returns:* string (`"string"`)
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-No description.
+Returns the structure as a string.
 ***
 > ### write( _value )
 *Returns:* N/A `undefined`
@@ -34,7 +34,7 @@ No description.
 |---|---|---|
 |_value|`undef`|none provided|
 
-No description.
+
 ***
 > ### close( _value )
 *Returns:* N/A `undefined`
@@ -42,7 +42,7 @@ No description.
 |---|---|---|
 |_value|`undef`|none provided|
 
-No description.
+
 ***
 > ### clear( _value )
 *Returns:* N/A `undefined`
@@ -50,15 +50,15 @@ No description.
 |---|---|---|
 |_value|`undef`|none provided|
 
-No description.
+
 ***
-> ### is( _data_type )
-*Returns:* N/A `undefined`
+> ### is( type )
+*Returns:* boolean (`true` or `false`)
 |Name|Type|Purpose|
 |---|---|---|
-|_data_type|`undef`|none provided|
+|type|``|: "Constructor", desc : "The Constructor to compare this against.", name : "type" }|
 
-No description.
+Returns `true` if the provided type is Logger.
 ***
 
 ## Variables

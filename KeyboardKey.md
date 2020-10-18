@@ -21,7 +21,7 @@ No description.
 |---|---|---|
 |None|||
 
-No description.
+
 ***
 
 ## Variables

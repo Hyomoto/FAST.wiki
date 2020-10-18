@@ -22,7 +22,7 @@ No description.
 |_x|`undef`|none provided|
 |_y|`undef`|none provided|
 
-No description.
+
 ***
 
 ## Variables

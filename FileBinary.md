@@ -23,7 +23,7 @@ No description.
 |---|---|---|
 |_key|`undef`|none provided|
 
-No description.
+
 ***
 > ### type_by_value( _value )
 *Returns:* N/A `undefined`
@@ -31,7 +31,7 @@ No description.
 |---|---|---|
 |_value|`undef`|none provided|
 
-No description.
+
 ***
 > ### save()
 *Returns:* N/A `undefined`
@@ -39,7 +39,7 @@ No description.
 |---|---|---|
 |None|||
 
-No description.
+
 ***
 
 ## Variables

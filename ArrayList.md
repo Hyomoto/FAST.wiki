@@ -27,7 +27,7 @@ array.remove( 0 );
 |index|`int`|The index to insert the value at, must be <= the size of the array|
 |value|`mixed`|The value to insert into the array|
 
-No description.
+
 ***
 > ### remove( index )
 *Returns:* N/A `undefined`

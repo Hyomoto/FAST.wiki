@@ -1,7 +1,7 @@
 |Jump To|[`Go Back`](Render-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## RenderManager( *render_object )
-No description.
+
 ```GML
 // no example
 ```

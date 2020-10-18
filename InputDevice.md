@@ -13,7 +13,7 @@ No description.
 |inputs...|`undef`|none provided|
 
 ## Methods
-|Jump To|[`top`](#)|[**input**](#input-_name-)|[**add_input**](#add_input-_input-_index-)|[**is**](#is-_data_type-)|
+|Jump To|[`top`](#)|[**input**](#input-_name-)|[**add_input**](#add_input-_input-_index-)|[**is**](#is-type-)|
 |---|---|---|---|---|
 > ### input( _name )
 *Returns:* N/A `undefined`
@@ -21,7 +21,7 @@ No description.
 |---|---|---|
 |_name|`undef`|none provided|
 
-No description.
+
 ***
 > ### add_input( _input, _index )
 *Returns:* N/A `undefined`
@@ -30,15 +30,15 @@ No description.
 |_input|`undef`|none provided|
 |_index|`undef`|none provided|
 
-No description.
+
 ***
-> ### is( _data_type )
-*Returns:* N/A `undefined`
+> ### is( type )
+*Returns:* boolean (`true` or `false`)
 |Name|Type|Purpose|
 |---|---|---|
-|_data_type|`undef`|none provided|
+|type|``|: "Constructor", desc : "The Constructor to compare this against.", name : "type" }|
 
-No description.
+Returns `true` if the provided type is InputDevice.
 ***
 
 ## Variables

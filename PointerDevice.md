@@ -21,7 +21,7 @@ behaves as a mouse by default, but can be inherited or overriden to use other /	
 |---|---|---|
 |None|||
 
-No description.
+
 ***
 > ### get_y()
 *Returns:* N/A `undefined`
@@ -29,15 +29,15 @@ No description.
 |---|---|---|
 |None|||
 
-No description.
+
 ***
 > ### toString()
-*Returns:* N/A `undefined`
+*Returns:* string (`"string"`)
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-No description.
+Returns the structure as a string.
 ***
 
 ## Variables

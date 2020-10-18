@@ -22,7 +22,7 @@ Creates a publisher-subscriber.
 |_channel|`undef`|none provided|
 |_message|`undef`|none provided|
 
-No description.
+
 ***
 > ### channel_add( _channel )
 *Returns:* N/A `undefined`
@@ -30,7 +30,7 @@ No description.
 |---|---|---|
 |_channel|`undef`|none provided|
 
-No description.
+
 ***
 > ### channel_remove( _channel )
 *Returns:* N/A `undefined`
@@ -38,7 +38,7 @@ No description.
 |---|---|---|
 |_channel|`undef`|none provided|
 
-No description.
+
 ***
 > ### subscriber_add( _channel, _function )
 *Returns:* N/A `undefined`
@@ -47,7 +47,7 @@ No description.
 |_channel|`undef`|none provided|
 |_function|`undef`|none provided|
 
-No description.
+
 ***
 > ### subscriber_remove( _channel, _subscriber )
 *Returns:* N/A `undefined`
@@ -56,15 +56,15 @@ No description.
 |_channel|`undef`|none provided|
 |_subscriber|`undef`|none provided|
 
-No description.
+
 ***
 > ### toString()
-*Returns:* N/A `undefined`
+*Returns:* string (`"string"`)
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-No description.
+Returns the structure as a string.
 ***
 
 ## Variables

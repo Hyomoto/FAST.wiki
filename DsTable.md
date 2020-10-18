@@ -15,7 +15,7 @@ No description.
 ## Methods
 |Jump To|[`top`](#)|[**add**](#add-_key-_value-)|[**empty**](#empty)|[**size**](#size)|[**find_value_by_key**](#find_value_by_key-key-*undefined-)|[**find_key_by_value**](#find_key_by_value-_value-)|[**find_index_by_value**](#find_index_by_value-_value-)|[**find_value_by_index**](#find_value_by_index-_index-)|[**replace_by_key**](#replace_by_key-_key-_value-)|[**replace_by_index**](#replace_by_index-_index-_value-)|
 |---|---|---|---|---|---|---|---|---|---|---|
-[**first_key**](#first_key)|[**next_key**](#next_key-_key-)|[**remove_by_key**](#remove_by_key-_key-)|[**remove_by_index**](#remove_by_index-_index-)|[**destroy**](#destroy)|[**toArray**](#toArray)|[**toString**](#toString)|[**is**](#is-_data_type-)|
+[**first_key**](#first_key)|[**next_key**](#next_key-_key-)|[**remove_by_key**](#remove_by_key-_key-)|[**remove_by_index**](#remove_by_index-_index-)|[**destroy**](#destroy)|[**toArray**](#toArray)|[**toString**](#toString)|[**is**](#is-type-)|
 > ### add( _key, _value )
 *Returns:* N/A `undefined`
 |Name|Type|Purpose|
@@ -23,7 +23,7 @@ No description.
 |_key|`undef`|none provided|
 |_value|`undef`|none provided|
 
-No description.
+
 ***
 > ### empty()
 *Returns:* N/A `undefined`
@@ -31,7 +31,7 @@ No description.
 |---|---|---|
 |None|||
 
-No description.
+
 ***
 > ### size()
 *Returns:* N/A `undefined`
@@ -39,7 +39,7 @@ No description.
 |---|---|---|
 |None|||
 
-No description.
+
 ***
 > ### find_value_by_key( key, *undefined )
 *Returns:* N/A `undefined`
@@ -48,7 +48,7 @@ No description.
 |key|`undef`|none provided|
 |*undefined|`undef`|none provided|
 
-No description.
+
 ***
 > ### find_key_by_value( _value )
 *Returns:* N/A `undefined`
@@ -56,7 +56,7 @@ No description.
 |---|---|---|
 |_value|`undef`|none provided|
 
-No description.
+
 ***
 > ### find_index_by_value( _value )
 *Returns:* N/A `undefined`
@@ -64,7 +64,7 @@ No description.
 |---|---|---|
 |_value|`undef`|none provided|
 
-No description.
+
 ***
 > ### find_value_by_index( _index )
 *Returns:* N/A `undefined`
@@ -72,7 +72,7 @@ No description.
 |---|---|---|
 |_index|`undef`|none provided|
 
-No description.
+
 ***
 > ### replace_by_key( _key, _value )
 *Returns:* N/A `undefined`
@@ -81,7 +81,7 @@ No description.
 |_key|`undef`|none provided|
 |_value|`undef`|none provided|
 
-No description.
+
 ***
 > ### replace_by_index( _index, _value )
 *Returns:* N/A `undefined`
@@ -90,7 +90,7 @@ No description.
 |_index|`undef`|none provided|
 |_value|`undef`|none provided|
 
-No description.
+
 ***
 > ### first_key()
 *Returns:* N/A `undefined`
@@ -98,7 +98,7 @@ No description.
 |---|---|---|
 |None|||
 
-No description.
+
 ***
 > ### next_key( _key )
 *Returns:* N/A `undefined`
@@ -106,7 +106,7 @@ No description.
 |---|---|---|
 |_key|`undef`|none provided|
 
-No description.
+
 ***
 > ### remove_by_key( _key )
 *Returns:* N/A `undefined`
@@ -114,7 +114,7 @@ No description.
 |---|---|---|
 |_key|`undef`|none provided|
 
-No description.
+
 ***
 > ### remove_by_index( _index )
 *Returns:* N/A `undefined`
@@ -122,7 +122,7 @@ No description.
 |---|---|---|
 |_index|`undef`|none provided|
 
-No description.
+
 ***
 > ### destroy()
 *Returns:* N/A `undefined`
@@ -130,31 +130,31 @@ No description.
 |---|---|---|
 |None|||
 
-No description.
+
 ***
 > ### toArray()
-*Returns:* N/A `undefined`
+*Returns:* array (`[values...]`)
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-No description.
+Returns the structure as a array.
 ***
 > ### toString()
-*Returns:* N/A `undefined`
+*Returns:* string (`"string"`)
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-No description.
+Returns the structure as a string.
 ***
-> ### is( _data_type )
-*Returns:* N/A `undefined`
+> ### is( type )
+*Returns:* boolean (`true` or `false`)
 |Name|Type|Purpose|
 |---|---|---|
-|_data_type|`undef`|none provided|
+|type|``|: "Constructor", desc : "The Constructor to compare this against.", name : "type" }|
 
-No description.
+Returns `true` if the provided type is DsTable.
 ***
 
 ## Variables

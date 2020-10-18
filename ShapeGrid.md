@@ -27,7 +27,7 @@ Returns -1 if point is outside of Shape, otherwise returns the index of the grid
 |_x|`undef`|none provided|
 |_y|`undef`|none provided|
 
-No description.
+
 ***
 
 ## Variables

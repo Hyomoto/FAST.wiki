@@ -22,7 +22,7 @@ No description.
 |_constant|`undef`|none provided|
 |_gamepad|`undef`|none provided|
 
-No description.
+
 ***
 > ### inputAxis( _axish, _axisv, _gamepad )
 *Returns:* N/A `undefined`
@@ -32,7 +32,7 @@ No description.
 |_axisv|`undef`|none provided|
 |_gamepad|`undef`|none provided|
 
-No description.
+
 ***
 > ### set_deadzone( _amount )
 *Returns:* N/A `undefined`
@@ -40,7 +40,7 @@ No description.
 |---|---|---|
 |_amount|`undef`|none provided|
 
-No description.
+
 ***
 
 ## Variables

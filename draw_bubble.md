@@ -1,7 +1,7 @@
 |Jump To|[`Go Back`]()|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## draw_bubble( sprite, index, x, y, width )
-No description.
+
 ```GML
 // no example
 ```

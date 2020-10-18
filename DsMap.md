@@ -15,7 +15,7 @@ No description.
 ## Methods
 |Jump To|[`top`](#)|[**add**](#add-_key-_value-)|[**replace**](#replace-_key-_value-)|[**empty**](#empty)|[**size**](#size)|[**find**](#find-_key-)|[**first**](#first)|[**next**](#next-_key-)|[**remove**](#remove-_key-)|[**destroy**](#destroy)|
 |---|---|---|---|---|---|---|---|---|---|---|
-[**read**](#read-_string-)|[**copy**](#copy)|[**toArray**](#toArray)|[**toString**](#toString)|[**is**](#is-_data_type-)|
+[**read**](#read-_string-)|[**copy**](#copy)|[**toArray**](#toArray)|[**toString**](#toString)|[**is**](#is-type-)|
 > ### add( _key, _value )
 *Returns:* N/A `undefined`
 |Name|Type|Purpose|
@@ -23,7 +23,7 @@ No description.
 |_key|`undef`|none provided|
 |_value|`undef`|none provided|
 
-No description.
+
 ***
 > ### replace( _key, _value )
 *Returns:* N/A `undefined`
@@ -32,7 +32,7 @@ No description.
 |_key|`undef`|none provided|
 |_value|`undef`|none provided|
 
-No description.
+
 ***
 > ### empty()
 *Returns:* N/A `undefined`
@@ -40,7 +40,7 @@ No description.
 |---|---|---|
 |None|||
 
-No description.
+
 ***
 > ### size()
 *Returns:* N/A `undefined`
@@ -48,7 +48,7 @@ No description.
 |---|---|---|
 |None|||
 
-No description.
+
 ***
 > ### find( _key )
 *Returns:* N/A `undefined`
@@ -56,7 +56,7 @@ No description.
 |---|---|---|
 |_key|`undef`|none provided|
 
-No description.
+
 ***
 > ### first()
 *Returns:* N/A `undefined`
@@ -64,7 +64,7 @@ No description.
 |---|---|---|
 |None|||
 
-No description.
+
 ***
 > ### next( _key )
 *Returns:* N/A `undefined`
@@ -72,7 +72,7 @@ No description.
 |---|---|---|
 |_key|`undef`|none provided|
 
-No description.
+
 ***
 > ### remove( _key )
 *Returns:* N/A `undefined`
@@ -80,7 +80,7 @@ No description.
 |---|---|---|
 |_key|`undef`|none provided|
 
-No description.
+
 ***
 > ### destroy()
 *Returns:* N/A `undefined`
@@ -88,7 +88,7 @@ No description.
 |---|---|---|
 |None|||
 
-No description.
+
 ***
 > ### read( _string )
 *Returns:* N/A `undefined`
@@ -96,7 +96,7 @@ No description.
 |---|---|---|
 |_string|`undef`|none provided|
 
-No description.
+
 ***
 > ### copy()
 *Returns:* N/A `undefined`
@@ -104,31 +104,31 @@ No description.
 |---|---|---|
 |None|||
 
-No description.
+
 ***
 > ### toArray()
-*Returns:* N/A `undefined`
+*Returns:* array (`[values...]`)
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-No description.
+Returns the structure as a array.
 ***
 > ### toString()
-*Returns:* N/A `undefined`
+*Returns:* string (`"string"`)
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-No description.
+Returns the structure as a string.
 ***
-> ### is( _data_type )
-*Returns:* N/A `undefined`
+> ### is( type )
+*Returns:* boolean (`true` or `false`)
 |Name|Type|Purpose|
 |---|---|---|
-|_data_type|`undef`|none provided|
+|type|``|: "Constructor", desc : "The Constructor to compare this against.", name : "type" }|
 
-No description.
+Returns `true` if the provided type is DsMap.
 ***
 
 ## Variables

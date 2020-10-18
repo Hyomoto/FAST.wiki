@@ -13,7 +13,7 @@ No description.
 |value|`undef`|none provided|
 
 ## Methods
-|Jump To|[`top`](#)|[**destroy**](#destroy)|[**copy**](#copy-_target-)|[**lock**](#lock)|[**unlock**](#unlock)|[**is**](#is-_data_type-)|[**toString**](#toString)|
+|Jump To|[`top`](#)|[**destroy**](#destroy)|[**copy**](#copy-_target-)|[**lock**](#lock)|[**unlock**](#unlock)|[**is**](#is-type-)|[**toString**](#toString)|
 |---|---|---|---|---|---|---|---|
 > ### destroy()
 *Returns:* N/A `undefined`
@@ -21,7 +21,7 @@ No description.
 |---|---|---|
 |None|||
 
-No description.
+
 ***
 > ### copy( _target )
 *Returns:* N/A `undefined`
@@ -29,7 +29,7 @@ No description.
 |---|---|---|
 |_target|`undef`|none provided|
 
-No description.
+
 ***
 > ### lock()
 *Returns:* N/A `undefined`
@@ -37,7 +37,7 @@ No description.
 |---|---|---|
 |None|||
 
-No description.
+
 ***
 > ### unlock()
 *Returns:* N/A `undefined`
@@ -45,23 +45,23 @@ No description.
 |---|---|---|
 |None|||
 
-No description.
+
 ***
-> ### is( _data_type )
-*Returns:* N/A `undefined`
+> ### is( type )
+*Returns:* boolean (`true` or `false`)
 |Name|Type|Purpose|
 |---|---|---|
-|_data_type|`undef`|none provided|
+|type|``|: "Constructor", desc : "The Constructor to compare this against.", name : "type" }|
 
-No description.
+Returns `true` if the provided type is DsTree_Value.
 ***
 > ### toString()
-*Returns:* N/A `undefined`
+*Returns:* string (`"string"`)
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-No description.
+Returns the structure as a string.
 ***
 
 ## Variables

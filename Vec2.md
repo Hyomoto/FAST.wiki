@@ -15,7 +15,7 @@ var _vec2 = new Vec2( 32, 20 );
 |y|`real`|The y position in this vector|
 
 ## Methods
-|Jump To|[`top`](#)|[**set**](#set-x-y-)|[**add**](#add-Vec2-)|[**multiply**](#multiply-Vec2-)|[**divide**](#divide-Vec2-)|[**dot**](#dot-Vec2-)|[**toArray**](#toArray)|[**toString**](#toString)|[**is**](#is-_data_type-)|
+|Jump To|[`top`](#)|[**set**](#set-x-y-)|[**add**](#add-Vec2-)|[**multiply**](#multiply-Vec2-)|[**divide**](#divide-Vec2-)|[**dot**](#dot-Vec2-)|[**toArray**](#toArray)|[**toString**](#toString)|[**is**](#is-type-)|
 |---|---|---|---|---|---|---|---|---|---|
 > ### set( x, y )
 *Returns:* N/A `undefined`
@@ -32,7 +32,7 @@ Used to set both the x and y coordinates in this vector with a single method.
 |---|---|---|
 |Vec2|`Vec2`|The vector to subtract from this one.|
 
-No description.
+
 ***
 > ### multiply( Vec2 )
 *Returns:* Vec2
@@ -40,7 +40,7 @@ No description.
 |---|---|---|
 |Vec2|`Vec2`|The vector to multiply this one with.|
 
-No description.
+
 ***
 > ### divide( Vec2 )
 *Returns:* Vec2
@@ -48,7 +48,7 @@ No description.
 |---|---|---|
 |Vec2|`Vec2`|The vector to divide this one by.|
 
-No description.
+
 ***
 > ### dot( Vec2 )
 *Returns:* real (`0.00`)
@@ -56,7 +56,7 @@ No description.
 |---|---|---|
 |Vec2|`Vec2`|The vector to get the dot product with.|
 
-No description.
+
 ***
 > ### toArray()
 *Returns:* array (`[ x, y ]`)
@@ -74,13 +74,13 @@ Returns this vector as an array.
 
 Returns this vector as a comma-separated string value pair.
 ***
-> ### is( _data_type )
-*Returns:* N/A `undefined`
+> ### is( type )
+*Returns:* boolean (`true` or `false`)
 |Name|Type|Purpose|
 |---|---|---|
-|_data_type|`undef`|none provided|
+|type|``|: "Constructor", desc : "The Constructor to compare this against.", name : "type" }|
 
-No description.
+Returns `true` if the provided type is Vec2.
 ***
 
 ## Variables

@@ -18,7 +18,7 @@ A generic file handling interface, should be inherited by new file types to ensu
 ## Methods
 |Jump To|[`top`](#)|[**reset**](#reset)|[**size**](#size)|[**exists**](#exists)|[**read**](#read)|[**peek**](#peek-_index-)|[**poke**](#poke-_index-_value-)|[**write**](#write-_value-)|[**remaining**](#remaining)|[**eof**](#eof)|
 |---|---|---|---|---|---|---|---|---|---|---|
-[**save**](#save)|[**close**](#close)|[**discard**](#discard)|[**clear**](#clear)|[**is**](#is-_data_type-)|[**toArray**](#toArray)|[**toString**](#toString)|
+[**save**](#save)|[**close**](#close)|[**discard**](#discard)|[**clear**](#clear)|[**is**](#is-type-)|[**toArray**](#toArray)|[**toString**](#toString)|
 > ### reset()
 *Returns:* N/A `undefined`
 |Name|Type|Purpose|
@@ -124,29 +124,29 @@ Cleans up the internal structures so the File can be garbage-collected safely.
 
 Clears the file, thus making it "empty".
 ***
-> ### is( _data_type )
-*Returns:* N/A `undefined`
+> ### is( type )
+*Returns:* boolean (`true` or `false`)
 |Name|Type|Purpose|
 |---|---|---|
-|_data_type|`undef`|none provided|
+|type|``|: "Constructor", desc : "The Constructor to compare this against.", name : "type" }|
 
-No description.
+Returns `true` if the provided type is File.
 ***
 > ### toArray()
-*Returns:* N/A `undefined`
+*Returns:* array (`[values...]`)
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-No description.
+Returns the structure as a array.
 ***
 > ### toString()
-*Returns:* N/A `undefined`
+*Returns:* string (`"string"`)
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-No description.
+Returns the structure as a string.
 ***
 
 ## Variables

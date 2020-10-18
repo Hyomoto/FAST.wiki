@@ -21,7 +21,7 @@ No description.
 |---|---|---|
 |None|||
 
-No description.
+
 ***
 > ### copy( _target )
 *Returns:* N/A `undefined`
@@ -29,7 +29,7 @@ No description.
 |---|---|---|
 |_target|`undef`|none provided|
 
-No description.
+
 ***
 
 ## Variables

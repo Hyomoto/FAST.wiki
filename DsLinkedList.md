@@ -13,7 +13,7 @@ A garbage-collected, linear-traversable linked-list.
 |values...|`undef`|none provided|
 
 ## Methods
-|Jump To|[`top`](#)|[**add**](#add-value-)|[**remove**](#remove-link-)|[**first**](#first)|[**has_next**](#has_next-link-)|[**next**](#next-link-)|[**find**](#find-value-)|[**copy**](#copy)|[**is**](#is-_data_type-)|
+|Jump To|[`top`](#)|[**add**](#add-value-)|[**remove**](#remove-link-)|[**first**](#first)|[**has_next**](#has_next-link-)|[**next**](#next-link-)|[**find**](#find-value-)|[**copy**](#copy)|[**is**](#is-type-)|
 |---|---|---|---|---|---|---|---|---|---|
 > ### add( value )
 *Returns:* ChainLink
@@ -71,13 +71,13 @@ Searches the list for the given value and returns the link holding it, or `undef
 
 Returns a copy of this DsLinkedList.
 ***
-> ### is( _data_type )
-*Returns:* N/A `undefined`
+> ### is( type )
+*Returns:* boolean (`true` or `false`)
 |Name|Type|Purpose|
 |---|---|---|
-|_data_type|`undef`|none provided|
+|type|``|: "Constructor", desc : "The Constructor to compare this against.", name : "type" }|
 
-No description.
+Returns `true` if the provided type is DsLinkedList.
 ***
 
 ## Variables

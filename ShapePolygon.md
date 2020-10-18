@@ -22,7 +22,7 @@ No description.
 |---|---|---|
 |_int|`undef`|none provided|
 
-No description.
+
 ***
 > ### inside( x0, y0 )
 *Returns:* N/A `undefined`
@@ -31,7 +31,7 @@ No description.
 |x0|`undef`|none provided|
 |y0|`undef`|none provided|
 
-No description.
+
 ***
 > ### draw( _x, _y, _outline )
 *Returns:* N/A `undefined`
@@ -41,7 +41,7 @@ No description.
 |_y|`undef`|none provided|
 |_outline|`undef`|none provided|
 
-No description.
+
 ***
 
 ## Variables

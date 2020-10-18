@@ -21,15 +21,15 @@ No description.
 |---|---|---|
 |_script|`undef`|none provided|
 
-No description.
+
 ***
 > ### toString()
-*Returns:* N/A `undefined`
+*Returns:* string (`"string"`)
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-No description.
+Returns the structure as a string.
 ***
 > ### execute( _engine, _package )
 *Returns:* N/A `undefined`
@@ -38,7 +38,7 @@ No description.
 |_engine|`undef`|none provided|
 |_package|`undef`|none provided|
 
-No description.
+
 ***
 
 ## Variables
