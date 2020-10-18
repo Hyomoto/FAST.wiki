@@ -1,4 +1,5 @@
 # Revision h
+Check the [Releases](https://github.com/Hyomoto/FASTv33/releases) section for downloads.
 ## RC4
 ### Changes
 #### Core
