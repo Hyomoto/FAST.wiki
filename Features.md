@@ -14,9 +14,6 @@ A common problem with GMS is how to consolidate inputs from different sources, i
 ## Pointer
 Pointer is still under development. It's purpose is to do for pointer interfaces what Input Handling does from controller interfaces: make them easy to write, and powerful to work with.
 
-## [Publisher](https://github.com/Hyomoto/FASTv33/wiki/Publisher-Index)
-Publisher is a simple pub-sub interface. Simply create yourself a publisher, and have instances listen to it.  When a message is passed, it will be pushed to all of the listeners.  It also offers a larger channel messaging framework if you choose to use it.
-
 ## [Render](https://github.com/Hyomoto/FASTv33/wiki/Render-Index)
 Resolution scaling is one of the most annoying things to get right in GMS. Supporting multiple resolutions, especially with pixel perfect games, can be tedious and annoying. FAST Render provides a simple interface to work with and tries to provide just the right results for the user without requiring complex management or setup. The render itself is also easily extensible, allowing you to inject your own features into FAST's render pipeline if needed.  Lastly, render piggyback's off of GMS's built-in views making it extremely easy to set up and modify.
 
