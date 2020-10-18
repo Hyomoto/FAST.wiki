@@ -19,15 +19,31 @@ event = new FrameEvent( FAST.STEP, 30, undefined, function() {
 |function|`func`|The function to call when the delay has passed|
 
 ## Methods
-|Jump To|[`top`](#)|[**once**](#once)|[**discard**](#discard)|[**toString**](#toString)|[**is**](#is-type-)|
-|---|---|---|---|---|---|
+|Jump To|[`top`](#)|[**update**](#update)|[**now**](#now)|[**once**](#once)|[**discard**](#discard)|[**toString**](#toString)|[**is**](#is-type-)|
+|---|---|---|---|---|---|---|---|
+> ### update()
+*Returns:* N/A `undefined`
+|Name|Type|Purpose|
+|---|---|---|
+|None|||
+
+Called to update the event during the event it was assigned to.
+***
+> ### now()
+*Returns:* N/A `undefined`
+|Name|Type|Purpose|
+|---|---|---|
+|None|||
+
+Executes the event, can be used to force the event to happen now. Can be called when the event is created, as it will return the event.
+***
 > ### once()
 *Returns:* `self`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-Tells the event it should only be run once. Can be called when the event is created, as it will still return the event.
+Tells the event it should only be run once. Can be called when the event is created, as it will return the event.
 ***
 > ### discard()
 *Returns:* N/A `undefined`
@@ -57,8 +73,8 @@ Returns `true` if the provided type is FrameEvent.
 ## Variables
 |Jump To|[`top`](#)|
 |---|---|
-* tick - how many frames this event has been alive
-* tock - what tick this event should fire on
+* tick - how many frames have passed since event creation/restart.
+* tock - What tick this event should fire on
 * repeats - if `true`, will loop after the event fires. otherwise it is discarded.
 * func - the function this event calls
 * params - the parameters that are passed to the function

@@ -3,14 +3,14 @@
 >## MouseButton( constant )
 *Implements:* [GenericInput](https://github.com/Hyomoto/FASTv33/wiki/GenericInput)
 
-No description.
+Converts mouse inputs into a format used by [InputDevice](https://github.com/Hyomoto/FASTv33/wiki/InputDevice).
 ```GML
 // no example
 ```
 ## Arguments
 |Name|Type|Purpose|
 |---|---|---|
-|constant|`undef`|none provided|
+|constant|`int`|One of the `mb_` constants to check for.|
 
 ## Methods
 |Jump To|[`top`](#)|[**down**](#down)|
@@ -27,5 +27,4 @@ No description.
 ## Variables
 |Jump To|[`top`](#)|
 |---|---|
-
-No variables defined.
+* constant - The mouse button to check for inputs.

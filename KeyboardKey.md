@@ -3,14 +3,14 @@
 >## KeyboardKey( constant )
 *Implements:* [GenericInput](https://github.com/Hyomoto/FASTv33/wiki/GenericInput)
 
-No description.
+Converts keyboard inputs into a format used by [InputDevice](https://github.com/Hyomoto/FASTv33/wiki/InputDevice). KeyboardKey will also interpret the -=[]\;',./ characters if provided.
 ```GML
 // no example
 ```
 ## Arguments
 |Name|Type|Purpose|
 |---|---|---|
-|constant|`undef`|none provided|
+|constant|`int/string`|Either a `vk_` constant or a string of the key to be pressed.|
 
 ## Methods
 |Jump To|[`top`](#)|[**down**](#down)|
@@ -27,5 +27,4 @@ No description.
 ## Variables
 |Jump To|[`top`](#)|
 |---|---|
-
-No variables defined.
+* constant - The mouse button to check for inputs.

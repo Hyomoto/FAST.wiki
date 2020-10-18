@@ -3,7 +3,7 @@
 >## GamepadPlaystation()
 *Implements:* [Gamepad](https://github.com/Hyomoto/FASTv33/wiki/Gamepad)
 
-provides a Gamepad interface that reflects the playstation controller layout
+provides a Gamepad interface that reflects the playstation controller layout.
 ```GML
 // no example
 ```

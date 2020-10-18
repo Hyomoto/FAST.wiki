@@ -42,6 +42,7 @@
 * [Parser()](https://github.com/Hyomoto/FASTv33/wiki/Parser)
 * [StringFormatter( format_rules, _functions )](https://github.com/Hyomoto/FASTv33/wiki/StringFormatter)
 ### Events
+* [DeltaEvent( FAST.event, delay, parameters, function )](https://github.com/Hyomoto/FASTv33/wiki/DeltaEvent)
 * [FrameEvent( FAST.event, delay, parameters, function )](https://github.com/Hyomoto/FASTv33/wiki/FrameEvent)
 ### Strings
 * [String( string )](https://github.com/Hyomoto/FASTv33/wiki/String)

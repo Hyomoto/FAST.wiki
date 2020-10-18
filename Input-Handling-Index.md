@@ -2,14 +2,18 @@
 |---|---|
 
 
+### Mouse
+* [MouseButton( constant )](https://github.com/Hyomoto/FASTv33/wiki/MouseButton)
+* [MouseWheelDown()](https://github.com/Hyomoto/FASTv33/wiki/MouseWheelDown)
+* [MouseWheelUp()](https://github.com/Hyomoto/FASTv33/wiki/MouseWheelUp)
+### Keyboard
+* [KeyboardKey( constant )](https://github.com/Hyomoto/FASTv33/wiki/KeyboardKey)
 ### Default
-* [ComboInput( GenericInput... )](https://github.com/Hyomoto/FASTv33/wiki/ComboInput)
 * [Gamepad()](https://github.com/Hyomoto/FASTv33/wiki/Gamepad)
 * [GamepadManager()](https://github.com/Hyomoto/FASTv33/wiki/GamepadManager)
 * [GamepadPlaystation()](https://github.com/Hyomoto/FASTv33/wiki/GamepadPlaystation)
 * [GamepadXbox()](https://github.com/Hyomoto/FASTv33/wiki/GamepadXbox)
-* [GenericInput( constant )](https://github.com/Hyomoto/FASTv33/wiki/GenericInput)
+* [GenericInput()](https://github.com/Hyomoto/FASTv33/wiki/GenericInput)
+* [InputCombo( GenericInput... )](https://github.com/Hyomoto/FASTv33/wiki/InputCombo)
 * [InputDevice( inputs... )](https://github.com/Hyomoto/FASTv33/wiki/InputDevice)
-* [KeyboardKey( constant )](https://github.com/Hyomoto/FASTv33/wiki/KeyboardKey)
-* [MouseButton( constant )](https://github.com/Hyomoto/FASTv33/wiki/MouseButton)
-* [MouseWheel( constant )](https://github.com/Hyomoto/FASTv33/wiki/MouseWheel)
+* [InputManager()](https://github.com/Hyomoto/FASTv33/wiki/InputManager)
