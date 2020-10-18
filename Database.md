@@ -10,8 +10,6 @@ Dependencies: [Core](https://github.com/Hyomoto/FASTv33/wiki/Core)
 * [Syntax Overview](#syntax-overview)
 * [Writing a Database](#writing-a-database)
 * [Module Components](#structures)
-## Macros
-None.
 ## Getting Started
 Databases are built on trees that have branches and leaves.  Since a database is just a DsTree, it is worthwhile to look over that data structure for all the details on how they can be used.  A brief overview as it relates to databases is provided here.
 ### Loading a database
@@ -104,3 +102,5 @@ bar = @bar
 It is possible to add constants together while the database is being loaded, however this is limited explicitly to numbers and will throw an error if used in another context.
 ## Writing a Database
 
+## Macros
+None.
