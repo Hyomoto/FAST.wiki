@@ -31,6 +31,11 @@ global.controller.shoot.bind( global.gamepad.a, new KeyboardKey( vk_space ) );
 ```
 In this case we bind the A button on our gamepad and the spacebar to our shoot control. Gamepads are automatically managed, connections and disconnections are handled without further input from the user. However, if you are expecting a gamepad to be used and want to access the unique characteristics of the gamepad inputs, you can do so directly. Buttons support `pressed()`, `held()`, `released()` and `magnitude()`, whereas an axis (ie: joysticks) support `degree()`, `magnitude()`, `horizontal()`, `vertical()`, `left()`, `right()`, `up()`, and `down()`.
 
+Lastly, if you would like to bind a joystick direction as a generic input, you can do so using InputMethod:
+```GML
+global.controller.left.bind( new InputMethod( global.gamepad.lstick.left ) );
+```
+
 ## Macros
 |Name|Type|Value|Description|
 |---|---|---|---|
