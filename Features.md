@@ -3,7 +3,7 @@
 </p>
 
 ## [Core](https://github.com/Hyomoto/FASTv33/wiki/Core-Index)
-The Core module is the framework on which FAST's modules are built, and it must be installed to use them. Unlike the other modules it contains general, all-purpose functions to fill in notable omissions in GML.  It's major pieces are a function library, a text parser and string formatter, a slew of wrappers for native data structures, garbage-collected data structure replacements, a simple event framework, and file and logging routines.
+The Core module is the framework on which FAST's modules are built, and it must be installed to use them. Unlike the other modules it contains general, all-purpose functions to fill in notable omissions in GML.  It's major pieces are a function library, a text parser and string formatter, a slew of wrappers for native data structures, garbage-collected data structure replacements, a simple event framework, a publisher-subscriber framework, and file and logging routines.
 
 ## [Database](https://github.com/Hyomoto/FASTv33/wiki/Database-Index)
 While FAST Core contains useful file handling routines for common datatypes, Database utilizes the DsTree structure and a JSON-like language for writing external databases.  This module is designed for large data sets, such as RPGs or strategy games, where tweaking values and managing external files can be cumbersome, but is also perfect for handling localization files. Databases can be easily re-loaded during runtime, allowing you to make persistent changes and test them without recompiling. Lastly, if you want to offer modding in your game, databases are a great starting place: expose the parts of your game you want to allow editing as database files and their plain-text interface means anyone can modify and redistribute them easily.
@@ -13,9 +13,6 @@ A common problem with GMS is how to consolidate inputs from different sources, i
 
 ## Pointer
 Pointer is still under development. It's purpose is to do for pointer interfaces what Input Handling does from controller interfaces: make them easy to write, and powerful to work with.
-
-## [Publisher](https://github.com/Hyomoto/FASTv33/wiki/Publisher-Index)
-Publisher is a simple pub-sub interface. Simply create yourself a publisher, and have instances listen to it.  When a message is passed, it will be pushed to all of the listeners.  It also offers a larger channel messaging framework if you choose to use it.
 
 ## [Render](https://github.com/Hyomoto/FASTv33/wiki/Render-Index)
 Resolution scaling is one of the most annoying things to get right in GMS. Supporting multiple resolutions, especially with pixel perfect games, can be tedious and annoying. FAST Render provides a simple interface to work with and tries to provide just the right results for the user without requiring complex management or setup. The render itself is also easily extensible, allowing you to inject your own features into FAST's render pipeline if needed.  Lastly, render piggyback's off of GMS's built-in views making it extremely easy to set up and modify.
