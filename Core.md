@@ -7,30 +7,18 @@ The Core module of FAST is what all other modules build on top of.  It contains 
 * [Index](https://github.com/Hyomoto/FASTv33/wiki/Core-Index)
 
 ## Macros
->**__FAST_version**
-
-Contains the current version and revision of FAST.
->**__FAST_date**
-
-Contains the date of the last revision.
->**FAST_DISABLE_EVENTS**
-
-Default: `true`, if set to `false`, the __FASTtool object will not be created and the event system will be disabled. \*Note: Many systems rely on the event system for some functionality, and may not work properly without it. This is largely for the benefit of Core users who do not want the __FASTtool object.
->**DEBUGGER_ENABLE**
-
-Default: `false`, when set to `true`, this will enable debugging features in various modules, such as instantiating additional Loggers.
->**ERROR_LEVEL**
-
-Default: 4, used by Logger to determine whether or not a log command can be ignored. When set to 4, all log commands are processed. At 3, all debug messages are suppresed. 2 will suppress notify messages as well. 1 only shows critical messages. Setting this to 0 will effectively disable the built-in log commands.
->**ERROR_CRITICAL**
-
-Default: 1, the error level of critical messages.
->**ERROR_NONFATAL**
-
-Default: 2, the error level of nonfatal messages.
->**ERROR_NOTIFY**
-
-Default: 3, the error level of notify messages.
->**ERROR_DEBUG**
-
-Default: 4, the error level of debug messages.
+|Name|Type|Value|Description|
+|---|---|---|---|
+|FAST|func|( FASTManager() )|Wrapper|
+|__FAST_version|string|"3.3h"|The current FAST revision|
+|__FAST_date|string|"10/09/2020"|The last revision date|
+|syslog|func|( SystemOutput() ).write|Virtual function|
+|System|func|( SystemOutput() )|Wrapper|
+|FAST_LOGGER_DEFAULT_LENGTH|int|144|The default logger string length|
+|FAST_DISABLE_EVENTS|bool|false|If set to `true` __FASTtool will not be instantiated|
+|DEBUGGER_ENABLE|bool|false|Enables debugging in FAST modules|
+|ERROR_LEVEL|int|4|The error level the debuggers should respond to|
+|ERROR_CRITICAL|int|1|Highest level|
+|ERROR_NONFATAL|int|2|Moderate level|
+|ERROR_NOTIFY|int|3|Low level|
+|ERROR_DEBUG|int|4|Debugging only|
