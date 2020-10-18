@@ -17,6 +17,9 @@ We can now check the status of our inputs:
 ```GML
 if ( global.controller.shoot.pressed() ) {}
 ```
+InputDevices support the following checks: `pressed()`, `held()` and `released()`.
+
+> NOTE: When `pressed()`, `held()` or `released()` is called, the initial state of the button will be set. This means that calling `pressed()` or `held()` multiple times in the same frame could yield unexpected results.  If you require checking the same button multiple times in a single frame, it is recommended to cache the initial query, or create multiple InputDevices.
 ### Creating a Gamepad
 Gamepads are a little like input devices except they have to be created before they can be used:
 ```GML
