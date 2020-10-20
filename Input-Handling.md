@@ -21,7 +21,7 @@ InputDevices support the following checks: `pressed()`, `held()` and `released()
 
 > NOTE: When `pressed()`, `held()` or `released()` is called, the initial state of the button will be set. This means that calling `pressed()` or `held()` multiple times in the same frame could yield unexpected results.  If you require checking the same button multiple times in a single frame, it is recommended to cache the initial query, or create multiple InputDevices.
 ### Creating a Gamepad
-Gamepads are a little like input devices except they have to be created before they can be used:
+Gamepads are a lot like InputDevices, except they specialize in one specific form of input: the gamepad.  This is largely because, for example, GMS doesn't support multiple keyboards, but it does support multiple gamepads, and gamepads have to handle connections and disconnections.  Thus, we need a reference to a specific gamepad:
 ```GML
 global.gamepad = new GamepadXbox();
 ```
