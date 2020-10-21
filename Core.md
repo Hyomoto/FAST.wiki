@@ -28,7 +28,7 @@ event = new FrameEvent( FAST.STEP, 1, undefined, function() {
   show_debug_message( name );
 }
 ```
-### Creating a [Publisher]](https://github.com/Hyomoto/FASTv33/wiki/Publisher)
+### Creating a [Publisher](https://github.com/Hyomoto/FASTv33/wiki/Publisher)
 Publishers are used to distribute "messages" to "subscribers". Like [Events](#creating-events), methods are bound to channels and notified when called. Unlike Events, however, these methods will be called as soon as the channel is notified, in the order that they were subscribed.
 ```publisher = new PublisherChannel();
 
