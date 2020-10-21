@@ -1,10 +1,10 @@
 |Jump To|[`back`](https://github.com/Hyomoto/FASTv33/wiki/Manual)|[Overview](#module-overview)|[Contents](#contents)|[Macros](#macros)|[Index](https://github.com/Hyomoto/FASTv33/wiki/Core-Index)|
 |---|---|---|---|---|---|
 ## Module Overview
-The Core module of FAST is what all other modules build on top of.  It contains a series of low-level foundations and common functions such as data structures, a common event system, and a string parser.  The Core module contains the only object used by FAST, `__FASTtool`.  This object is not required for most features to work, and can be removed/disabled by setting `FAST_DISABLE_EVENTS` to `true`, however doing so may require managing event features yourself, such as manually calling for [Loggers](https://github.com/Hyomoto/FASTv33/wiki/) to close on exit.
+The Core module of FAST is what all other modules build on top of.  It contains a series of low-level foundations and common functions such as data structures, a common event system, and a string parser.  The Core module contains the only object used by FAST, `__FASTtool`.  This object is not required for most features to work, and can be removed/disabled by setting `FAST_DISABLE_EVENTS` to `true`, however doing so may require managing event features yourself, such as manually calling for [Loggers](https://github.com/Hyomoto/FASTv33/wiki/Logger) to close on exit.
 
 ## Contents
-### Creating Events
+### Creating [Events](https://github.com/Hyomoto/FASTv33/wiki/Core-Index#events)
 Events are essentially methods that are bound to a specific timing. You can create events that will happen once after a number of frames, repeat after so many frames, or even ones that should happen 10 seconds from now.  There are two event types [FrameEvent](https://github.com/Hyomoto/FASTv33/wiki/FrameEvent) and [DeltaEvent](https://github.com/Hyomoto/FASTv33/wiki/DeltaEvent).  The two are identical except for how they measure when they should activate. Unsurprisingly, FrameEvents are based on frame-timing, and DeltaEvents are delta-timing. You can create an event by calling `new` on one of these constructors:
 ```GML
 event = new FrameEvent( FAST.STEP, 1, undefined, function() {
@@ -28,7 +28,7 @@ event = new FrameEvent( FAST.STEP, 1, undefined, function() {
   show_debug_message( name );
 }
 ```
-### Creating a Publisher
+### Creating a [Publisher]](https://github.com/Hyomoto/FASTv33/wiki/Publisher)
 Publishers are used to distribute "messages" to "subscribers". Like [Events](#creating-events), methods are bound to channels and notified when called. Unlike Events, however, these methods will be called as soon as the channel is notified, in the order that they were subscribed.
 ```publisher = new PublisherChannel();
 
@@ -53,14 +53,14 @@ global.achievement.subscriber_add( "kills", function( _number ) {
 global.achivements.channel_notify( "kills", 1 );
 ```
 In this case anything that notifies the "kills" channel will cause the number to be incremented and unlock the achievement when needed. However, the value of the publisher-subscriber model is anyone can listen to this "kills" channel. Perhaps another subscriber listens to this channel a places the kill into a death ticker, or checks to see if a kill combo has been achieved. The point of a publisher-subscriber system is that different objects can listen for messages on things they should hear about. Rather than dumping all of this code into the place where something dies, you simply notify the publisher and it will pass on the message to any subscribers.
-### Creating a Logger
-Logs are boring, but they can be a huge help when troubleshooting and debugging your game. Once you ship your game this becomes especially true as they may be one of the best places to get feedback about something that went wrong. FAST tries to make this process simply by making writing to multiple outputs simple, as well as providing a handy framework to separate what you want to log. Creating a new Logger is quite simple:
+### Creating a [Logger](https://github.com/Hyomoto/FASTv33/wiki/)
+Logs are boring, but they can be a huge help when troubleshooting and debugging your game. If you intend to ship your game, this becomes especially true as they may be one of the best places to get feedback about something that went wrong. FAST makes this process simple by allowing writing to multiple outputs via a single call, as well as providing a handy framework to separate what you want to log. Let's take a look:
 ```GML
 logger = new Logger( "debug", 144, System, new FileText( "log/debug.txt", false, true );
 
 logger.write( "Howdy Planet!" )
 ```
-We're done. System is a special output that writes to the GMS IDE output window.  Now when you call `write(), it will be written to the Output window and to `log/debug.txt`. It is possible to write your own outputs as well, so if you want to write to a network or an Arduino board, or wherever you think your logging needs to go, it's easy to do and will work seamlessly.
+We're done. System is a special output that writes to the GMS IDE output window.  Now when you call `write(), it will be written to the Output window and to `log/debug.txt`. It is possible to write your own outputs as well, so if you want to write to a network or an Arduino board, or wherever you think your logging needs to go, it's easy to do and will work seamlessly. You can write to different files or the same one if you choose, Logger will pass what you want to log to the outputs you've declared.
 ### File Handling
 Files are a part of GMS that can be unexpectedly annoying to deal with. FAST makes it easy to write your own file types while providing convenience features when dealing with them, for example:
 ```GML
