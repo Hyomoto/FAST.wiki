@@ -7,6 +7,7 @@ The Core module of FAST is what all other modules build on top of.  It contains 
 * [Events](#creating-events)
 * [Publisher](#creating-a-publisher)
 * [Logger](#creating-a-logger)
+* [Files](#file-handling)
 
 ### Creating [Events](https://github.com/Hyomoto/FASTv33/wiki/Core-Index#events)
 Events are essentially methods that are bound to a specific timing. You can create events that will happen once after a number of frames, repeat after so many frames, or even ones that should happen 10 seconds from now.  There are two event types [FrameEvent](https://github.com/Hyomoto/FASTv33/wiki/FrameEvent) and [DeltaEvent](https://github.com/Hyomoto/FASTv33/wiki/DeltaEvent).  The two are identical except for how they measure when they should activate. Unsurprisingly, FrameEvents are based on frame-timing, and DeltaEvents are delta-timing. You can create an event by calling `new` on one of these constructors:
@@ -67,7 +68,8 @@ logger = new Logger( "debug", 144, System, new FileText( "log/debug.txt", false,
 logger.write( "Howdy Planet!" )
 ```
 We're done. System is a special output that writes to the GMS IDE output window.  Now when you call `write(), it will be written to the Output window and to `log/debug.txt`. It is possible to write your own outputs as well, so if you want to write to a network or an Arduino board, or wherever you think your logging needs to go, it's easy to do and will work seamlessly. You can write to different files or the same one if you choose, Logger will pass what you want to log to the outputs you've declared.
-### File Handling
+
+### [File Handling](https://github.com/Hyomoto/FASTv33/wiki/Core-Index#files)
 Files are a part of GMS that can be unexpectedly annoying to deal with. FAST makes it easy to write your own file types while providing convenience features when dealing with them, for example:
 ```GML
 var _text = new FileText( "log/debug.txt", true, false );
