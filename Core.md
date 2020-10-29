@@ -61,7 +61,7 @@ global.achivements.channel_notify( "kills", 1 );
 ```
 In this case anything that notifies the "kills" channel will cause the number to be incremented and unlock the achievement when needed. However, the value of the publisher-subscriber model is anyone can listen to this "kills" channel. Perhaps another subscriber listens to this channel a places the kill into a death ticker, or checks to see if a kill combo has been achieved. The point of a publisher-subscriber system is that different objects can listen for messages on things they should hear about. Rather than dumping all of this code into the place where something dies, you simply notify the publisher and it will pass on the message to any subscribers.
 
-### Creating a [Logger](https://github.com/Hyomoto/FASTv33/wiki/)
+### Creating a [Logger](https://github.com/Hyomoto/FASTv33/wiki/Logger)
 Logs are boring, but they can be a huge help when troubleshooting and debugging your game. If you intend to ship your game, this becomes especially true as they may be one of the best places to get feedback about something that went wrong. FAST makes this process simple by allowing writing to multiple outputs via a single call, as well as providing a handy framework to separate what you want to log. Let's take a look:
 ```GML
 logger = new Logger( "debug", 144, System, new FileText( "log/debug.txt", false, true );
