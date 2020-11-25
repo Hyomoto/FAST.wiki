@@ -1,7 +1,7 @@
 |Jump To|[`Go Back`](Input-Handling-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
->## InputCombo( GenericInput... )
-*Implements:* [GenericInput](https://github.com/Hyomoto/FASTv33/wiki/GenericInput)
+>## InputCombo( InputGeneric... )
+*Implements:* [InputGeneric](https://github.com/Hyomoto/FASTv33/wiki/InputGeneric)
 
 Returns true when
 ```GML
@@ -10,7 +10,7 @@ Returns true when
 ## Arguments
 |Name|Type|Purpose|
 |---|---|---|
-|GenericInput...|`GenericInput`|A list of inputs to use in combination.|
+|InputGeneric...|`InputGeneric`|A list of inputs to use in combination.|
 
 ## Methods
 |Jump To|[`top`](#)|[**down**](#down)|

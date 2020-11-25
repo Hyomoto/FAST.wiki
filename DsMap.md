@@ -13,26 +13,35 @@ No description.
 |None|||
 
 ## Methods
-|Jump To|[`top`](#)|[**add**](#add-_key-_value-)|[**replace**](#replace-_key-_value-)|[**empty**](#empty)|[**size**](#size)|[**find**](#find-_key-)|[**first**](#first)|[**next**](#next-_key-)|[**remove**](#remove-_key-)|[**destroy**](#destroy)|
+|Jump To|[`top`](#)|[**add**](#add-key-value-)|[**replace**](#replace-key-value-)|[**assume**](#assume-key-value-)|[**empty**](#empty)|[**size**](#size)|[**find**](#find-_key-)|[**first**](#first)|[**next**](#next-_key-)|[**remove**](#remove-_key-)|
 |---|---|---|---|---|---|---|---|---|---|---|
-[**read**](#read-_string-)|[**copy**](#copy)|[**toArray**](#toArray)|[**toString**](#toString)|[**is**](#is-type-)|
-> ### add( _key, _value )
-*Returns:* N/A `undefined`
+[**destroy**](#destroy)|[**read**](#read-_string-)|[**copy**](#copy)|[**toArray**](#toArray)|[**toString**](#toString)|[**is**](#is-name-)|
+> ### add( key, value )
+*Returns:* mixed
 |Name|Type|Purpose|
 |---|---|---|
-|_key|`undef`|none provided|
-|_value|`undef`|none provided|
+|key|`string`|The key that will be used to retrieve this value.|
+|value|`mixed`|The value to be assigned to the key.|
 
-
+Adds the specified key-value pair to the map.
 ***
-> ### replace( _key, _value )
-*Returns:* N/A `undefined`
+> ### replace( key, value )
+*Returns:* mixed
 |Name|Type|Purpose|
 |---|---|---|
-|_key|`undef`|none provided|
-|_value|`undef`|none provided|
+|key|`string`|The key that will be used to retrieve this value.|
+|value|`mixed`|The value to be assigned to the key.|
 
+Adds the specified key-value pair if it doesn't exist, and replaces it if it does.
+***
+> ### assume( key, value )
+*Returns:* mixed
+|Name|Type|Purpose|
+|---|---|---|
+|key|`undef`|none provided|
+|value|`undef`|to set if key does not have a value already|
 
+If the value read at {key} is undefined, the value at {key} assumes the value of {value}
 ***
 > ### empty()
 *Returns:* N/A `undefined`
@@ -40,7 +49,7 @@ No description.
 |---|---|---|
 |None|||
 
-
+Returns true if the DsMap is empty
 ***
 > ### size()
 *Returns:* N/A `undefined`
@@ -48,7 +57,7 @@ No description.
 |---|---|---|
 |None|||
 
-
+Returns the number of elements in the DsMap
 ***
 > ### find( _key )
 *Returns:* N/A `undefined`
@@ -122,11 +131,11 @@ Returns the structure as a array.
 
 Returns the structure as a string.
 ***
-> ### is( type )
+> ### is( name )
 *Returns:* boolean (`true` or `false`)
 |Name|Type|Purpose|
 |---|---|---|
-|type|``|: "Constructor", desc : "The Constructor to compare this against.", name : "type" }|
+|name|``|: "type", type : "Constructor", desc : "The Constructor to compare this against." }|
 
 Returns `true` if the provided type is DsMap.
 ***

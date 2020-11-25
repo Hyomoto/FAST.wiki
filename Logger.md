@@ -18,7 +18,7 @@ debug.write( "Hello World!" );
 |Outputs...|`GenericOutput`|The outputs that this Logger will write to|
 
 ## Methods
-|Jump To|[`top`](#)|[**write**](#write-value-)|[**close**](#close)|[**toString**](#toString)|[**is**](#is-type-)|
+|Jump To|[`top`](#)|[**write**](#write-value-)|[**close**](#close)|[**toString**](#toString)|[**is**](#is-name-)|
 |---|---|---|---|---|---|
 > ### write( value )
 *Returns:* N/A `undefined`
@@ -44,11 +44,11 @@ Calls close() on all of the provided outputs.
 
 Returns the name of this Logger, for debugging purposes.
 ***
-> ### is( type )
+> ### is( name )
 *Returns:* boolean (`true` or `false`)
 |Name|Type|Purpose|
 |---|---|---|
-|type|``|: "Constructor", desc : "The Constructor to compare this against.", name : "type" }|
+|name|``|: "type", type : "Constructor", desc : "The Constructor to compare this against." }|
 
 Returns `true` if the provided type is Logger.
 ***

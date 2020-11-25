@@ -3,40 +3,32 @@
 >## InputDevice( inputs... )
 *Implements:* None
 
-No description.
+Creates a new input device with the given input characteristics. While most names are not reserved, because of how the internal variables must be assigned.
 ```GML
 // no example
 ```
 ## Arguments
 |Name|Type|Purpose|
 |---|---|---|
-|inputs...|`undef`|none provided|
+|inputs...|`string`|The names of the inputs to create on this InputDevice.|
 
 ## Methods
-|Jump To|[`top`](#)|[**input**](#input-_name-)|[**add_input**](#add_input-_input-_index-)|[**is**](#is-type-)|
-|---|---|---|---|---|
-> ### input( _name )
+|Jump To|[`top`](#)|[**__add_input**](#__add_input-index-_index-)|[**is**](#is-name-)|
+|---|---|---|---|
+> ### __add_input( index, _index )
 *Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|_name|`undef`|none provided|
-
-
-***
-> ### add_input( _input, _index )
-*Returns:* N/A `undefined`
-|Name|Type|Purpose|
-|---|---|---|
-|_input|`undef`|none provided|
+|index|`int`|optional: The internal index to bind this input to. Using this argument could cause unexpected crashes.|
 |_index|`undef`|none provided|
 
-
+While the normal way of declaring inputs is to do so when the InputDevice is created, calling add_input() after creation will create the specified input.
 ***
-> ### is( type )
+> ### is( name )
 *Returns:* boolean (`true` or `false`)
 |Name|Type|Purpose|
 |---|---|---|
-|type|``|: "Constructor", desc : "The Constructor to compare this against.", name : "type" }|
+|name|``|: "type", type : "Constructor", desc : "The Constructor to compare this against." }|
 
 Returns `true` if the provided type is InputDevice.
 ***
@@ -44,4 +36,5 @@ Returns `true` if the provided type is InputDevice.
 ## Variables
 |Jump To|[`top`](#)|
 |---|---|
-* inputs - none provided
+
+No variables defined.

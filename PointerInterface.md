@@ -1,49 +1,42 @@
 |Jump To|[`Go Back`]()|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
->## PointerInterface( input, *shape )
+>## PointerInterface( shape )
 *Implements:* None
 
-No description.
+An abstract interface for building pointers, see [PointerSimpleMouse](https://github.com/Hyomoto/FASTv33/wiki/PointerSimpleMouse) for an example of how to extend it into a concrete implementation.
 ```GML
 // no example
 ```
 ## Arguments
 |Name|Type|Purpose|
 |---|---|---|
-|input|`undef`|none provided|
-|*shape|`undef`|none provided|
+|shape|`[InputShape](https://github.com/Hyomoto/FASTv33/wiki/InputShape)`|The shape of this input interface|
 
 ## Methods
-|Jump To|[`top`](#)|[**Element**](#Element-_target-_depth-_interface-)|[**disable**](#disable)|[**enable**](#enable)|[**inside**](#inside-_x-_y-)|[**enter**](#enter)|[**leave**](#leave)|[**seek**](#seek-_id-)|[**set_enter**](#set_enter-_id-_enter-)|[**set_leave**](#set_leave-_id-_leave-)|
-|---|---|---|---|---|---|---|---|---|---|---|
-[**set_step**](#set_step-_id-_step-)|[**set_depth**](#set_depth-_id-_depth-)|[**sort**](#sort)|[**remove**](#remove-_id-)|[**add**](#add-_id-_depth-_interface-)|[**set_dirty**](#set_dirty)|[**update**](#update-_x-_y-)|[**toString**](#toString)|
-> ### Element( _target, _depth, _interface )
+|Jump To|[`top`](#)|[**change_state**](#change_state-_state-_event-_x-_y-)|[**update**](#update-_x-_y-_force-)|[**draw**](#draw-_x-_y-)|[**is**](#is-name-)|
+|---|---|---|---|---|---|
+> ### change_state( _state, _event, _x, _y )
 *Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|_target|`undef`|none provided|
-|_depth|`undef`|none provided|
-|_interface|`undef`|none provided|
+|_state|`undef`|none provided|
+|_event|`undef`|none provided|
+|_x|`undef`|none provided|
+|_y|`undef`|none provided|
 
 
 ***
-> ### disable()
+> ### update( _x, _y, _force )
 *Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|None|||
+|_x|`undef`|none provided|
+|_y|`undef`|none provided|
+|_force|`undef`|none provided|
 
 
 ***
-> ### enable()
-*Returns:* N/A `undefined`
-|Name|Type|Purpose|
-|---|---|---|
-|None|||
-
-
-***
-> ### inside( _x, _y )
+> ### draw( _x, _y )
 *Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
@@ -52,126 +45,17 @@ No description.
 
 
 ***
-> ### enter()
-*Returns:* N/A `undefined`
+> ### is( name )
+*Returns:* boolean (`true` or `false`)
 |Name|Type|Purpose|
 |---|---|---|
-|None|||
+|name|``|: "type", type : "Constructor", desc : "The Constructor to compare this against." }|
 
-
-***
-> ### leave()
-*Returns:* N/A `undefined`
-|Name|Type|Purpose|
-|---|---|---|
-|None|||
-
-
-***
-> ### seek( _id )
-*Returns:* N/A `undefined`
-|Name|Type|Purpose|
-|---|---|---|
-|_id|`undef`|none provided|
-
-
-***
-> ### set_enter( _id, _enter )
-*Returns:* N/A `undefined`
-|Name|Type|Purpose|
-|---|---|---|
-|_id|`undef`|none provided|
-|_enter|`undef`|none provided|
-
-
-***
-> ### set_leave( _id, _leave )
-*Returns:* N/A `undefined`
-|Name|Type|Purpose|
-|---|---|---|
-|_id|`undef`|none provided|
-|_leave|`undef`|none provided|
-
-
-***
-> ### set_step( _id, _step )
-*Returns:* N/A `undefined`
-|Name|Type|Purpose|
-|---|---|---|
-|_id|`undef`|none provided|
-|_step|`undef`|none provided|
-
-
-***
-> ### set_depth( _id, _depth )
-*Returns:* N/A `undefined`
-|Name|Type|Purpose|
-|---|---|---|
-|_id|`undef`|none provided|
-|_depth|`undef`|none provided|
-
-
-***
-> ### sort()
-*Returns:* N/A `undefined`
-|Name|Type|Purpose|
-|---|---|---|
-|None|||
-
-
-***
-> ### remove( _id )
-*Returns:* N/A `undefined`
-|Name|Type|Purpose|
-|---|---|---|
-|_id|`undef`|none provided|
-
-
-***
-> ### add( _id, _depth, _interface )
-*Returns:* N/A `undefined`
-|Name|Type|Purpose|
-|---|---|---|
-|_id|`undef`|none provided|
-|_depth|`undef`|none provided|
-|_interface|`undef`|none provided|
-
-
-***
-> ### set_dirty()
-*Returns:* N/A `undefined`
-|Name|Type|Purpose|
-|---|---|---|
-|None|||
-
-
-***
-> ### update( _x, _y )
-*Returns:* N/A `undefined`
-|Name|Type|Purpose|
-|---|---|---|
-|_x|`undef`|none provided|
-|_y|`undef`|none provided|
-
-
-***
-> ### toString()
-*Returns:* string (`"string"`)
-|Name|Type|Purpose|
-|---|---|---|
-|None|||
-
-Returns the structure as a string.
+Returns `true` if the provided type is PointerInterface.
 ***
 
 ## Variables
 |Jump To|[`top`](#)|
 |---|---|
-* shape - none provided
-* dirty - none provided
-* disabled - none provided
-* objects - none provided
-* size - none provided
-* target - none provided
-* last - none provided
-* active - none provided
+* shape - The internal Shape.
+* state - The state of the interface.

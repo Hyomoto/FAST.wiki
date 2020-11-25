@@ -17,7 +17,7 @@ show_debug_message( queue.dequeue() );
 |values...|`mixed`|The initial values to be pushed to the queue|
 
 ## Methods
-|Jump To|[`top`](#)|[**enqueue**](#enqueue-values...-)|[**enqueue_at_head**](#enqueue_at_head-values...-)|[**dequeue**](#dequeue-values...-)|[**head**](#head-values...-)|[**tail**](#tail-values...-)|[**copy**](#copy)|[**is**](#is-type-)|
+|Jump To|[`top`](#)|[**enqueue**](#enqueue-values...-)|[**enqueue_at_head**](#enqueue_at_head-values...-)|[**dequeue**](#dequeue-values...-)|[**head**](#head-values...-)|[**tail**](#tail-values...-)|[**copy**](#copy)|[**is**](#is-name-)|
 |---|---|---|---|---|---|---|---|---|
 > ### enqueue( values... )
 *Returns:* N/A `undefined`
@@ -67,11 +67,11 @@ show_debug_message( queue.dequeue() );
 
 Returns a copy of this DsQueue.
 ***
-> ### is( type )
+> ### is( name )
 *Returns:* boolean (`true` or `false`)
 |Name|Type|Purpose|
 |---|---|---|
-|type|``|: "Constructor", desc : "The Constructor to compare this against.", name : "type" }|
+|name|``|: "type", type : "Constructor", desc : "The Constructor to compare this against." }|
 
 Returns `true` if the provided type is DsQueue.
 ***

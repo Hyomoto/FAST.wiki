@@ -15,7 +15,7 @@ No description.
 ## Methods
 |Jump To|[`top`](#)|[**execute**](#execute-_engine-)|[**validate**](#validate-_engine-_quiet-)|[**toString**](#toString)|[**first**](#first)|[**has_next**](#has_next-_last-)|[**next**](#next-_last-)|[**find**](#find-_value-)|[**add**](#add-_value-)|[**clear**](#clear)|
 |---|---|---|---|---|---|---|---|---|---|---|
-[**is**](#is-type-)|
+[**is**](#is-name-)|
 > ### execute( _engine )
 *Returns:* N/A `undefined`
 |Name|Type|Purpose|
@@ -89,11 +89,11 @@ Returns the structure as a string.
 
 
 ***
-> ### is( type )
+> ### is( name )
 *Returns:* boolean (`true` or `false`)
 |Name|Type|Purpose|
 |---|---|---|
-|type|``|: "Constructor", desc : "The Constructor to compare this against.", name : "type" }|
+|name|``|: "type", type : "Constructor", desc : "The Constructor to compare this against." }|
 
 Returns `true` if the provided type is Script.
 ***

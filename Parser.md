@@ -20,7 +20,7 @@ while( _parser.has_next() ) {
 ## Methods
 |Jump To|[`top`](#)|[**size**](#size)|[**parse**](#parse-string-)|[**clear**](#clear)|[**reset**](#reset)|[**has_next**](#has_next)|[**next**](#next)|[**next_line**](#next_line)|[**peek**](#peek)|[**toArray**](#toArray)|
 |---|---|---|---|---|---|---|---|---|---|---|
-[**toString**](#toString)|[**is**](#is-type-)|
+[**toString**](#toString)|[**is**](#is-name-)|
 > ### size()
 *Returns:* int (`0..`)
 |Name|Type|Purpose|
@@ -101,11 +101,11 @@ Returns the internal string broken up into words as an array.
 
 Returns the internal string.
 ***
-> ### is( type )
+> ### is( name )
 *Returns:* boolean (`true` or `false`)
 |Name|Type|Purpose|
 |---|---|---|
-|type|``|: "Constructor", desc : "The Constructor to compare this against.", name : "type" }|
+|name|``|: "type", type : "Constructor", desc : "The Constructor to compare this against." }|
 
 Returns `true` if the provided type is Parser.
 ***

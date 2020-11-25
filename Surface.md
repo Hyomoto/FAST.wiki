@@ -20,7 +20,7 @@ surface.draw( 0, 0 );
 |height|`int`|none provided|
 
 ## Methods
-|Jump To|[`top`](#)|[**create**](#create)|[**resize**](#resize-_width-_height-)|[**update**](#update-forced-)|[**draw**](#draw-_x-_y-)|[**draw_part**](#draw_part-left-top-right-bottom-_x-_y-)|[**set**](#set)|[**reset**](#reset)|[**free**](#free)|[**is**](#is-type-)|
+|Jump To|[`top`](#)|[**create**](#create)|[**resize**](#resize-_width-_height-)|[**update**](#update-forced-)|[**draw**](#draw-_x-_y-)|[**draw_part**](#draw_part-left-top-right-bottom-_x-_y-)|[**set**](#set)|[**reset**](#reset)|[**free**](#free)|[**is**](#is-name-)|
 |---|---|---|---|---|---|---|---|---|---|---|
 
 > ### create()
@@ -94,11 +94,11 @@ The same as calling `surface_reset_target()`
 
 Frees the internal surface.  Note, if you attempt to use the surface again it will be recreated.
 ***
-> ### is( type )
+> ### is( name )
 *Returns:* boolean (`true` or `false`)
 |Name|Type|Purpose|
 |---|---|---|
-|type|``|: "Constructor", desc : "The Constructor to compare this against.", name : "type" }|
+|name|``|: "type", type : "Constructor", desc : "The Constructor to compare this against." }|
 
 Returns `true` if the provided type is Surface.
 ***

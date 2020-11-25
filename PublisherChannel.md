@@ -19,7 +19,7 @@ _channel.notify( "Hello World!" );
 |None|||
 
 ## Methods
-|Jump To|[`top`](#)|[**add**](#add-method-)|[**notify**](#notify-message-)|[**is**](#is-type-)|
+|Jump To|[`top`](#)|[**add**](#add-method-)|[**notify**](#notify-message-)|[**is**](#is-name-)|
 |---|---|---|---|---|
 > ### add( method )
 *Returns:* ChainLink
@@ -37,11 +37,11 @@ Adds the given method to the list, and returns the link that contains it. If the
 
 Calls each of the subscriber methods with `message` as an argument.
 ***
-> ### is( type )
+> ### is( name )
 *Returns:* boolean (`true` or `false`)
 |Name|Type|Purpose|
 |---|---|---|
-|type|``|: "Constructor", desc : "The Constructor to compare this against.", name : "type" }|
+|name|``|: "type", type : "Constructor", desc : "The Constructor to compare this against." }|
 
 Returns `true` if the provided type is PublisherChannel.
 ***

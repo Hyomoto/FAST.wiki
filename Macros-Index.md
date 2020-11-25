@@ -1,8 +1,5 @@
 |Name|Type|Value|Description|
 |---|---|---|---|
-|Critical:ERROR_LEVEL|undef|1|None provided.|
-|Nonfatal:ERROR_LEVEL|undef|2|None provided.|
-|Notify:ERROR_LEVEL|undef|3|None provided.|
 |syslog|undef|( SystemOutput() ).write|None provided.|
 |System|undef|( SystemOutput() )|None provided.|
 |STRING_NUMBER_DEFAULT_INFINITY|undef|"INF"|None provided.|
@@ -24,3 +21,5 @@
 |ERROR_NOTIFY|undef|3|None provided.|
 |ERROR_DEBUG|undef|4|None provided.|
 |FAST|undef|( FASTManager() )|None provided.|
+|POINTER_WINDOW_MINIMUM_WIDTH|undef|80|None provided.|
+|POINTER_WINDOW_MINIMUM_HEIGHT|undef|80|None provided.|

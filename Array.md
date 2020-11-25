@@ -19,7 +19,7 @@ A wrapper for primitive arrays and an interface for building more complex ones.
 ## Methods
 |Jump To|[`top`](#)|[**sort**](#sort)|[**unique**](#unique)|[**concat**](#concat-target-)|[**difference**](#difference-target-)|[**union**](#union-target-)|[**contains**](#contains-value-)|[**set**](#set-index-value-)|[**get**](#get-index-)|[**resize**](#resize-size-default-)|
 |---|---|---|---|---|---|---|---|---|---|---|
-[**toArray**](#toArray)|[**toString**](#toString-divider-)|[**is**](#is-type-)|
+[**toArray**](#toArray)|[**toString**](#toString-divider-)|[**is**](#is-name-)|
 > ### sort()
 *Returns:* N/A `undefined`
 |Name|Type|Purpose|
@@ -110,11 +110,11 @@ Returns the structure as a array.
 
 Returns a comma-separated string(by default) of all values in the array.
 ***
-> ### is( type )
+> ### is( name )
 *Returns:* boolean (`true` or `false`)
 |Name|Type|Purpose|
 |---|---|---|
-|type|``|: "Constructor", desc : "The Constructor to compare this against.", name : "type" }|
+|name|``|: "type", type : "Constructor", desc : "The Constructor to compare this against." }|
 
 Returns `true` if the provided type is Array.
 ***

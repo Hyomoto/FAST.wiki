@@ -13,26 +13,26 @@ No description.
 |None|||
 
 ## Methods
-|Jump To|[`top`](#)|[**input**](#input-_constant-_gamepad-)|[**inputAxis**](#inputAxis-_axish-_axisv-_gamepad-)|[**set_deadzone**](#set_deadzone-_amount-)|
+|Jump To|[`top`](#)|[**input**](#input-contant-gamepad-)|[**inputAxis**](#inputAxis-contant-gamepad-_gamepad-)|[**set_deadzone**](#set_deadzone-_amount-)|
 |---|---|---|---|---|
-> ### input( _constant, _gamepad )
+> ### input( contant, gamepad )
 *Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|_constant|`undef`|none provided|
-|_gamepad|`undef`|none provided|
+|contant|`int`|The gamepad button constant to bind.|
+|gamepad|`Gamepad`|This should generally be `self`, as the inputs much reach back to Gamepad to find the pad index.|
 
-
+A wrapper GML's gamepad button inputs.
 ***
-> ### inputAxis( _axish, _axisv, _gamepad )
+> ### inputAxis( contant, gamepad, _gamepad )
 *Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|_axish|`undef`|none provided|
-|_axisv|`undef`|none provided|
+|contant|`int`|The gamepad axis constant to bind.|
+|gamepad|`Gamepad`|This should generally be `self`, as the inputs much reach back to Gamepad to find the pad index.|
 |_gamepad|`undef`|none provided|
 
-
+A wrapper GML's gamepad axis inputs.
 ***
 > ### set_deadzone( _amount )
 *Returns:* N/A `undefined`
@@ -46,5 +46,5 @@ No description.
 ## Variables
 |Jump To|[`top`](#)|
 |---|---|
-* port - none provided
-* padIndex - none provided
+* port - The port this gamepad is plugged into. You can get the port number via port.portId if this gamepad is plugged into a port.
+* padIndex - The pad index this Gamepad is used.
