@@ -17,6 +17,6 @@ For library developers, FAST is also designed specifically to be extensible. It 
 
 ## Compatability
 ```
-IDE     2.3.0.529 / 23.1.1.193
-Runtime 2.3.0.401 / 23.1.1.187
+IDE     2.3.1.536 / 23.1.1.230
+Runtime 2.3.1.406 / 23.1.1.228
 ```
