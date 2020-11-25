@@ -8,7 +8,9 @@ Dependencies: [Core](https://github.com/Hyomoto/FASTv33/wiki/Core)
 ## Contents
 ### RenderManager
 All of the functions bound to the FAST render are accessed through RenderManager, which is used to initialize the FASTRender object.  This object is used to draw the final image to the screen, and thus Render will not function if it is disabled.  There are two modes that the render can operate in, with or without views.  By default, the size of the internal render will be interpreted from the view in the first room of the game, however, this behavior can be overridden by simply declaring the resolution you would like to use.
-```RenderManager().set_resolution( 1280, 720 );```
+```GML
+RenderManager().set_resolution( 1280, 720 );
+```
 Once done, the render will configure the views in the game to match the internal resolution.  The render will also work to scale the game window to a comfortable size.  There are two functions which affect this scaling:
 ```GML
 RenderManager().set_scale( 0.7 );
