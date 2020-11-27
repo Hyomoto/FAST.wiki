@@ -1,5 +1,18 @@
-# Revision h
 Check the [Releases](https://github.com/Hyomoto/FASTv33/releases) section for downloads.
+With the official release of 2.3.1, FAST can now make use of some of these new features!  The major feature is garbage-collected data structures, which is possible thanks to weak references!
+# 3.4.0
+## Changes
+### Core
+* Renaming of generic types to match the pattern used everywhere else, ie: GenericInput is now InputGeneric.  This helps indicate it is part of Input, and not part of Generic which is not a thing.
+* Garbage-collected data structures have been added!
+* Shapes were moved from Pointer to Core.
+### Render
+* Start of the wiki information for the Render module.
+* RenderList added, a simple data structure for managing a list of objects for drawing.
+### Pointer
+* Pointer is now included, and can be played with, but should be treated as a work-in-progress.
+
+# Revision h
 ## RC4
 ### Changes
 #### Core
