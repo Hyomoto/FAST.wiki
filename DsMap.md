@@ -13,7 +13,7 @@ No description.
 |None|||
 
 ## Methods
-|Jump To|[`top`](#)|[**add**](#add-key-value-)|[**replace**](#replace-key-value-)|[**assume**](#assume-key-value-)|[**empty**](#empty)|[**size**](#size)|[**find**](#find-_key-)|[**first**](#first)|[**next**](#next-_key-)|[**remove**](#remove-_key-)|
+|Jump To|[`top`](#)|[**add**](#add-key-value-)|[**replace**](#replace-key-value-)|[**assume**](#assume-key-value-)|[**empty**](#empty)|[**size**](#size)|[**find**](#find-key-undefined-)|[**first**](#first)|[**next**](#next-_key-)|[**remove**](#remove-key-)|
 |---|---|---|---|---|---|---|---|---|---|---|
 [**destroy**](#destroy)|[**read**](#read-_string-)|[**copy**](#copy)|[**toArray**](#toArray)|[**toString**](#toString)|[**is**](#is-name-)|
 > ### add( key, value )
@@ -29,7 +29,7 @@ Adds the specified key-value pair to the map.
 *Returns:* mixed
 |Name|Type|Purpose|
 |---|---|---|
-|key|`string`|The key that will be used to retrieve this value.|
+|key|`string`|The key to retrieve from the map.|
 |value|`mixed`|The value to be assigned to the key.|
 
 Adds the specified key-value pair if it doesn't exist, and replaces it if it does.
@@ -38,8 +38,8 @@ Adds the specified key-value pair if it doesn't exist, and replaces it if it doe
 *Returns:* mixed
 |Name|Type|Purpose|
 |---|---|---|
-|key|`undef`|none provided|
-|value|`undef`|to set if key does not have a value already|
+|key|`string`|The key to retrieve from the map.|
+|value|`mixed`|The value that will be set if key does not exist.|
 
 If the value read at {key} is undefined, the value at {key} assumes the value of {value}
 ***
@@ -59,13 +59,14 @@ Returns true if the DsMap is empty
 
 Returns the number of elements in the DsMap
 ***
-> ### find( _key )
+> ### find( key, undefined )
 *Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|_key|`undef`|none provided|
+|key|`string`|The key to find in the map.|
+|undefined|`mixed`|optional: The value to return if the key is undefined.|
 
-
+Searches for the given key, and returns the value if found, other wise undefined.
 ***
 > ### first()
 *Returns:* N/A `undefined`
@@ -73,7 +74,7 @@ Returns the number of elements in the DsMap
 |---|---|---|
 |None|||
 
-
+Returns the first key in the map.
 ***
 > ### next( _key )
 *Returns:* N/A `undefined`
@@ -81,15 +82,15 @@ Returns the number of elements in the DsMap
 |---|---|---|
 |_key|`undef`|none provided|
 
-
+Returns the next key in the map after the given key.
 ***
-> ### remove( _key )
+> ### remove( key )
 *Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|_key|`undef`|none provided|
+|key|`string`|The key to find in the map.|
 
-
+If the given key exists, it will be removed from the map.
 ***
 > ### destroy()
 *Returns:* N/A `undefined`
@@ -97,7 +98,7 @@ Returns the number of elements in the DsMap
 |---|---|---|
 |None|||
 
-
+Destroys the internal map, required to properly clean up DsMap
 ***
 > ### read( _string )
 *Returns:* N/A `undefined`
@@ -105,7 +106,7 @@ Returns the number of elements in the DsMap
 |---|---|---|
 |_string|`undef`|none provided|
 
-
+Decodes the given string into the contents of the map.
 ***
 > ### copy()
 *Returns:* N/A `undefined`
@@ -113,7 +114,7 @@ Returns the number of elements in the DsMap
 |---|---|---|
 |None|||
 
-
+Returns a copy of the internal map.
 ***
 > ### toArray()
 *Returns:* array (`[values...]`)
@@ -121,7 +122,7 @@ Returns the number of elements in the DsMap
 |---|---|---|
 |None|||
 
-Returns the structure as a array.
+Returns the map as an array of values.
 ***
 > ### toString()
 *Returns:* string (`"string"`)
@@ -129,7 +130,7 @@ Returns the structure as a array.
 |---|---|---|
 |None|||
 
-Returns the structure as a string.
+Encodes the map as a string.
 ***
 > ### is( name )
 *Returns:* boolean (`true` or `false`)
@@ -143,4 +144,4 @@ Returns `true` if the provided type is DsMap.
 ## Variables
 |Jump To|[`top`](#)|
 |---|---|
-* pointer - none provided
+* pointer - The internal pointer to the map data structure.

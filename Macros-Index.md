@@ -11,7 +11,7 @@
 |SCRIPT_EXPRESSION_TYPE_FUNCTION|undef|5|None provided.|
 |FAST_LOGGER_DEFAULT_LENGTH|undef|144|None provided.|
 |GAMEPAD_MAXIMUM_VIRTUAL_PORTS|undef|4|None provided.|
-|__FAST_version|undef|"3.3h"|None provided.|
+|__FAST_version|undef|"3.4.0"|None provided.|
 |__FAST_date|undef|"10/09/2020"|None provided.|
 |FAST_DISABLE_EVENTS|undef|false|None provided.|
 |FAST_DEBUGGER_ENABLE|undef|true|None provided.|
