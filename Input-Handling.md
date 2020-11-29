@@ -1,4 +1,4 @@
-|Jump To|[`back`](https://github.com/Hyomoto/FASTv33/wiki/Manual)|[Overview](#module-overview)|[Contents](#contents)|[Macros](#macros)|[Index](https://github.com/Hyomoto/FASTv33/wiki/Input-Handling-Index)|
+|Jump To|[`back`](Manual)|[Overview](#module-overview)|[Contents](#contents)|[Macros](#macros)|[Index](Input-Handling-Index)|
 |---|---|---|---|---|---|
 ## Module Overview
 The Input Handling module is concerned with combining and consolidating inputs.  It provides an interface for generic input types, a generic input device, as well as wrappers for gamepad, mouse and keyboard inputs.  Lastly, it can automatically handle connection and disconnection of gamepads.
