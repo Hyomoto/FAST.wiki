@@ -3,7 +3,7 @@
 >## Parser()
 *Implements:* None
 
-Will break up strings based on white space, and allow them to be read from much like you would a text file. You can check if there is more to read, or request the new word in the string. Also serves as an interface for building use-case specific parsers such as the [ScriptParser](https://github.com/Hyomoto/FASTv33/wiki/ScriptParser).
+Will break up strings based on white space, and allow them to be read from much like you would a text file. You can check if there is more to read, or request the new word in the string. Also serves as an interface for building use-case specific parsers such as the [ScriptParser](https://github.com/Hyomoto/FAST/wiki/ScriptParser).
 ```GML
 
 var _parser = new Parser().parse( "Hello World!" )

@@ -1,7 +1,7 @@
 |Jump To|[`Go Back`]()|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## InputMethod( _method )
-*Implements:* [InputGeneric](https://github.com/Hyomoto/FASTv33/wiki/InputGeneric)
+*Implements:* [InputGeneric](https://github.com/Hyomoto/FAST/wiki/InputGeneric)
 
 Used to bind unconventional input sources to an InputDevice.
 ```GML

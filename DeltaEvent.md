@@ -1,7 +1,7 @@
 |Jump To|[`Go Back`](Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## DeltaEvent( FAST.event, delay, parameters, function )
-*Implements:* [FrameEvent](https://github.com/Hyomoto/FASTv33/wiki/FrameEvent)
+*Implements:* [FrameEvent](https://github.com/Hyomoto/FAST/wiki/FrameEvent)
 
 Creates a new event that relies on frame timing, and will run at the given periodicity during the specified event. The FAST.events are:  #### FAST.CREATE, FAST.GAME_END, FAST.ROOM_START, FAST.ROOM_END, FAST.STEP_BEGIN, FAST.STEP, FAST.STEP_END
 ```GML

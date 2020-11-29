@@ -1,7 +1,7 @@
 |Jump To|[`Go Back`]()|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## ShapePolygon( x0, y0 )
-*Implements:* [Shape](https://github.com/Hyomoto/FASTv33/wiki/Shape)
+*Implements:* [Shape](https://github.com/Hyomoto/FAST/wiki/Shape)
 
 No description.
 ```GML

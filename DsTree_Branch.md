@@ -1,7 +1,7 @@
 |Jump To|[`Go Back`]()|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## DsTree_Branch( value )
-*Implements:* [DsTree_Value](https://github.com/Hyomoto/FASTv33/wiki/DsTree_Value)
+*Implements:* [DsTree_Value](https://github.com/Hyomoto/FAST/wiki/DsTree_Value)
 
 No description.
 ```GML

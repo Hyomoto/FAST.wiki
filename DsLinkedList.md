@@ -1,7 +1,7 @@
 |Jump To|[`Go Back`](Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## DsLinkedList( values... )
-*Implements:* [DsChain](https://github.com/Hyomoto/FASTv33/wiki/DsChain)
+*Implements:* [DsChain](https://github.com/Hyomoto/FAST/wiki/DsChain)
 
 A garbage-collected, linear-traversable linked-list.
 ```GML
@@ -64,7 +64,7 @@ Returns the next link after the specified one, or `undefined` if this is the las
 Searches the list for the given value and returns the link holding it, or `undefined` if it isn't found.
 ***
 > ### copy()
-*Returns:* [DsLinkedList](https://github.com/Hyomoto/FASTv33/wiki/DsLinkedList)
+*Returns:* [DsLinkedList](https://github.com/Hyomoto/FAST/wiki/DsLinkedList)
 |Name|Type|Purpose|
 |---|---|---|
 |None|||

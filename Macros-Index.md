@@ -9,6 +9,8 @@
 |SCRIPT_EXPRESSION_TYPE_VARIABLE|undef|3|None provided.|
 |SCRIPT_EXPRESSION_TYPE_OPERAND|undef|4|None provided.|
 |SCRIPT_EXPRESSION_TYPE_FUNCTION|undef|5|None provided.|
+|PI|undef|pi|None provided.|
+|TAU|undef|PI * 2|None provided.|
 |FAST_LOGGER_DEFAULT_LENGTH|undef|144|None provided.|
 |GAMEPAD_MAXIMUM_VIRTUAL_PORTS|undef|4|None provided.|
 |__FAST_version|undef|"3.4.0"|None provided.|
@@ -20,6 +22,7 @@
 |ERROR_NONFATAL|undef|2|None provided.|
 |ERROR_NOTIFY|undef|3|None provided.|
 |ERROR_DEBUG|undef|4|None provided.|
+|FASTSTEP_DEFAULT_PRECISION|undef|32.0|None provided.|
 |FAST|undef|( FASTManager() )|None provided.|
 |POINTER_WINDOW_MINIMUM_WIDTH|undef|80|None provided.|
 |POINTER_WINDOW_MINIMUM_HEIGHT|undef|80|None provided.|

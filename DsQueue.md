@@ -1,7 +1,7 @@
 |Jump To|[`Go Back`](Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## DsQueue( values... )
-*Implements:* [DsChain](https://github.com/Hyomoto/FASTv33/wiki/DsChain)
+*Implements:* [DsChain](https://github.com/Hyomoto/FAST/wiki/DsChain)
 
 A garbage-collected queue.
 ```GML
@@ -60,7 +60,7 @@ show_debug_message( queue.dequeue() );
 
 ***
 > ### copy()
-*Returns:* [DsQueue](https://github.com/Hyomoto/FASTv33/wiki/DsQueue)
+*Returns:* [DsQueue](https://github.com/Hyomoto/FAST/wiki/DsQueue)
 |Name|Type|Purpose|
 |---|---|---|
 |None|||

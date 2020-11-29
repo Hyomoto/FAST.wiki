@@ -1,7 +1,7 @@
 |Jump To|[`Go Back`](Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## FileCSV( filename, read_only?, new? )
-*Implements:* [File](https://github.com/Hyomoto/FASTv33/wiki/File)
+*Implements:* [File](https://github.com/Hyomoto/FAST/wiki/File)
 
 Used for creating, reading and saving to CSV files. Files are written on a per-column basis, and you must use writeln() to advance to a new row.  Reading is also on a per-column basis, and you can check if you have reached the end of the row by calling eol().
 ```GML

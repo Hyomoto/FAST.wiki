@@ -1,7 +1,7 @@
 |Jump To|[`Go Back`](Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## DsStack( values... )
-*Implements:* [DsChain](https://github.com/Hyomoto/FASTv33/wiki/DsChain)
+*Implements:* [DsChain](https://github.com/Hyomoto/FAST/wiki/DsChain)
 
 A garbage-collected stack.
 ```GML
@@ -44,7 +44,7 @@ show_debug_message( stack.pop() );
 
 ***
 > ### copy()
-*Returns:* [DsStack](https://github.com/Hyomoto/FASTv33/wiki/DsStack)
+*Returns:* [DsStack](https://github.com/Hyomoto/FAST/wiki/DsStack)
 |Name|Type|Purpose|
 |---|---|---|
 |None|||

@@ -1,7 +1,7 @@
 |Jump To|[`Go Back`](Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## DsWalkable( values... )
-*Implements:* [DsLinkedList](https://github.com/Hyomoto/FASTv33/wiki/DsLinkedList)
+*Implements:* [DsLinkedList](https://github.com/Hyomoto/FAST/wiki/DsLinkedList)
 
 A garbage-collected, linear-traversable linked-list with state memory. DsWalkable is designed /		for iterable data that is designed to be read in one direction, such as a list of points in a /		path. Reading past the end will result in the list looping, thus it will reset itself once it has /		been read through fully, otherwise start() must be called to reset.
 ```GML
@@ -61,7 +61,7 @@ Returns the next value in the list
 Returns the value at the current read position without advancing it
 ***
 > ### copy()
-*Returns:* [DsWalkable](https://github.com/Hyomoto/FASTv33/wiki/DsWalkable)
+*Returns:* [DsWalkable](https://github.com/Hyomoto/FAST/wiki/DsWalkable)
 |Name|Type|Purpose|
 |---|---|---|
 |None|||

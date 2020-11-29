@@ -1,7 +1,7 @@
 |Jump To|[`Go Back`](Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## FileBinary( filename, read_only?, new? )
-*Implements:* [File](https://github.com/Hyomoto/FASTv33/wiki/File)
+*Implements:* [File](https://github.com/Hyomoto/FAST/wiki/File)
 
 An implementation for binary files. They support writing reals, strings, and arrays.
 ```GML

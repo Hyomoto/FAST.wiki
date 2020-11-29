@@ -1,9 +1,9 @@
 |Jump To|[`Go Back`](Input-Handling-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## KeyboardKey( constant )
-*Implements:* [InputGeneric](https://github.com/Hyomoto/FASTv33/wiki/InputGeneric)
+*Implements:* [InputGeneric](https://github.com/Hyomoto/FAST/wiki/InputGeneric)
 
-Converts keyboard inputs into a format used by [InputDevice](https://github.com/Hyomoto/FASTv33/wiki/InputDevice). KeyboardKey will also interpret the -=[]\;',./ characters if provided.
+Converts keyboard inputs into a format used by [InputDevice](https://github.com/Hyomoto/FAST/wiki/InputDevice). KeyboardKey will also interpret the -=[]\;',./ characters if provided.
 ```GML
 // no example
 ```

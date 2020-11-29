@@ -1,7 +1,7 @@
 |Jump To|[`Go Back`](Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## PublisherChannel()
-*Implements:* [DsLinkedList](https://github.com/Hyomoto/FASTv33/wiki/DsLinkedList)
+*Implements:* [DsLinkedList](https://github.com/Hyomoto/FAST/wiki/DsLinkedList)
 
 A simple publisher-subscriber framework. Methods are bound to the PublisherChannel, and called with the supplied parameters when a channel is notified they belong to.  These methods are called at the scope they are bound, which means they are run as if they were a part of the subscribing instance.  Thus any number of instances can subscribe to a single PublisherChannel, or even the same one multiple times if desired.
 ```GML

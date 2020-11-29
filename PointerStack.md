@@ -3,7 +3,7 @@
 >## PointerStack( x, y, width, height )
 *Implements:* None
 
-The PointerStack is used to create a list of [PointerInterface](https://github.com/Hyomoto/FASTv33/wiki/PointerInterface)s that will be traversed in descending order to ensure only the top-most element is called. Thus, interfaces that are added later will be "above" those that were added earlier.  In the given example, the second simple mouse pointer would be called rather than the first where the two overlap.
+The PointerStack is used to create a list of [PointerInterface](https://github.com/Hyomoto/FAST/wiki/PointerInterface)s that will be traversed in descending order to ensure only the top-most element is called. Thus, interfaces that are added later will be "above" those that were added earlier.  In the given example, the second simple mouse pointer would be called rather than the first where the two overlap.
 ```GML
 
 pointer = new PointerStack( 0, 0, room_width, room_height )
@@ -35,7 +35,7 @@ Calls for this PointerInterface to be updated, will check all instances and upda
 *Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|interface|`mixed`|A [PointerInterface](https://github.com/Hyomoto/FASTv33/wiki/PointerInterface) or [PointerStack](https://github.com/Hyomoto/FASTv33/wiki/PointerStack).|
+|interface|`mixed`|A [PointerInterface](https://github.com/Hyomoto/FAST/wiki/PointerInterface) or [PointerStack](https://github.com/Hyomoto/FAST/wiki/PointerStack).|
 
 Removes the specified interface from the stack.
 ***
@@ -43,7 +43,7 @@ Removes the specified interface from the stack.
 *Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
-|interface|`mixed`|A [PointerInterface](https://github.com/Hyomoto/FASTv33/wiki/PointerInterface) or [PointerStack](https://github.com/Hyomoto/FASTv33/wiki/PointerStack).|
+|interface|`mixed`|A [PointerInterface](https://github.com/Hyomoto/FAST/wiki/PointerInterface) or [PointerStack](https://github.com/Hyomoto/FAST/wiki/PointerStack).|
 
 Adds the specified interface to the stack.
 ***

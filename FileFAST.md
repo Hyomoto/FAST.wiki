@@ -1,7 +1,7 @@
 |Jump To|[`Go Back`](Database-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## FileFAST( filename, *read_only, _new )
-*Implements:* [File](https://github.com/Hyomoto/FASTv33/wiki/File)
+*Implements:* [File](https://github.com/Hyomoto/FAST/wiki/File)
 
 No description.
 ```GML

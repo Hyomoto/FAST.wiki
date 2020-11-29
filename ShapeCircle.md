@@ -1,7 +1,7 @@
 |Jump To|[`Go Back`]()|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## ShapeCircle( x, y, radius )
-*Implements:* [Shape](https://github.com/Hyomoto/FASTv33/wiki/Shape)
+*Implements:* [Shape](https://github.com/Hyomoto/FAST/wiki/Shape)
 
 No description.
 ```GML

@@ -1,7 +1,7 @@
 |Jump To|[`Go Back`](Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## File( read_only )
-*Implements:* [GenericOutput](https://github.com/Hyomoto/FASTv33/wiki/GenericOutput)
+*Implements:* [GenericOutput](https://github.com/Hyomoto/FAST/wiki/GenericOutput)
 
 A generic file handling interface, should be inherited by new file types to ensure compatibility with FAST file handling functions.
 ```GML

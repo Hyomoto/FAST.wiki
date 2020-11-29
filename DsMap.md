@@ -3,7 +3,7 @@
 >## DsMap()
 *Implements:* None
 
-No description.
+Creates a wrapper for GML's map data structure.  If using GMS2.3.1 or above, the structure will be cleaned up automatically, otherwise destroy() must be called to properly clean it up.
 ```GML
 // no example
 ```

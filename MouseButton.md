@@ -1,9 +1,9 @@
 |Jump To|[`Go Back`](Input-Handling-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## MouseButton( constant )
-*Implements:* [InputGeneric](https://github.com/Hyomoto/FASTv33/wiki/InputGeneric)
+*Implements:* [InputGeneric](https://github.com/Hyomoto/FAST/wiki/InputGeneric)
 
-Converts mouse inputs into a format used by [InputDevice](https://github.com/Hyomoto/FASTv33/wiki/InputDevice).
+Converts mouse inputs into a format used by [InputDevice](https://github.com/Hyomoto/FAST/wiki/InputDevice).
 ```GML
 // no example
 ```

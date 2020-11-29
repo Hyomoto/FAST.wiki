@@ -1,7 +1,7 @@
 |Jump To|[`Go Back`](Scripting-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## ScriptParser( string )
-*Implements:* [Parser](https://github.com/Hyomoto/FASTv33/wiki/Parser)
+*Implements:* [Parser](https://github.com/Hyomoto/FAST/wiki/Parser)
 
 No description.
 ```GML

@@ -1,7 +1,7 @@
 |Jump To|[`Go Back`](Scripting-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## Script()
-*Implements:* [DsChain](https://github.com/Hyomoto/FASTv33/wiki/DsChain)
+*Implements:* [DsChain](https://github.com/Hyomoto/FAST/wiki/DsChain)
 
 No description.
 ```GML

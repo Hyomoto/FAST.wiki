@@ -1,7 +1,7 @@
 |Jump To|[`Go Back`](Input-Handling-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## InputCombo( InputGeneric... )
-*Implements:* [InputGeneric](https://github.com/Hyomoto/FASTv33/wiki/InputGeneric)
+*Implements:* [InputGeneric](https://github.com/Hyomoto/FAST/wiki/InputGeneric)
 
 Returns true when
 ```GML

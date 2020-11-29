@@ -1,7 +1,7 @@
 |Jump To|[`Go Back`](Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## ArrayNumber( array/size, default )
-*Implements:* [Array](https://github.com/Hyomoto/FASTv33/wiki/Array)
+*Implements:* [Array](https://github.com/Hyomoto/FAST/wiki/Array)
 
 An array that specializes in dealing with numbers. _array = new Array( [ 10, 20, 30 ] );  show_debug_message( _array.sum() );
 ```GML

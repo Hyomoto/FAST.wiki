@@ -1,7 +1,7 @@
 |Jump To|[`Go Back`]()|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## PointerSimpleMouse( _shape )
-*Implements:* [PointerInterface](https://github.com/Hyomoto/FASTv33/wiki/PointerInterface)
+*Implements:* [PointerInterface](https://github.com/Hyomoto/FAST/wiki/PointerInterface)
 
 No description.
 ```GML

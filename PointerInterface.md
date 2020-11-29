@@ -3,14 +3,14 @@
 >## PointerInterface( shape )
 *Implements:* None
 
-An abstract interface for building pointers, see [PointerSimpleMouse](https://github.com/Hyomoto/FASTv33/wiki/PointerSimpleMouse) for an example of how to extend it into a concrete implementation.
+An abstract interface for building pointers, see [PointerSimpleMouse](https://github.com/Hyomoto/FAST/wiki/PointerSimpleMouse) for an example of how to extend it into a concrete implementation.
 ```GML
 // no example
 ```
 ## Arguments
 |Name|Type|Purpose|
 |---|---|---|
-|shape|`[InputShape](https://github.com/Hyomoto/FASTv33/wiki/InputShape)`|The shape of this input interface|
+|shape|`[InputShape](https://github.com/Hyomoto/FAST/wiki/InputShape)`|The shape of this input interface|
 
 ## Methods
 |Jump To|[`top`](#)|[**change_state**](#change_state-_state-_event-_x-_y-)|[**update**](#update-_x-_y-_force-)|[**draw**](#draw-_x-_y-)|[**is**](#is-name-)|
