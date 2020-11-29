@@ -1,4 +1,4 @@
-|Jump To|[`back`](https://github.com/Hyomoto/FASTv33/wiki/Manual)|[Overview](#module-overview)|[Contents](#contents)|[Macros](#macros)|[Index](https://github.com/Hyomoto/FASTv33/wiki/Scripting-Index)|
+|Jump To|[`back`](Manual)|[Overview](#module-overview)|[Contents](#contents)|[Macros](#macros)|[Index](Scripting-Index)|
 |---|---|---|---|---|---|
 ## Module Overview
 The FAST scripting system utilizes external text files to write code which can be executed in game. Scripts can contain commands and logical operations, but also support plain-text parsing for passing information into the game, and wait commands which will halt script processing. Additionally, scripts can be written as functions which behave more like internal functions, and support passing arguments by name.
