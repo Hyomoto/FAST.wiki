@@ -11,9 +11,9 @@
 [Releases](https://github.com/Hyomoto/FASTv33/releases)
 
 ***
-[Manual](https://github.com/Hyomoto/FASTv33/wiki/Manual)
-* [Core](https://github.com/Hyomoto/FASTv33/wiki/Core)
-* [Database](https://github.com/Hyomoto/FASTv33/wiki/Database)
-* [Render](https://github.com/Hyomoto/FASTv33/wiki/Render)
-* [Input Handling](https://github.com/Hyomoto/FASTv33/wiki/Input-Handling)
-* [Scripting](https://github.com/Hyomoto/FASTv33/wiki/Scripting)
+[Manual](Manual)
+* [Core](Core)
+* [Database](Database)
+* [Render](Render)
+* [Input](Input-Handling)
+* [Scripting](Scripting)
