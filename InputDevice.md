@@ -13,7 +13,7 @@ Creates a new input device with the given input characteristics. While most name
 |inputs...|`string`|The names of the inputs to create on this InputDevice.|
 
 ## Methods
-|Jump To|[`top`](#)|[**__add_input**](#__add_input-index-_index-)|[**is**](#is-name-)|
+|Jump To|[`top`](#)|[**__add_input**](#__add_input-index-_index-)|[**is**](#is-type-)|
 |---|---|---|---|
 > ### __add_input( index, _index )
 *Returns:* N/A `undefined`
@@ -24,11 +24,11 @@ Creates a new input device with the given input characteristics. While most name
 
 While the normal way of declaring inputs is to do so when the InputDevice is created, calling add_input() after creation will create the specified input.
 ***
-> ### is( name )
+> ### is( type )
 *Returns:* boolean (`true` or `false`)
 |Name|Type|Purpose|
 |---|---|---|
-|name|``|: "type", type : "Constructor", desc : "The Constructor to compare this against." }|
+|type|`Constructor`|The Constructor to compare this against.|
 
 Returns `true` if the provided type is InputDevice.
 ***

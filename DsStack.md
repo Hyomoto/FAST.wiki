@@ -17,7 +17,7 @@ show_debug_message( stack.pop() );
 |values...|`mixed`|The initial values to be pushed to the stack.|
 
 ## Methods
-|Jump To|[`top`](#)|[**push**](#push-values...-)|[**top**](#top-values...-)|[**pop**](#pop-values...-)|[**copy**](#copy)|[**is**](#is-name-)|
+|Jump To|[`top`](#)|[**push**](#push-values...-)|[**top**](#top-values...-)|[**pop**](#pop-values...-)|[**copy**](#copy)|[**is**](#is-type-)|
 |---|---|---|---|---|---|---|
 > ### push( values... )
 *Returns:* N/A `undefined`
@@ -51,11 +51,11 @@ show_debug_message( stack.pop() );
 
 Returns a copy of this DsStack.
 ***
-> ### is( name )
+> ### is( type )
 *Returns:* boolean (`true` or `false`)
 |Name|Type|Purpose|
 |---|---|---|
-|name|``|: "type", type : "Constructor", desc : "The Constructor to compare this against." }|
+|type|`Constructor`|The Constructor to compare this against.|
 
 Returns `true` if the provided type is DsStack.
 ***

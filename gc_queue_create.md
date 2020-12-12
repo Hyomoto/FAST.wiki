@@ -3,7 +3,7 @@
 >## gc_queue_create()
 *Returns:* N/A `undefined`
 
-
+Creates a new queue and returns a struct containing it.  If this struct is lost, the data structure will be cleaned up also.
 ```GML
 // no example
 ```

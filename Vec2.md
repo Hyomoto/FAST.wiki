@@ -17,7 +17,7 @@ var _vec2 = new Vec2( 32, 20 );
 ## Methods
 |Jump To|[`top`](#)|[**set**](#set-x-y-)|[**len**](#len)|[**lensqr**](#lensqr)|[**add**](#add-Vec2-)|[**multiply**](#multiply-Vec2-)|[**divide**](#divide-Vec2-)|[**dot**](#dot-Vec2-)|[**cross**](#cross-Vec2-)|[**dist_to**](#dist_to-Vec2-)|
 |---|---|---|---|---|---|---|---|---|---|---|
-[**dist_to_sqr**](#dist_to_sqr-Vec2-)|[**normalize**](#normalize)|[**toArray**](#toArray)|[**toString**](#toString)|[**is**](#is-name-)|
+[**dist_to_sqr**](#dist_to_sqr-Vec2-)|[**normalize**](#normalize)|[**toArray**](#toArray)|[**toString**](#toString)|[**is**](#is-type-)|
 > ### set( x, y )
 *Returns:* N/A `undefined`
 |Name|Type|Purpose|
@@ -123,11 +123,11 @@ Returns this vector as an array.
 
 Returns this vector as a comma-separated string value pair.
 ***
-> ### is( name )
+> ### is( type )
 *Returns:* boolean (`true` or `false`)
 |Name|Type|Purpose|
 |---|---|---|
-|name|``|: "type", type : "Constructor", desc : "The Constructor to compare this against." }|
+|type|`Constructor`|The Constructor to compare this against.|
 
 Returns `true` if the provided type is Vec2.
 ***

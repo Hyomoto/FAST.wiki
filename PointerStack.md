@@ -20,7 +20,7 @@ pointer.add( new PointerSimpleMouse( new ShapeRectangle( 20, 20, 20, 20 ) );
 |height|`int`|none provided|
 
 ## Methods
-|Jump To|[`top`](#)|[**update**](#update-_x-_y-)|[**remove**](#remove-interface-)|[**add**](#add-interface-)|[**draw**](#draw-_x-_y-_color-)|[**is**](#is-name-)|
+|Jump To|[`top`](#)|[**update**](#update-_x-_y-)|[**remove**](#remove-interface-)|[**add**](#add-interface-)|[**draw**](#draw-_x-_y-_color-)|[**is**](#is-type-)|
 |---|---|---|---|---|---|---|
 > ### update( _x, _y )
 *Returns:* N/A `undefined`
@@ -57,11 +57,11 @@ Adds the specified interface to the stack.
 
 
 ***
-> ### is( name )
+> ### is( type )
 *Returns:* boolean (`true` or `false`)
 |Name|Type|Purpose|
 |---|---|---|
-|name|``|: "type", type : "Constructor", desc : "The Constructor to compare this against." }|
+|type|`Constructor`|The Constructor to compare this against.|
 
 Returns `true` if the provided type is PointerStack.
 ***

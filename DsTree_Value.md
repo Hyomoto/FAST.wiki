@@ -13,7 +13,7 @@ No description.
 |value|`undef`|none provided|
 
 ## Methods
-|Jump To|[`top`](#)|[**destroy**](#destroy)|[**copy**](#copy-_target-)|[**lock**](#lock)|[**unlock**](#unlock)|[**is**](#is-name-)|[**toString**](#toString)|
+|Jump To|[`top`](#)|[**destroy**](#destroy)|[**copy**](#copy-_target-)|[**lock**](#lock)|[**unlock**](#unlock)|[**is**](#is-type-)|[**toString**](#toString)|
 |---|---|---|---|---|---|---|---|
 > ### destroy()
 *Returns:* N/A `undefined`
@@ -47,11 +47,11 @@ No description.
 
 
 ***
-> ### is( name )
+> ### is( type )
 *Returns:* boolean (`true` or `false`)
 |Name|Type|Purpose|
 |---|---|---|
-|name|``|: "type", type : "Constructor", desc : "The Constructor to compare this against." }|
+|type|`Constructor`|The Constructor to compare this against.|
 
 Returns `true` if the provided type is DsTree_Value.
 ***

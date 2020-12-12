@@ -15,7 +15,7 @@ Creates a wrapper for GML's map data structure.  If using GMS2.3.1 or above, the
 ## Methods
 |Jump To|[`top`](#)|[**add**](#add-key-value-)|[**replace**](#replace-key-value-)|[**assume**](#assume-key-value-)|[**empty**](#empty)|[**size**](#size)|[**find**](#find-key-undefined-)|[**first**](#first)|[**next**](#next-_key-)|[**remove**](#remove-key-)|
 |---|---|---|---|---|---|---|---|---|---|---|
-[**destroy**](#destroy)|[**read**](#read-_string-)|[**copy**](#copy)|[**toArray**](#toArray)|[**toString**](#toString)|[**is**](#is-name-)|
+[**destroy**](#destroy)|[**read**](#read-_string-)|[**copy**](#copy)|[**toArray**](#toArray)|[**toString**](#toString)|[**is**](#is-type-)|
 > ### add( key, value )
 *Returns:* mixed
 |Name|Type|Purpose|
@@ -132,11 +132,11 @@ Returns the map as an array of values.
 
 Encodes the map as a string.
 ***
-> ### is( name )
+> ### is( type )
 *Returns:* boolean (`true` or `false`)
 |Name|Type|Purpose|
 |---|---|---|
-|name|``|: "type", type : "Constructor", desc : "The Constructor to compare this against." }|
+|type|`Constructor`|The Constructor to compare this against.|
 
 Returns `true` if the provided type is DsMap.
 ***

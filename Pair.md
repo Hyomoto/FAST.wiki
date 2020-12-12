@@ -17,7 +17,7 @@ show_debug_message( _pair.a + _pair.b );
 |b|`any`|The value of b|
 
 ## Methods
-|Jump To|[`top`](#)|[**equals**](#equals-a-b-)|[**is**](#is-name-)|
+|Jump To|[`top`](#)|[**equals**](#equals-a-b-)|[**is**](#is-type-)|
 |---|---|---|---|
 > ### equals( a, b )
 *Returns:* N/A `undefined`
@@ -28,11 +28,11 @@ show_debug_message( _pair.a + _pair.b );
 
 This method is used to compare two values against this pair to see if they match. This is a strict comparison, thus it will only return true if both a and b match the provided arguments.
 ***
-> ### is( name )
+> ### is( type )
 *Returns:* boolean (`true` or `false`)
 |Name|Type|Purpose|
 |---|---|---|
-|name|``|: "type", type : "Constructor", desc : "The Constructor to compare this against." }|
+|type|`Constructor`|The Constructor to compare this against.|
 
 Returns `true` if the provided type is Pair.
 ***

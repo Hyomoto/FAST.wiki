@@ -3,7 +3,7 @@
 >## gc_stack_create()
 *Returns:* N/A `undefined`
 
-
+Creates a new stack and returns a struct containing it.  If this struct is lost, the data structure will be cleaned up also.
 ```GML
 // no example
 ```

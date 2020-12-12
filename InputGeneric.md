@@ -13,7 +13,7 @@ An interface for creating new input sources. Contains a single method that is si
 |None|||
 
 ## Methods
-|Jump To|[`top`](#)|[**down**](#down)|[**is**](#is-name-)|
+|Jump To|[`top`](#)|[**down**](#down)|[**is**](#is-type-)|
 |---|---|---|---|
 > ### down()
 *Returns:* N/A `undefined`
@@ -23,11 +23,11 @@ An interface for creating new input sources. Contains a single method that is si
 
 Returns `true` if this input is being "pressed".
 ***
-> ### is( name )
+> ### is( type )
 *Returns:* boolean (`true` or `false`)
 |Name|Type|Purpose|
 |---|---|---|
-|name|``|: "type", type : "Constructor", desc : "The Constructor to compare this against." }|
+|type|`Constructor`|The Constructor to compare this against.|
 
 Returns `true` if the provided type is InputGeneric.
 ***

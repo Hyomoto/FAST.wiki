@@ -17,7 +17,7 @@ No description.
 ## Methods
 |Jump To|[`top`](#)|[**inherit**](#inherit)|[**execute_string**](#execute_string-_expression-)|[**execute**](#execute-_name-)|[**load_async**](#load_async-_filename-_reload-_period-_format-_sub-)|[**load**](#load-_filename-_reload-_format-_sub-)|[**log**](#log-_event-)|[**get_value**](#get_value-_key-)|[**set_value**](#set_value-_key-_value-)|[**get_queue**](#get_queue)|
 |---|---|---|---|---|---|---|---|---|---|---|
-[**set_queue**](#set_queue-_queue-)|[**proceed**](#proceed)|[**is_running**](#is_running)|[**is_waiting**](#is_waiting)|[**is**](#is-name-)|[**toString**](#toString)|
+[**set_queue**](#set_queue-_queue-)|[**proceed**](#proceed)|[**is_running**](#is_running)|[**is_waiting**](#is_waiting)|[**is**](#is-type-)|[**toString**](#toString)|
 > ### inherit()
 *Returns:* N/A `undefined`
 |Name|Type|Purpose|
@@ -130,11 +130,11 @@ No description.
 
 
 ***
-> ### is( name )
+> ### is( type )
 *Returns:* boolean (`true` or `false`)
 |Name|Type|Purpose|
 |---|---|---|
-|name|``|: "type", type : "Constructor", desc : "The Constructor to compare this against." }|
+|type|`Constructor`|The Constructor to compare this against.|
 
 Returns `true` if the provided type is ScriptEngine.
 ***

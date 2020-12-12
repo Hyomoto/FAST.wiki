@@ -13,7 +13,7 @@ An abstract interface for building pointers, see [PointerSimpleMouse](https://gi
 |shape|`[InputShape](https://github.com/Hyomoto/FAST/wiki/InputShape)`|The shape of this input interface|
 
 ## Methods
-|Jump To|[`top`](#)|[**change_state**](#change_state-_state-_event-_x-_y-)|[**update**](#update-_x-_y-_force-)|[**draw**](#draw-_x-_y-)|[**is**](#is-name-)|
+|Jump To|[`top`](#)|[**change_state**](#change_state-_state-_event-_x-_y-)|[**update**](#update-_x-_y-_force-)|[**draw**](#draw-_x-_y-)|[**is**](#is-type-)|
 |---|---|---|---|---|---|
 > ### change_state( _state, _event, _x, _y )
 *Returns:* N/A `undefined`
@@ -45,11 +45,11 @@ An abstract interface for building pointers, see [PointerSimpleMouse](https://gi
 
 
 ***
-> ### is( name )
+> ### is( type )
 *Returns:* boolean (`true` or `false`)
 |Name|Type|Purpose|
 |---|---|---|
-|name|``|: "type", type : "Constructor", desc : "The Constructor to compare this against." }|
+|type|`Constructor`|The Constructor to compare this against.|
 
 Returns `true` if the provided type is PointerInterface.
 ***

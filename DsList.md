@@ -15,7 +15,7 @@ No description.
 ## Methods
 |Jump To|[`top`](#)|[**add**](#add)|[**insert**](#insert-_value-_index-)|[**remove_value**](#remove_value-_value-)|[**remove_index**](#remove_index-_index-)|[**size**](#size)|[**empty**](#empty)|[**sort**](#sort-_ascending-)|[**swap**](#swap-_source_index-_target_index-)|[**find_value**](#find_value-_value-)|
 |---|---|---|---|---|---|---|---|---|---|---|
-[**find_index**](#find_index-_index-)|[**clear**](#clear)|[**toArray**](#toArray)|[**toString**](#toString)|[**is**](#is-name-)|
+[**find_index**](#find_index-_index-)|[**clear**](#clear)|[**toArray**](#toArray)|[**toString**](#toString)|[**is**](#is-type-)|
 > ### add()
 *Returns:* N/A `undefined`
 |Name|Type|Purpose|
@@ -122,11 +122,11 @@ Returns the structure as a array.
 
 Returns the structure as a string.
 ***
-> ### is( name )
+> ### is( type )
 *Returns:* boolean (`true` or `false`)
 |Name|Type|Purpose|
 |---|---|---|
-|name|``|: "type", type : "Constructor", desc : "The Constructor to compare this against." }|
+|type|`Constructor`|The Constructor to compare this against.|
 
 Returns `true` if the provided type is DsList.
 ***

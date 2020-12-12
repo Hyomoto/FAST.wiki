@@ -18,7 +18,7 @@ A generic file handling interface, should be inherited by new file types to ensu
 ## Methods
 |Jump To|[`top`](#)|[**reset**](#reset)|[**size**](#size)|[**exists**](#exists)|[**read**](#read)|[**peek**](#peek-_index-)|[**poke**](#poke-_index-_value-)|[**write**](#write-_value-)|[**remaining**](#remaining)|[**eof**](#eof)|
 |---|---|---|---|---|---|---|---|---|---|---|
-[**save**](#save)|[**close**](#close)|[**discard**](#discard)|[**clear**](#clear)|[**is**](#is-name-)|[**toArray**](#toArray)|[**toString**](#toString)|
+[**save**](#save)|[**close**](#close)|[**discard**](#discard)|[**clear**](#clear)|[**is**](#is-type-)|[**toArray**](#toArray)|[**toString**](#toString)|
 > ### reset()
 *Returns:* N/A `undefined`
 |Name|Type|Purpose|
@@ -124,11 +124,11 @@ Cleans up the internal structures so the File can be garbage-collected safely.
 
 Clears the file, thus making it "empty".
 ***
-> ### is( name )
+> ### is( type )
 *Returns:* boolean (`true` or `false`)
 |Name|Type|Purpose|
 |---|---|---|
-|name|``|: "type", type : "Constructor", desc : "The Constructor to compare this against." }|
+|type|`Constructor`|The Constructor to compare this against.|
 
 Returns `true` if the provided type is File.
 ***

@@ -18,7 +18,7 @@ while( walker.has_next() ) {
 |values...|`undef`|none provided|
 
 ## Methods
-|Jump To|[`top`](#)|[**start**](#start-at-)|[**has_next**](#has_next)|[**remaining**](#remaining)|[**next**](#next)|[**peek**](#peek)|[**copy**](#copy)|[**is**](#is-name-)|
+|Jump To|[`top`](#)|[**start**](#start-at-)|[**has_next**](#has_next)|[**remaining**](#remaining)|[**next**](#next)|[**peek**](#peek)|[**copy**](#copy)|[**is**](#is-type-)|
 |---|---|---|---|---|---|---|---|---|
 > ### start( at )
 *Returns:* N/A `undefined`
@@ -68,11 +68,11 @@ Returns the value at the current read position without advancing it
 
 Returns a copy of this DsWalkable.
 ***
-> ### is( name )
+> ### is( type )
 *Returns:* boolean (`true` or `false`)
 |Name|Type|Purpose|
 |---|---|---|
-|name|``|: "type", type : "Constructor", desc : "The Constructor to compare this against." }|
+|type|`Constructor`|The Constructor to compare this against.|
 
 Returns `true` if the provided type is DsWalkable.
 ***

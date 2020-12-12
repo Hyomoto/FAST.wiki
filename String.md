@@ -14,7 +14,7 @@ var _string = new String( "Hello World!" );
 |string|`string`|Sets the initial contents of this String|
 
 ## Methods
-|Jump To|[`top`](#)|[**size**](#size)|[**set**](#set-string-)|[**draw**](#draw-_x-_y-_font-_color-)|[**draw_ext**](#draw_ext-_x-_y-_font-_color-_halign-_valign-)|[**width**](#width-_font-)|[**height**](#height-_font-)|[**is**](#is-name-)|[**toArray**](#toArray)|[**toString**](#toString)|
+|Jump To|[`top`](#)|[**size**](#size)|[**set**](#set-string-)|[**draw**](#draw-_x-_y-_font-_color-)|[**draw_ext**](#draw_ext-_x-_y-_font-_color-_halign-_valign-)|[**width**](#width-_font-)|[**height**](#height-_font-)|[**is**](#is-type-)|[**toArray**](#toArray)|[**toString**](#toString)|
 |---|---|---|---|---|---|---|---|---|---|---|
 
 > ### size()
@@ -73,11 +73,11 @@ returns the number of characters in the String
 
 
 ***
-> ### is( name )
+> ### is( type )
 *Returns:* boolean (`true` or `false`)
 |Name|Type|Purpose|
 |---|---|---|
-|name|``|: "type", type : "Constructor", desc : "The Constructor to compare this against." }|
+|type|`Constructor`|The Constructor to compare this against.|
 
 Returns `true` if the provided type is String.
 ***

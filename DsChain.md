@@ -13,7 +13,7 @@ inheritable template, provides a standardized interface for dealing with linked 
 |None|||
 
 ## Methods
-|Jump To|[`top`](#)|[**ChainLink**](#ChainLink-value-)|[**clear**](#clear)|[**empty**](#empty)|[**size**](#size)|[**copy**](#copy-the-the-the-)|[**toArray**](#toArray)|[**toString**](#toString-divider-)|[**is**](#is-name-)|
+|Jump To|[`top`](#)|[**ChainLink**](#ChainLink-value-)|[**clear**](#clear)|[**empty**](#empty)|[**size**](#size)|[**copy**](#copy-the-the-the-)|[**toArray**](#toArray)|[**toString**](#toString-divider-)|[**is**](#is-type-)|
 |---|---|---|---|---|---|---|---|---|---|
 > ### ChainLink( value )
 *Returns:* ChainLink
@@ -73,11 +73,11 @@ Returns the structure as a array.
 
 Returns a comma-separated string(by default) of all values in the array.
 ***
-> ### is( name )
+> ### is( type )
 *Returns:* boolean (`true` or `false`)
 |Name|Type|Purpose|
 |---|---|---|
-|name|``|: "type", type : "Constructor", desc : "The Constructor to compare this against." }|
+|type|`Constructor`|The Constructor to compare this against.|
 
 Returns `true` if the provided type is DsChain.
 ***

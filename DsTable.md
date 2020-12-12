@@ -15,7 +15,7 @@ No description.
 ## Methods
 |Jump To|[`top`](#)|[**add**](#add-_key-_value-)|[**empty**](#empty)|[**size**](#size)|[**find_value_by_key**](#find_value_by_key-key-*undefined-)|[**find_key_by_value**](#find_key_by_value-_value-)|[**find_index_by_value**](#find_index_by_value-_value-)|[**find_value_by_index**](#find_value_by_index-_index-)|[**replace_by_key**](#replace_by_key-_key-_value-)|[**replace_by_index**](#replace_by_index-_index-_value-)|
 |---|---|---|---|---|---|---|---|---|---|---|
-[**first_key**](#first_key)|[**next_key**](#next_key-_key-)|[**remove_by_key**](#remove_by_key-_key-)|[**remove_by_index**](#remove_by_index-_index-)|[**destroy**](#destroy)|[**toArray**](#toArray)|[**toString**](#toString)|[**is**](#is-name-)|
+[**first_key**](#first_key)|[**next_key**](#next_key-_key-)|[**remove_by_key**](#remove_by_key-_key-)|[**remove_by_index**](#remove_by_index-_index-)|[**destroy**](#destroy)|[**toArray**](#toArray)|[**toString**](#toString)|[**is**](#is-type-)|
 > ### add( _key, _value )
 *Returns:* N/A `undefined`
 |Name|Type|Purpose|
@@ -148,11 +148,11 @@ Returns the structure as a array.
 
 Returns the structure as a string.
 ***
-> ### is( name )
+> ### is( type )
 *Returns:* boolean (`true` or `false`)
 |Name|Type|Purpose|
 |---|---|---|
-|name|``|: "type", type : "Constructor", desc : "The Constructor to compare this against." }|
+|type|`Constructor`|The Constructor to compare this against.|
 
 Returns `true` if the provided type is DsTable.
 ***

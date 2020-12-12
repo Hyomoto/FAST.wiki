@@ -13,7 +13,7 @@ No description.
 |None|||
 
 ## Methods
-|Jump To|[`top`](#)|[**inside**](#inside-_x-_y-)|[**is**](#is-name-)|
+|Jump To|[`top`](#)|[**inside**](#inside-_x-_y-)|[**is**](#is-type-)|
 |---|---|---|---|
 > ### inside( _x, _y )
 *Returns:* N/A `undefined`
@@ -24,11 +24,11 @@ No description.
 
 
 ***
-> ### is( name )
+> ### is( type )
 *Returns:* boolean (`true` or `false`)
 |Name|Type|Purpose|
 |---|---|---|
-|name|``|: "type", type : "Constructor", desc : "The Constructor to compare this against." }|
+|type|`Constructor`|The Constructor to compare this against.|
 
 Returns `true` if the provided type is Shape.
 ***

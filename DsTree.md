@@ -20,7 +20,7 @@ show_debug_message( tree.get( "branch.value" ) );
 ## Methods
 |Jump To|[`top`](#)|[**seek**](#seek-_path-)|[**lock**](#lock-_path-)|[**unlock**](#unlock-_path-)|[**destroy**](#destroy)|[**size**](#size-_links-)|[**get**](#get-_path-_undefined-)|[**set**](#set-_path-_value-_type-)|[**copy**](#copy-_target-)|[**remove**](#remove-_key-)|
 |---|---|---|---|---|---|---|---|---|---|---|
-[**is**](#is-name-)|[**toString**](#toString)|
+[**is**](#is-type-)|[**toString**](#toString)|
 > ### seek( _path )
 *Returns:* N/A `undefined`
 |Name|Type|Purpose|
@@ -96,11 +96,11 @@ show_debug_message( tree.get( "branch.value" ) );
 
 
 ***
-> ### is( name )
+> ### is( type )
 *Returns:* boolean (`true` or `false`)
 |Name|Type|Purpose|
 |---|---|---|
-|name|``|: "type", type : "Constructor", desc : "The Constructor to compare this against." }|
+|type|`Constructor`|The Constructor to compare this against.|
 
 Returns `true` if the provided type is DsTree.
 ***
