@@ -1,11 +1,18 @@
-|Jump To|[`Go Back`](Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
+|Jump To|[`Go Back`](undefined)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
 |---|---|---|---|---|
 >## FileText( filename, read_only?, new? )
-*Implements:* [File](https://github.com/Hyomoto/FAST/wiki/File)
+*Implements:* [File](File)
 
 Used for creating, reading and saving text files. Files are written on a per-line basis, and calling read() will return the next line in the file.
 ```GML
-// no example
+
+var _file = new FileText("hello.txt", false, true )
+
+_file.write("Hello World!")
+_file.close();
+```
+```
+Output: Writes Hello World to a text file and saves it as "hello.txt"
 ```
 ## Arguments
 |Name|Type|Purpose|
