@@ -22,19 +22,24 @@ Output: Writes Hello World to a text file and saves it as "hello.txt"
 |new?|`bool`|optional: whether this file should be blank. Default: false|
 
 ## Methods
-|Jump To|[`top`](#)|[**save**](#save-append-)|
+|Jump To|[`top`](#)|[write](#write)|[save](#save)|
+|---|---|---|---|
+> ### write( _value )
+|Name|Type|Purpose|
 |---|---|---|
+|_value|`undef`|No description|
+
+Writes the given value to the end of the file.
+***
 > ### save( append )
-*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |append|`bool`|Whether to append or rewrite the file.|
 
-Saves the file to disk.  If append is `true`, entries will be appended after the last position the file was written from.
+Saves the file to disk.  If append is `true`, entries will be appended after the last position
 ***
 
 ## Variables
 |Jump To|[`top`](#)|
 |---|---|
-
-No variables defined.
+* name - No description.
