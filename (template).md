@@ -1,158 +1,122 @@
-|Jump To|[`Go Back`](undefined)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
-|---|---|---|---|---|
+|Jump To|[`Go Back`](undefined)|[Methods](#methods)|[Abstract](#abstract)|[Variables](#Variables)|
+|---|---|-|-|-|
 >## __IterableList__(  )
 *Implements:* [__Struct__](__Struct__)
 
 IterableList is a template for building iterable lists.  This allows them to be used in a consistent way throughout the library and your program.  If you wish to create your own implementation, simply inherit it and overload the first seven methods.
-## Arguments
-|Name|Type|Purpose|
-|---|---|---|
 
 ## Methods
-|Jump To|[`top`](#)|[**index**](#index-i-)|[**next**](#next-i-)|[**push**](#push-v-)|[**insert**](#insert-i-v-)|[**replace**](#replace-i-v-)|[**pop**](#pop-i-)|[**clear**](#clear-)|[**size**](#size-)|[**swap**](#swap-first-second-)|[**remove**](#remove-value-)|[**count**](#count-value-Counts-)|[**filter**](#filter-key-func-)|[**sort**](#sort-sorttype_or_function-)|[**unique**](#unique-func-)|[**union**](#union-list-func-)|[**intersection**](#intersection-func-_f-)|[**difference**](#difference-func-_f-)|[**reverse**](#reverse-)|[**shuffle**](#shuffle-_rand-)|[**find**](#find-value...-func-)|[**contains**](#contains-value...-_f-)|[**copy**](#copy-)|[**is_empty**](#is_empty-)|[**remove_duplicates**](#remove_duplicates-_false-)|[**order**](#order-_sort_or_func-)|[**from_array**](#from_array-_a-)|[**to_array**](#to_array-func-)|[**from_JSON**](#from_json-JSON_string-)|[**to_JSON**](#to_json-)|[**toString**](#tostring-)|[**__Search**](#__search-_value-_func-)|
-|---|---|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|
-> ### index( i )
-|Name|Type|Purpose|
-|---|---|---|
-|i|`undef`|No description|
-
-No description.
-***
-> ### next( i )
-|Name|Type|Purpose|
-|---|---|---|
-|i|`undef`|No description|
-
-No description.
-***
-> ### push( v )
-|Name|Type|Purpose|
-|---|---|---|
-|v|`undef`|No description|
-
-No description.
-***
-> ### insert( i, v )
-|Name|Type|Purpose|
-|---|---|---|
-|i|`undef`|No description|
-|v|`undef`|No description|
-
-No description.
-***
-> ### replace( i, v )
-|Name|Type|Purpose|
-|---|---|---|
-|i|`undef`|No description|
-|v|`undef`|No description|
-
-No description.
-***
-> ### pop( i )
-|Name|Type|Purpose|
-|---|---|---|
-|i|`undef`|No description|
-
-No description.
-***
-> ### clear(  )
-|Name|Type|Purpose|
-|---|---|---|
-|None|||
-
-No description.
-***
-> ### size(  )
-|Name|Type|Purpose|
-|---|---|---|
-|None|||
-
-No description.
-***
+|Jump To|[`top`](#)|[**swap**](#swap-first-second-)|[**remove**](#remove-value-)|[**count**](#count-value-)|[**filter**](#filter-key-func-)|[**sort**](#sort-sort_or_func-)|[**unique**](#unique-func-)|[**union**](#union-list-func-)|[**intersection**](#intersection-list-func-)|[**difference**](#difference-list-func-)|[**reverse**](#reverse-)|[**shuffle**](#shuffle-random-)|[**find**](#find-value...-func-)|[**contains**](#contains-value...-func-)|[**copy**](#copy-)|[**is_empty**](#is_empty-)|[**no_duplicates**](#no_duplicates-false-)|[**order**](#order-sort_or_func-)|[**from_array**](#from_array-array-)|[**to_array**](#to_array-func-)|[**from_JSON**](#from_json-JSON_string-)|[**to_JSON**](#to_json-)|[**toString**](#tostring-)|
+|---|---|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|
 > ### swap( first, second )
+*Throws:* [InvalidArgumentType](#InvalidArgumentType)
 |Name|Type|Purpose|
 |---|---|---|
 |first|`int`|The first position|
 |second|`int`|The second position|
 
-Swaps the position of the two elements.
+Swaps the position of the first and second elements.
 ***
 > ### remove( value )
+*Returns:* `mixed` or [ValueNotFound](#ValueNotFound)
 |Name|Type|Purpose|
 |---|---|---|
 |value|`mixed`|The value to be removed|
 
 Removes the first item in the list that matches value.  If no such value exists, a ValueNotFound will be returned.
 ***
-> ### count( value, Counts )
+> ### count( value )
+*Returns:* [int](#int)
 |Name|Type|Purpose|
 |---|---|---|
 |value|`mixed`|The value to count|
-|Counts|`undef`|the number of occurences of value in the list.|
 
-No description.
+Counts the number of occurences of value in the list.
 ***
-> ### filter( key, func )
+> ### filter( key, *func )
+*Returns:* [__IterableList__](#__IterableList__)
+
+*Throws:* [InvalidArgumentType](#InvalidArgumentType)
 |Name|Type|Purpose|
 |---|---|---|
-|key|`mixed`|No description|
-|func|`method`|If true,|
+|key|`mixed`|The value you want to filter by|
+|*func|`method`|optional: If provided, will be used for sake of comparison|
 
-Returns a new (#LinkedList) containing all entires that match the key.  If func is defined, this value will be passed along with the index key.  Returning true will add that value to the final list.
+Returns a new __IterableList__ containing all entires that match the key.  If func is defined, this value will be passed along with the index key.  Returning true will add that value to the final list.
 ***
-> ### sort( sorttype_or_function )
+> ### sort( sort_or_func )
+*Returns:* [__IterableList__](#__IterableList__)
+
+*Throws:* [InvalidArgumentType](#InvalidArgumentType)
 |Name|Type|Purpose|
 |---|---|---|
-|sorttype_or_function|`undef`|The sort type (true for ascending, false for descending) or a function to use for sorting.|
+|sort_or_func|`Mixed`|The sort type logic to use|
 
-Sorts the list according to the given rules
+If sort_or_func is true, or no argument is provided, the list will be sorted in ascending order.  If false, it will use a descending order.  Otherwise, if a function is provided, that will determine the ordering in the list.  If an invalid argument is provided, InvalidArgumentType will be thrown.
 ***
 > ### unique( *func )
+*Returns:* [__IterableList__](#__IterableList__)
+
+*Throws:* [InvalidArgumentType](#InvalidArgumentType)
 |Name|Type|Purpose|
 |---|---|---|
 |*func|`method`|optional: A function to determine comparison|
 
-Returns a new (#$SELF$) containing all of the unique entires in this list.  If func is provided, the comparison will be done against the results of the function.  If this value is not a method, InvalidArgumentType will be thrown.
+Returns a new __IterableList__ containing all of the unique entires in this list.  If func is provided, the comparison will be done against the results of the function.  If this value is not a method, InvalidArgumentType will be thrown.
 ***
 > ### union( list, *func )
+*Returns:* [__IterableList__](#__IterableList__)
+
+*Throws:* [InvalidArgumentType](#InvalidArgumentType)
 |Name|Type|Purpose|
 |---|---|---|
 |list|`Mixed`|The list to combine with|
 |*func|`method`|optional: A function to determine comparison|
 
-Returns a new (#$SELF$) combining all unique entries in this list and list.  If func is provided, the comparison will be done against the results of the function.  If this value is not a method, InvalidArgumentType will be thrown.
+Returns a new __IterableList__ combining all unique entries in this list and list.  If func is provided, the comparison will be done against the results of the function.  If this value is not a method, InvalidArgumentType will be thrown.
 ***
-> ### intersection( *func, _f )
+> ### intersection( list, *func )
+*Returns:* [__IterableList__](#__IterableList__)
+
+*Throws:* [InvalidArgumentType](#InvalidArgumentType)
 |Name|Type|Purpose|
 |---|---|---|
+|list|`Mixed`|The list to intersect with|
 |*func|`method`|optional: A function to determine comparison|
-|_f|`undef`|No description|
 
-Returns a new (#$SELF$) containing all of the entries shared with list.  If func is provided, the comparison will be done against the results of the function.  If this value is not a method, InvalidArgumentType will be thrown.
+Returns a new __IterableList__ containing all of the entries shared with list.  If func is provided, the comparison will be done against the results of the function.  If this value is not a method, InvalidArgumentType will be thrown.
 ***
-> ### difference( *func, _f )
+> ### difference( list, *func )
+*Returns:* [__IterableList__](#__IterableList__)
+
+*Throws:* [InvalidArgumentType](#InvalidArgumentType)
 |Name|Type|Purpose|
 |---|---|---|
+|list|`Mixed`|The list to difference with|
 |*func|`method`|optional: A function to determine comparison|
-|_f|`undef`|No description|
 
-Returns a new (#$SELF$) containing all of the entires not in the list.  If func is provided, the comparison will be done against the results of the function.  If this value is not a method, InvalidArgumentType will be thrown.
+Returns a new __IterableList__ containing all of the entires not in the list.  If func is provided, the comparison will be done against the results of the function.  If this value is not a method, InvalidArgumentType will be thrown.
 ***
 > ### reverse(  )
+*Returns:* [__IterableList__](#__IterableList__)
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-Reverses the order of the internal elements
+Returns a new __IterableList__ containing all the elements of this list reversed.
 ***
-> ### shuffle( _rand )
+> ### shuffle( random )
+*Returns:* [__IterableList__](#__IterableList__)
 |Name|Type|Purpose|
 |---|---|---|
-|_rand|`undef`|No description|
+|random|`Randomizer`|optional: A randomizer to use for shuffling|
 
-Shuffles the elements of the array in a random order using a Fischer-Yates shuffle.
+Returns a new __IterableList__ with the elements of the list randomized using a Fischer-Yates shuffle. If a randomizer is provided, that will be used instead of the GMS random functions.
 ***
 > ### find( value..., *func )
+*Returns:* `mixed` or [ValueNotFound](#ValueNotFound)
+
+*Throws:* [InvalidArgumentType](#InvalidArgumentType)
 |Name|Type|Purpose|
 |---|---|---|
 |value...|`mixed`|The value to find|
@@ -160,50 +124,55 @@ Shuffles the elements of the array in a random order using a Fischer-Yates shuff
 
 Checks if the value exists in this list.  If it does not, a ValueNotFound error will be returned.  This can be check with the error_type() function.  If func is provided, the return of that function will be used for comparison.  If func is not a method, InvalidArgumentType will be thrown.
 ***
-> ### contains( value..., _f )
+> ### contains( value..., *func )
 |Name|Type|Purpose|
 |---|---|---|
 |value...|`mixed`|The value(s) to check for|
-|_f|`undef`|No description|
+|*func|`method`|optional: A function to determine comparison|
 
 Returns true if the list contains all of the given values
 ***
 > ### copy(  )
+*Returns:* [__IterableList__](#__IterableList__)
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-Returns a copy of this linked list
+Returns a copy of this __IterableList__
 ***
 > ### is_empty(  )
+*Returns:* `bool`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
 Returns if the list is empty
 ***
-> ### remove_duplicates( _false )
+> ### no_duplicates( false )
 |Name|Type|Purpose|
 |---|---|---|
-|_false|`undef`|No description|
+|false|`bool`|Whether or not to allow duplicates|
 
-If false, duplicates will not be added.
+If true, or a argument is not provided, duplicates will not be added to the list.
 ***
-> ### order( _sort_or_func )
+> ### order( sort_or_func )
 |Name|Type|Purpose|
 |---|---|---|
-|_sort_or_func|`undef`|No description|
+|sort_or_func|`Mixed`|The sorting method to use|
 
-If true, list will be sorted on push.
+If sort_or_func is true, or no argument is provided, the list will be ordered in ascending fashion.  If false, it will use a descending order.  Otherwise, if a function is provided, that will determine the ordering in the list.
 ***
-> ### from_array( _a )
+> ### from_array( array )
 |Name|Type|Purpose|
 |---|---|---|
-|_a|`undef`|No description|
+|array|`array`|An array of values|
 
-Populates this structure with values from the given array
+Populates this structure with values from the provided array.
 ***
 > ### to_array( *func )
+*Returns:* `array`
+
+*Throws:* [InvalidArgumentType](#InvalidArgumentType)
 |Name|Type|Purpose|
 |---|---|---|
 |*func|`method`|If provided, is used to populate the array.|
@@ -211,6 +180,9 @@ Populates this structure with values from the given array
 Returns this list as an array.  If func is defined, the value is passed into the function and the return is written instead.  If func is provided, but not a method, InvalidArgumentType is thrown.
 ***
 > ### from_JSON( JSON_string )
+*Returns:* `self`
+
+*Throws:* [InvalidArgumentType](#InvalidArgumentType), [UnexpectedTypeMismatch](#UnexpectedTypeMismatch)
 |Name|Type|Purpose|
 |---|---|---|
 |JSON_string|`string`|The string to convert into a list|
@@ -225,25 +197,65 @@ Takes the provided string and uses it to populate the list.  If a string is not 
 Returns this list as a JSON string
 ***
 > ### toString(  )
+*Returns:* `string`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
 Converts this structure into a string and returns it.
 ***
-> ### __Search( _value, _func )
-|Name|Type|Purpose|
-|---|---|---|
-|_value|`undef`|No description|
-|_func|`undef`|No description|
 
-No description.
+## Abstract
+|Jump To|[`top`](#)|
+|---|---|
+> ### index( i )
+
+Retrieves the value at the given index and sets the traversal pointer
 ***
+
+> ### next( i )
+
+Returns the next value in the list, or EOL if the end has been reached
+***
+
+> ### push( v )
+
+Adds the given values to the list
+***
+
+> ### insert( i, v )
+
+Inserts the value at the given index
+***
+
+> ### replace( i, v )
+
+Replaces the element at the given index with the new value
+***
+
+> ### pop( i )
+
+Pops the last value off the list, or the index if provided
+***
+
+> ### clear(  )
+
+Clears the list
+***
+
+> ### size(  )
+
+Returns the size of the list
+***
+
 
 ## Variables
 |Jump To|[`top`](#)|
 |---|---|
-* static - No description.
-* __Dupes - No description.
-* __Self - No description.
-* __OrderedBy - No description.
+
+|Name|Type|Initial|Purpose|
+|---|---|---|---|
+|EOL|`id`|constant|The pointer that is returned when the end of list is reached|
+|__Dupes|`bool`| true|Whether or not this __IterableList__ will accept duplicates|
+|__Self|`int`|script_index|A pointer to the asset this struct was created from|
+|__OrderedBy|`method`| undefined|The function used to perform ordered insertions|
