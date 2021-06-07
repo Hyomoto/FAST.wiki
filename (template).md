@@ -26,7 +26,7 @@ Swaps the position of the first and second elements.
 Removes the first item in the list that matches value.  If no such value exists, a ValueNotFound will be returned.
 ***
 > ### count( value )
-*Returns:* [int](int)
+*Returns:* `int`
 |Name|Type|Purpose|
 |---|---|---|
 |value|`mixed`|The value to count|
@@ -50,7 +50,7 @@ Returns a new __IterableList__ containing all entires that match the key.  If fu
 *Throws:* [InvalidArgumentType](InvalidArgumentType)
 |Name|Type|Purpose|
 |---|---|---|
-|sort_or_func|`Mixed`|The sort type logic to use|
+|sort_or_func|`mixed`|The sort type logic to use|
 
 If sort_or_func is true, or no argument is provided, the list will be sorted in ascending order.  If false, it will use a descending order.  Otherwise, if a function is provided, that will determine the ordering in the list.  If an invalid argument is provided, InvalidArgumentType will be thrown.
 ***
@@ -70,7 +70,7 @@ Returns a new __IterableList__ containing all of the unique entires in this list
 *Throws:* [InvalidArgumentType](InvalidArgumentType)
 |Name|Type|Purpose|
 |---|---|---|
-|list|`Mixed`|The list to combine with|
+|list|`mixed`|The list to combine with|
 |*func|`method`|optional: A function to determine comparison|
 
 Returns a new __IterableList__ combining all unique entries in this list and list.  If func is provided, the comparison will be done against the results of the function.  If this value is not a method, InvalidArgumentType will be thrown.
@@ -81,7 +81,7 @@ Returns a new __IterableList__ combining all unique entries in this list and lis
 *Throws:* [InvalidArgumentType](InvalidArgumentType)
 |Name|Type|Purpose|
 |---|---|---|
-|list|`Mixed`|The list to intersect with|
+|list|`mixed`|The list to intersect with|
 |*func|`method`|optional: A function to determine comparison|
 
 Returns a new __IterableList__ containing all of the entries shared with list.  If func is provided, the comparison will be done against the results of the function.  If this value is not a method, InvalidArgumentType will be thrown.
@@ -92,7 +92,7 @@ Returns a new __IterableList__ containing all of the entries shared with list.  
 *Throws:* [InvalidArgumentType](InvalidArgumentType)
 |Name|Type|Purpose|
 |---|---|---|
-|list|`Mixed`|The list to difference with|
+|list|`mixed`|The list to difference with|
 |*func|`method`|optional: A function to determine comparison|
 
 Returns a new __IterableList__ containing all of the entires not in the list.  If func is provided, the comparison will be done against the results of the function.  If this value is not a method, InvalidArgumentType will be thrown.
@@ -109,7 +109,7 @@ Returns a new __IterableList__ containing all the elements of this list reversed
 *Returns:* [__IterableList__](__IterableList__)
 |Name|Type|Purpose|
 |---|---|---|
-|random|`Randomizer`|optional: A randomizer to use for shuffling|
+|random|[Randomizer](randomizer)|optional: A randomizer to use for shuffling|
 
 Returns a new __IterableList__ with the elements of the list randomized using a Fischer-Yates shuffle. If a randomizer is provided, that will be used instead of the GMS random functions.
 ***
@@ -158,7 +158,7 @@ If true, or a argument is not provided, duplicates will not be added to the list
 > ### order( sort_or_func )
 |Name|Type|Purpose|
 |---|---|---|
-|sort_or_func|`Mixed`|The sorting method to use|
+|sort_or_func|`mixed`|The sorting method to use|
 
 If sort_or_func is true, or no argument is provided, the list will be ordered in ascending fashion.  If false, it will use a descending order.  Otherwise, if a function is provided, that will determine the ordering in the list.
 ***
@@ -255,7 +255,7 @@ Returns the size of the list
 
 |Name|Type|Initial|Purpose|
 |---|---|---|---|
-|EOL|`id`|constant|The pointer that is returned when the end of list is reached|
-|__Dupes|`bool`| true|Whether or not this __IterableList__ will accept duplicates|
-|__Self|`int`|script_index|A pointer to the asset this struct was created from|
-|__OrderedBy|`method`| undefined|The function used to perform ordered insertions|
+|EOL|``struct``|constant|The pointer that is returned when the end of list is reached|
+|__Dupes|``bool``| true|Whether or not this __IterableList__ will accept duplicates|
+|__Self|``int``|script_index|A pointer to the asset this struct was created from|
+|__OrderedBy|``method``| undefined|The function used to perform ordered insertions|
