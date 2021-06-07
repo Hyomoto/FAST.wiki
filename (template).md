@@ -9,7 +9,7 @@ IterableList is a template for building iterable lists.  This allows them to be 
 |Jump To|[`top`](#)|[**swap**](#swap-first-second-)|[**remove**](#remove-value-)|[**count**](#count-value-)|[**filter**](#filter-key-func-)|[**sort**](#sort-sort_or_func-)|[**unique**](#unique-func-)|[**union**](#union-list-func-)|[**intersection**](#intersection-list-func-)|[**difference**](#difference-list-func-)|[**reverse**](#reverse-)|[**shuffle**](#shuffle-random-)|[**find**](#find-value...-func-)|[**contains**](#contains-value...-func-)|[**copy**](#copy-)|[**is_empty**](#is_empty-)|[**no_duplicates**](#no_duplicates-false-)|[**order**](#order-sort_or_func-)|[**from_array**](#from_array-array-)|[**to_array**](#to_array-func-)|[**from_JSON**](#from_json-JSON_string-)|[**to_JSON**](#to_json-)|[**toString**](#tostring-)|
 |---|---|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|
 > ### swap( first, second )
-*Throws:* [InvalidArgumentType](#InvalidArgumentType)
+*Throws:* [InvalidArgumentType](InvalidArgumentType)
 |Name|Type|Purpose|
 |---|---|---|
 |first|`int`|The first position|
@@ -18,7 +18,7 @@ IterableList is a template for building iterable lists.  This allows them to be 
 Swaps the position of the first and second elements.
 ***
 > ### remove( value )
-*Returns:* `mixed` or [ValueNotFound](#ValueNotFound)
+*Returns:* `mixed` or [ValueNotFound](ValueNotFound)
 |Name|Type|Purpose|
 |---|---|---|
 |value|`mixed`|The value to be removed|
@@ -26,7 +26,7 @@ Swaps the position of the first and second elements.
 Removes the first item in the list that matches value.  If no such value exists, a ValueNotFound will be returned.
 ***
 > ### count( value )
-*Returns:* [int](#int)
+*Returns:* [int](int)
 |Name|Type|Purpose|
 |---|---|---|
 |value|`mixed`|The value to count|
@@ -34,9 +34,9 @@ Removes the first item in the list that matches value.  If no such value exists,
 Counts the number of occurences of value in the list.
 ***
 > ### filter( key, *func )
-*Returns:* [__IterableList__](#__IterableList__)
+*Returns:* [__IterableList__](__IterableList__)
 
-*Throws:* [InvalidArgumentType](#InvalidArgumentType)
+*Throws:* [InvalidArgumentType](InvalidArgumentType)
 |Name|Type|Purpose|
 |---|---|---|
 |key|`mixed`|The value you want to filter by|
@@ -45,9 +45,9 @@ Counts the number of occurences of value in the list.
 Returns a new __IterableList__ containing all entires that match the key.  If func is defined, this value will be passed along with the index key.  Returning true will add that value to the final list.
 ***
 > ### sort( sort_or_func )
-*Returns:* [__IterableList__](#__IterableList__)
+*Returns:* [__IterableList__](__IterableList__)
 
-*Throws:* [InvalidArgumentType](#InvalidArgumentType)
+*Throws:* [InvalidArgumentType](InvalidArgumentType)
 |Name|Type|Purpose|
 |---|---|---|
 |sort_or_func|`Mixed`|The sort type logic to use|
@@ -55,9 +55,9 @@ Returns a new __IterableList__ containing all entires that match the key.  If fu
 If sort_or_func is true, or no argument is provided, the list will be sorted in ascending order.  If false, it will use a descending order.  Otherwise, if a function is provided, that will determine the ordering in the list.  If an invalid argument is provided, InvalidArgumentType will be thrown.
 ***
 > ### unique( *func )
-*Returns:* [__IterableList__](#__IterableList__)
+*Returns:* [__IterableList__](__IterableList__)
 
-*Throws:* [InvalidArgumentType](#InvalidArgumentType)
+*Throws:* [InvalidArgumentType](InvalidArgumentType)
 |Name|Type|Purpose|
 |---|---|---|
 |*func|`method`|optional: A function to determine comparison|
@@ -65,9 +65,9 @@ If sort_or_func is true, or no argument is provided, the list will be sorted in 
 Returns a new __IterableList__ containing all of the unique entires in this list.  If func is provided, the comparison will be done against the results of the function.  If this value is not a method, InvalidArgumentType will be thrown.
 ***
 > ### union( list, *func )
-*Returns:* [__IterableList__](#__IterableList__)
+*Returns:* [__IterableList__](__IterableList__)
 
-*Throws:* [InvalidArgumentType](#InvalidArgumentType)
+*Throws:* [InvalidArgumentType](InvalidArgumentType)
 |Name|Type|Purpose|
 |---|---|---|
 |list|`Mixed`|The list to combine with|
@@ -76,9 +76,9 @@ Returns a new __IterableList__ containing all of the unique entires in this list
 Returns a new __IterableList__ combining all unique entries in this list and list.  If func is provided, the comparison will be done against the results of the function.  If this value is not a method, InvalidArgumentType will be thrown.
 ***
 > ### intersection( list, *func )
-*Returns:* [__IterableList__](#__IterableList__)
+*Returns:* [__IterableList__](__IterableList__)
 
-*Throws:* [InvalidArgumentType](#InvalidArgumentType)
+*Throws:* [InvalidArgumentType](InvalidArgumentType)
 |Name|Type|Purpose|
 |---|---|---|
 |list|`Mixed`|The list to intersect with|
@@ -87,9 +87,9 @@ Returns a new __IterableList__ combining all unique entries in this list and lis
 Returns a new __IterableList__ containing all of the entries shared with list.  If func is provided, the comparison will be done against the results of the function.  If this value is not a method, InvalidArgumentType will be thrown.
 ***
 > ### difference( list, *func )
-*Returns:* [__IterableList__](#__IterableList__)
+*Returns:* [__IterableList__](__IterableList__)
 
-*Throws:* [InvalidArgumentType](#InvalidArgumentType)
+*Throws:* [InvalidArgumentType](InvalidArgumentType)
 |Name|Type|Purpose|
 |---|---|---|
 |list|`Mixed`|The list to difference with|
@@ -98,7 +98,7 @@ Returns a new __IterableList__ containing all of the entries shared with list.  
 Returns a new __IterableList__ containing all of the entires not in the list.  If func is provided, the comparison will be done against the results of the function.  If this value is not a method, InvalidArgumentType will be thrown.
 ***
 > ### reverse(  )
-*Returns:* [__IterableList__](#__IterableList__)
+*Returns:* [__IterableList__](__IterableList__)
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
@@ -106,7 +106,7 @@ Returns a new __IterableList__ containing all of the entires not in the list.  I
 Returns a new __IterableList__ containing all the elements of this list reversed.
 ***
 > ### shuffle( random )
-*Returns:* [__IterableList__](#__IterableList__)
+*Returns:* [__IterableList__](__IterableList__)
 |Name|Type|Purpose|
 |---|---|---|
 |random|`Randomizer`|optional: A randomizer to use for shuffling|
@@ -114,9 +114,9 @@ Returns a new __IterableList__ containing all the elements of this list reversed
 Returns a new __IterableList__ with the elements of the list randomized using a Fischer-Yates shuffle. If a randomizer is provided, that will be used instead of the GMS random functions.
 ***
 > ### find( value..., *func )
-*Returns:* `mixed` or [ValueNotFound](#ValueNotFound)
+*Returns:* `mixed` or [ValueNotFound](ValueNotFound)
 
-*Throws:* [InvalidArgumentType](#InvalidArgumentType)
+*Throws:* [InvalidArgumentType](InvalidArgumentType)
 |Name|Type|Purpose|
 |---|---|---|
 |value...|`mixed`|The value to find|
@@ -133,7 +133,7 @@ Checks if the value exists in this list.  If it does not, a ValueNotFound error 
 Returns true if the list contains all of the given values
 ***
 > ### copy(  )
-*Returns:* [__IterableList__](#__IterableList__)
+*Returns:* [__IterableList__](__IterableList__)
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
@@ -172,7 +172,7 @@ Populates this structure with values from the provided array.
 > ### to_array( *func )
 *Returns:* `array`
 
-*Throws:* [InvalidArgumentType](#InvalidArgumentType)
+*Throws:* [InvalidArgumentType](InvalidArgumentType)
 |Name|Type|Purpose|
 |---|---|---|
 |*func|`method`|If provided, is used to populate the array.|
@@ -182,7 +182,7 @@ Returns this list as an array.  If func is defined, the value is passed into the
 > ### from_JSON( JSON_string )
 *Returns:* `self`
 
-*Throws:* [InvalidArgumentType](#InvalidArgumentType), [UnexpectedTypeMismatch](#UnexpectedTypeMismatch)
+*Throws:* [InvalidArgumentType](InvalidArgumentType), [UnexpectedTypeMismatch](UnexpectedTypeMismatch)
 |Name|Type|Purpose|
 |---|---|---|
 |JSON_string|`string`|The string to convert into a list|
