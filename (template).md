@@ -3,7 +3,7 @@
 >## __IterableList__(  )
 *Implements:* [__Struct__](__Struct__)
 
-IterableList is a template for building iterable lists.  This allows them to be used in a consistent way throughout the library and your program.  If you wish to create your own implementation, simply inherit it and overload the first seven methods.
+This is an interface for building python-style lists. To make a new data structure, inherit this constructor and implement the first eight methods. IterableLists are compatible with one another, despite any underlying differences in structure choice.  They can be used as stacks, queues, unordered or ordered lists, and sets.  When used as an ordered list, binary search is used for insertion and traversal, but this behavior can be changed by overwriting __Search.
 
 ## Methods
 |Jump To|[`top`](#)|[**swap**](#swap-first-second-)|[**remove**](#remove-value-)|[**count**](#count-value-)|[**filter**](#filter-key-func-)|[**sort**](#sort-sort_or_func-)|[**unique**](#unique-func-)|[**union**](#union-list-func-)|[**intersection**](#intersection-list-func-)|[**difference**](#difference-list-func-)|[**reverse**](#reverse-)|[**shuffle**](#shuffle-random-)|[**find**](#find-value...-func-)|[**contains**](#contains-value...-func-)|[**copy**](#copy-)|[**is_empty**](#is_empty-)|[**no_duplicates**](#no_duplicates-false-)|[**order**](#order-sort_or_func-)|[**from_array**](#from_array-array-)|[**to_array**](#to_array-func-)|[**from_JSON**](#from_json-JSON_string-)|[**to_JSON**](#to_json-)|[**toString**](#tostring-)|
