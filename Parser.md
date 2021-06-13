@@ -1,118 +1,132 @@
-|Jump To|[`Go Back`](Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
-|---|---|---|---|---|
->## Parser()
-*Implements:* None
+|Jump To|[`Go Back`](undefined)|[Methods](#methods)|[Variables](#Variables)|
+|---|---|-|-|
+>## Parser(  )
+*Implements:* [__Struct__](__Struct__)
 
-Will break up strings based on white space, and allow them to be read from much like you would a text file. You can check if there is more to read, or request the new word in the string. Also serves as an interface for building use-case specific parsers such as the [ScriptParser](https://github.com/Hyomoto/FAST/wiki/ScriptParser).
+The parser is used to break apart strings based on character runs.  By default, it will uses spaces and tabs to break apart strings, but this can be changed by using the divider method.
 ```GML
+var _parser = new Parser().parse( "Hello.World!" )
 
-var _parser = new Parser().parse( "Hello World!" )
+_parser.divider(".");
 
-while( _parser.has_next() ) {
-	show_debug_message( _parser.next() );
-}
+_parser.next();
+
 ```
-## Arguments
-|Name|Type|Purpose|
-|---|---|---|
-|None|||
+```
+Output: "Hello"
+```
 
 ## Methods
-|Jump To|[`top`](#)|[**size**](#size)|[**parse**](#parse-string-)|[**clear**](#clear)|[**reset**](#reset)|[**has_next**](#has_next)|[**next**](#next)|[**next_line**](#next_line)|[**peek**](#peek)|[**toArray**](#toArray)|
-|---|---|---|---|---|---|---|---|---|---|---|
-[**toString**](#toString)|[**is**](#is-type-)|
-> ### size()
-*Returns:* int (`0..`)
-|Name|Type|Purpose|
-|---|---|---|
-|None|||
-
-Returns the length of the internal string
-***
+|Jump To|[`top`](#)|[**parse**](#parse-string-)|[**clear**](#clear-)|[**restart**](#restart-)|[**has_next**](#has_next-)|[**next**](#next-)|[**remaining**](#remaining-)|[**peek**](#peek-)|[**load**](#load-data-)|[**save**](#save-)|[**to_array**](#to_array-)|[**size**](#size-)|[**toString**](#tostring-remaining?-)|
+|---|---|-|-|-|-|-|-|-|-|-|-|-|-|
 > ### parse( string )
 *Returns:* `self`
+
+*Throws:* [InvalidArgumentType](InvalidArgumentType)
 |Name|Type|Purpose|
 |---|---|---|
 |string|`string`|The string to parse|
 
-Readies a string for parsing
+Sets string as the target for parsing.
 ***
-> ### clear()
-*Returns:* N/A `undefined`
+> ### clear(  )
+*Returns:* `self`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-Clears the parser of input
+Clears the contents of the parser.
 ***
-> ### reset()
-*Returns:* N/A `undefined`
+> ### restart(  )
+*Returns:* [self;](self;)
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-Resets the parser to start at the beginning of the string
+Sets the parse position back to the start of the string.
 ***
-> ### has_next()
-*Returns:* string (`"string"`)
+> ### has_next(  )
+*Returns:* `bool`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-Returns `true` if there is string remaining to be parsed.
+Returns true if there is unparsed string remaining.
 ***
-> ### next()
-*Returns:* string (`"string"`), or `undefined`
+> ### next(  )
+*Returns:* `string` or [EOS](EOS)
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-Returns the next word in the string, or `undefined` if there is nothing left to parse.
+Returns the next chunk in the string based on the divider.  If the end of the string has been reached, EOS is returned instead.
 ***
-> ### next_line()
-*Returns:* string (`"string"`), or `undefined`
+> ### remaining(  )
+*Returns:* `string` or [EOS](EOS)
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-Returns the rest of the unparsed string, or `undefined` if nothing is left.
+Returns the remaining unparsed string, or EOS if the end of the string has been reached.
 ***
-> ### peek()
-*Returns:* N/A `undefined`
+> ### peek(  )
+*Returns:* `string` or [EOS](EOS)
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-Returns the next word in the string without advancing the parser.
+Reads and returns the next word in the parser without advancing it.  If the end of the param string has been reached, EOS is returned.
 ***
-> ### toArray()
-*Returns:* array (`[values...]`)
+> ### load( data )
+*Returns:* `self`
+
+*Throws:* [InvalidArgumentType](InvalidArgumentType)
+|Name|Type|Purpose|
+|---|---|---|
+|data|`struct`|The saved state to return to.|
+
+Returns the parser to a saved state.  If the struct provided is not a valid state, InvalidArgumentType will be thrown.
+***
+> ### save(  )
+*Returns:* [struct](struct)
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-Returns the internal string broken up into words as an array.
+Returns a struct with the state of the parser preserved.
 ***
-> ### toString()
-*Returns:* string (`"string"`)
+> ### to_array(  )
+*Returns:* `array`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-Returns the internal string.
+Breaks up the string into an array and returns it.
 ***
-> ### is( type )
-*Returns:* boolean (`true` or `false`)
+> ### size(  )
+*Returns:* `int`
 |Name|Type|Purpose|
 |---|---|---|
-|type|`Constructor`|The Constructor to compare this against.|
+|None|||
 
-Returns `true` if the provided type is Parser.
+Returns the length of the internal string.
+***
+> ### toString( remaining? )
+*Returns:* `string`
+|Name|Type|Purpose|
+|---|---|---|
+|remaining?|`bool`|optional: Whether to only return the remainder|
+
+Returns the string being parsed.  If remaining? is true, only the part of the string which has yet to be parsed will be returned.
 ***
 
 ## Variables
 |Jump To|[`top`](#)|
 |---|---|
-* content - the internal string
-* divider - The character string used to find the next breakpoint. Default: " \t" (whitespace)
-* last - the last position read from
+
+|Name|Type|Initial|Purpose|
+|---|---|---|---|
+|EOS|``struct``|constant|A marker that is returned when the end of the string has been reached.|
+|__Content|``string``| ""|The string being parsed.|
+|__Divider|``string``|" \t" (whitespace)|The character string used to find the next breakpoint.|
+|__Last|``int``| 0|The last position read from.|

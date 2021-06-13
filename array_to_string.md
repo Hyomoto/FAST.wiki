@@ -1,15 +1,13 @@
-|Jump To|[`Go Back`](Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
-|---|---|---|---|---|
->## array_to_string( array, divider )
-*Returns:* string (`"string"`)
+|Jump To|[`Go Back`](undefined)|[Arguments](#arguments)|
+|---|---|---|
+>## array_to_string( array, *divider )
+*Returns:* [`string`](`string`)
 
-Returns the entries in the given array converted to a string, with `divider` separating them.
-```GML
-// no example
-```
+*Throws:* [InvalidArgumentType](InvalidArgumentType)
+
+Returns the entries in array converted to a string using `divider` to separate them.  If an array is not provided or the divider is not a string, InvalidArgumentType will be thrown.
 ## Arguments
 |Name|Type|Purpose|
 |---|---|---|
-|array|`array`|none provided|
-|divider|`string`|optional: The string to use to divide entries.  Default: " "|
-
+|array|``array``|The array to convert|
+|*divider|``string``|The divider to use, default: " "|

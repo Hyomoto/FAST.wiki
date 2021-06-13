@@ -1,112 +1,100 @@
-|Jump To|[`Go Back`](Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
-|---|---|---|---|---|
+|Jump To|[`Go Back`](undefined)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#Variables)|
+|---|---|-|-|-|
 >## Surface( width, height )
-*Implements:* None
-
-Creates an internally managed surface with some optional optimizations. In the example, the surface is cached and will only update when it's called to, or if the surface goes missing in memory.
+A wrapper for the built-in GML surface type. Provides several quality of life improvements such as automatic recreation of the surface should it goes missing, as well as reduced syntax verbosity.  The surface can also be made to only update when requested by the user by using the update function to check if it should be redrawn.  The example demonstrates this feature.
 ```GML
-
- if ( surface.update() ) {
-  surface.set();
-    draw_clear( c_white );
-  surface.reset();
+if ( surface.update() ) {
+	draw_clear( c_white );
 }
 surface.draw( 0, 0 );
+
+```
+```
+Output: The surface will be cached as white, and drawn
 ```
 ## Arguments
 |Name|Type|Purpose|
 |---|---|---|
-|width|`int`|none provided|
-|height|`int`|none provided|
+|width|``int``|The width of the surface|
+|height|``int``|The height of the surface|
 
 ## Methods
-|Jump To|[`top`](#)|[**create**](#create)|[**resize**](#resize-_width-_height-)|[**update**](#update-forced-)|[**draw**](#draw-_x-_y-)|[**draw_part**](#draw_part-left-top-right-bottom-_x-_y-)|[**set**](#set)|[**reset**](#reset)|[**free**](#free)|[**is**](#is-type-)|
-|---|---|---|---|---|---|---|---|---|---|---|
+|Jump To|[`top`](#)|[**resize**](#resize-width-height-)|[**update**](#update-forced-)|[**redraw**](#redraw-)|[**draw**](#draw-x-y-)|[**get**](#get-)|[**set**](#set-)|[**reset**](#reset-)|[**free**](#free-)|
+|---|---|-|-|-|-|-|-|-|-|
+> ### resize( width, height )
+*Returns:* `self`
+|Name|Type|Purpose|
+|---|---|---|
+|width|`int`|The width of the surface|
+|height|`int`|The height of the surface|
 
-> ### create()
-*Returns:* N/A `undefined`
+Resizes the internal surface, will also trigger a redraw of the surface.  If the provided arguments are not integers, InvalidArgumentType will be thrown.
+***
+> ### update( *forced )
+*Returns:* `bool`
+|Name|Type|Purpose|
+|---|---|---|
+|*forced|`bool`|optional: Whether to force an update|
+
+Returns whether or not this surface needs to be updated.  This will return true if the internal surface has not been created, has been freed, redraw is flagged, or `forced` is set to true.
+***
+> ### redraw(  )
+*Returns:* `self`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-Recreates the internal surface
+Flags the surface to be redrawn next time update is checked.
 ***
-> ### resize( _width, _height )
-*Returns:* N/A `undefined`
+> ### draw( x, y )
+*Returns:* `self`
 |Name|Type|Purpose|
 |---|---|---|
-|_width|`undef`|none provided|
-|_height|`undef`|none provided|
+|x|`real`|A x position|
+|y|`real`|A y position|
 
-Resizes the internal surface, will trigger a recreation of the surface.
+Draws the surface at the given coordinates.
 ***
-> ### update( forced )
-*Returns:* boolean (`true` or `false`)
-|Name|Type|Purpose|
-|---|---|---|
-|forced|`bool`|Forces the surface to update, Default: false|
-
-Returns whether or not this surface needs to be updated.  This will return true if the internal surface has not been created, or has been freed, redraw is flagged, or `forced` is set to true.
-***
-> ### draw( _x, _y )
-*Returns:* N/A `undefined`
-|Name|Type|Purpose|
-|---|---|---|
-|_x|`undef`|none provided|
-|_y|`undef`|none provided|
-
-Draws the surface at the given coordinates
-***
-> ### draw_part( left, top, right, bottom, _x, _y )
-*Returns:* N/A `undefined`
-|Name|Type|Purpose|
-|---|---|---|
-|left|`int`|The left side of the part to draw|
-|top|`int`|The top side of the part to draw|
-|right|`int`|The right side of the part to draw|
-|bottom|`int`|The bottom side of the part to draw|
-|_x|`undef`|none provided|
-|_y|`undef`|none provided|
-
-Draws the defined part of the surface at the given coordinates
-***
-> ### set()
-*Returns:* N/A `undefined`
+> ### get(  )
+*Returns:* [undefined](undefined) or `int`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-The same as calling `surface_set_target( surface )`
+If the internal surface exists, returns the id to it.  Otherwise, undefined is returned.
 ***
-> ### reset()
-*Returns:* N/A `undefined`
+> ### set(  )
+*Returns:* `self`
+|Name|Type|Purpose|
+|---|---|---|
+|None|||
+
+The same as calling `surface_set_target( surface.get() )`
+***
+> ### reset(  )
+*Returns:* `self`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
 The same as calling `surface_reset_target()`
 ***
-> ### free()
-*Returns:* N/A `undefined`
+> ### free(  )
+*Returns:* `self`
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
 Frees the internal surface.  Note, if you attempt to use the surface again it will be recreated.
 ***
-> ### is( type )
-*Returns:* boolean (`true` or `false`)
-|Name|Type|Purpose|
-|---|---|---|
-|type|`Constructor`|The Constructor to compare this against.|
-
-Returns `true` if the provided type is Surface.
-***
 
 ## Variables
 |Jump To|[`top`](#)|
 |---|---|
-* surface - the internal surface
-* width - the width of the surface, note: changing this will _not_ resize the surface! use resize() instead
-* height - the width of the surface, note: changing this will _not_ resize the surface! use resize() instead
-* redraw - when set to `true`, will trigger a surface redraw on the next frame
+
+|Name|Type|Initial|Purpose|
+|---|---|---|---|
+|__Surface|``int``| -1|A pointer to the internal surface|
+|__Redraw|`undef`| false|No description.|
+|width|``int``| _width|The width of the surface.  Changing this will not resize the surface, use resize() instead.|
+|height|``int``| _height|The height of the surface.  Changing this will not resize the surface, use resize() instead.|

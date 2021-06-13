@@ -1,17 +1,19 @@
-|Jump To|[`Go Back`](Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
-|---|---|---|---|---|
->## array_unique( arrays )
-*Returns:* array (`[values...]`)
+|Jump To|[`Go Back`](undefined)|[Arguments](#arguments)|
+|---|---|---|
+>## array_unique( array )
+*Returns:* [`array`](`array`)
 
-Returns the unique entries in the given array.
+*Throws:* [InvalidArgumentType](InvalidArgumentType)
+
+Returns a new array that contains the unique elements of `array`.  If an array is not provided, InvalidArgumentType will be thrown.
 ```GML
+array_unique( [ 10, 10, 20, 20, 30 ] );
 
-var _unique = array_unique( [ 10, 10, 20 ] );
-
-show_debug_message( _unqiue );
+```
+```
+Output: [ 10,20,30 ]
 ```
 ## Arguments
 |Name|Type|Purpose|
 |---|---|---|
-|arrays|`array`|none provided|
-
+|array|``array``|No description|

@@ -1,14 +1,11 @@
-|Jump To|[`Go Back`](Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
-|---|---|---|---|---|
+|Jump To|[`Go Back`](undefined)|[Arguments](#arguments)|
+|---|---|---|
 >## string_to_real( value )
-*Returns:* real (`0.00`)
+*Returns:* [`real`](`real`)
 
-converts the provided string into a int or real if possible, also accepts hex format
-```GML
-// no example
-```
+
+Attempts to convert the provided string to a number.  Works on hexidecmial numbers, as well as
 ## Arguments
 |Name|Type|Purpose|
 |---|---|---|
-|value|`string`|the string to be converted|
-
+|value|``string``|the string to be converted|

@@ -1,31 +1,40 @@
-|Jump To|[`Go Back`](Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
-|---|---|---|---|---|
->## DeltaEvent( FAST.event, delay, parameters, function )
-*Implements:* [FrameEvent](https://github.com/Hyomoto/FAST/wiki/FrameEvent)
+|Jump To|[`Go Back`](undefined)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#Variables)|
+|---|---|-|-|-|
+>## DeltaEvent( FAST.event, delay, function )
+*Implements:* [FrameEvent](FrameEvent)
 
-Creates a new event that relies on frame timing, and will run at the given periodicity during the specified event. The FAST.events are:  #### FAST.CREATE, FAST.GAME_END, FAST.ROOM_START, FAST.ROOM_END, FAST.STEP_BEGIN, FAST.STEP, FAST.STEP_END
+Creates a new event that relies on frame timing, and will run at the given periodicity during the specified event. The FAST.events are:
 ```GML
-
-event = new DeltaEvent( FAST.STEP, 1, undefined, function() {
+event = new DeltaEvent( FAST.STEP, 1, function() {
     show_debug_message( "Hello World!" );
 });
+
+```
+```
+Output: Hello World! is written to the console every one seconds.
 ```
 ## Arguments
 |Name|Type|Purpose|
 |---|---|---|
-|FAST.event|`list`|The event to add this to|
-|delay|`int`|How many seconds before firing|
-|parameters|`mixed`|A value to pass to the function|
-|function|`func`|The function to call when the delay has passed|
+|FAST.event|`[list](list)`|The event to add this to|
+|delay|``int``|How many seconds before firing|
+|function|`[func](func)`|The function to call when the delay has passed|
 
 ## Methods
-|Jump To|[`top`](#)|
-|---|---|
+|Jump To|[`top`](#)|[**update**](#update-)|
+|---|---|-|
+> ### update(  )
+|Name|Type|Purpose|
+|---|---|---|
+|None|||
 
+No description.
+***
 
-No methods defined.
 ## Variables
 |Jump To|[`top`](#)|
 |---|---|
-* tick - how many microseconds have passed since event creation/restart.
-* tock	* - The number of microseconds after which this event should fire.
+
+|Name|Type|Initial|Purpose|
+|---|---|---|---|
+|__Tock|``int``| 1000000|What tick this event should fire on|

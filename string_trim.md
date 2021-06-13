@@ -1,14 +1,20 @@
-|Jump To|[`Go Back`](Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
-|---|---|---|---|---|
->## string_trim( string )
-*Returns:* string (`"string"`)
+|Jump To|[`Go Back`](undefined)|[Arguments](#arguments)|
+|---|---|---|
+>## string_trim( string, *chars )
+*Returns:* [`string`](`string`)
 
-trims the whitespace, tabs and spaces, before and after a string
+*Throws:* [InvalidArgumentType](InvalidArgumentType)
+
+Trims unwanted characters from the left and right sides of the string.  If chars is not specified tabs and spaces(whitespace) will be removed.  If string or chars is not a string, InvalidArgumentType will be thrown.
 ```GML
-// no example
+string_trim( "	  Hello World!		" );
+
+```
+```
+Output: "Hello World!"
 ```
 ## Arguments
 |Name|Type|Purpose|
 |---|---|---|
-|string|`string`|the string to trim|
-
+|string|``string``|The string to trim|
+|*chars|``string``|optional: The characters to trim|

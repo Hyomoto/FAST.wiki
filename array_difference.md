@@ -1,18 +1,20 @@
-|Jump To|[`Go Back`](Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
-|---|---|---|---|---|
->## array_difference( array, arrays... )
-*Returns:* array (`[values...]`)
+|Jump To|[`Go Back`](undefined)|[Arguments](#arguments)|
+|---|---|---|
+>## array_difference( array1, array2 )
+*Returns:* [`array`](`array`)
 
-Returns the first array with the entries of subsequent arrays removed.
+*Throws:* [InvalidArgumentType](InvalidArgumentType)
+
+Returns a new array containing the difference of both arrays. These are the values that are only in the first array.  If an array is not provided to either argument, InvalidArgumentType will be thrown.
 ```GML
+array_difference( [ 10, 20, 30 ], [ 20, 30, 40 ] );
 
-var _diff = array_difference( [ 10, 20, 30 ], [ 10, 20 ] );
-
-show_debug_message( _diff );
+```
+```
+Output: [ 10 ]
 ```
 ## Arguments
 |Name|Type|Purpose|
 |---|---|---|
-|array|`array`|none provided|
-|arrays...|`array`|none provided|
-
+|array1|``array``|No description|
+|array2|``array``|No description|

@@ -1,22 +1,23 @@
-|Jump To|[`Go Back`](Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
-|---|---|---|---|---|
->## array_quicksort( array, start, end, ascending?, *pivot, *compare )
-*Returns:* N/A `undefined`
+|Jump To|[`Go Back`](undefined)|[Arguments](#arguments)|
+|---|---|---|
+>## array_quicksort( array, *sort_or_func, *pivot )
+*Returns:* [N/A `undefined`](N/A `undefined`)
 
-An array, sort-in-place algorithm. The default pivot is simply the value of the array index, otherwise you can provide a method that will be passed that value and you can choose what it returns. Similarly, the default compare is simply to compare the two values and return which one is larger (if `ascending` is true). However, it can be overridden as well, and is passed the value, pivot value, and `ascending`.  See ArrayString for an example of how to override the pivot and function to change the sort behavior.
+*Throws:* [InvalidArgumentType](InvalidArgumentType)
+
+A sort-in-place, non-stable sorting algorithm for arrays.  If sort_or_func is true, or not provided, the array will be sorted by ascending value.  Setting this to false will use descending logic.  If a method is provided, this will be used for the comparison.  For complex behaviors, the pivot can also be overriden. If an array is not provided to sort, a non-boolean, non-method is provided to the sort or pivot arguments, InvalidArgumentType will be thrown.
 ```GML
-
 var _array	= [ 10, 4, 15, 23, 12, 4 ];
 
-array_quicksort( _array, 0, array_length( _array ) - 1 );
+array_quicksort( _array );
+
+```
+```
+Output: [ 4,4,10,12,15,23 ]
 ```
 ## Arguments
 |Name|Type|Purpose|
 |---|---|---|
-|array|`array`|the array to be sorted|
-|start|`int`|the indice to start sorting at|
-|end|`int`|the last indice to sort|
-|ascending?|`bool`|whether the sort should be ascending or descending|
-|*pivot|`func`|optional: used to override the comparison used in the pivot|
-|*compare|`func`|optional: used to override the comparison used when sorting, has format function( _pivot, _value, _ascending )|
-
+|array|``array``|An array to sort|
+|*sort_or_func|``mixed``|optional: The sort logic to use|
+|*pivot|`[func](func)`|optional: A function to retrieve the pivot|

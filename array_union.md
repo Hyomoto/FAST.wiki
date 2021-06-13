@@ -1,17 +1,20 @@
-|Jump To|[`Go Back`](Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
-|---|---|---|---|---|
->## array_union( arrays... )
-*Returns:* array (`[values...]`)
+|Jump To|[`Go Back`](undefined)|[Arguments](#arguments)|
+|---|---|---|
+>## array_union( array1, array2 )
+*Returns:* [`array`](`array`)
 
-Returns the unique entries of the given arrays combined into one.
+*Throws:* [InvalidArgumentType](InvalidArgumentType)
+
+Returns a union of the provided arrays. This will produce a new array that contains all of the values in every list, except duplicates.  If a provided argument is not an array, InvalidArgumentType will be thrown.
 ```GML
+array_union( [ 10, 20, 30 ], [ 20, 30, 40 ] );
 
-var _union = array_union( [ 10, 20 ], [ 10, 20, 30 ] );
-
-show_debug_message( _union );
+```
+```
+Output: [ 10,20,30,40 ]
 ```
 ## Arguments
 |Name|Type|Purpose|
 |---|---|---|
-|arrays...|`array`|none provided|
-
+|array1|``array``|No description|
+|array2|``array``|No description|

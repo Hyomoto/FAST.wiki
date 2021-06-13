@@ -1,54 +1,103 @@
-|Jump To|[`Go Back`](Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
-|---|---|---|---|---|
->## ArrayList( array/size, default )
-*Implements:* [Array](https://github.com/Hyomoto/FAST/wiki/Array)
+|Jump To|[`Go Back`](undefined)|[Methods](#methods)|[Variables](#Variables)|
+|---|---|-|-|
+>## ArrayList(  )
+*Implements:* [__IterableList__](__IterableList__)
 
-An array that has the same functionality as a list. The array size is managed internally, and when entries are added or removed, the array will grow to accomidate future values.  It does not deallocate when shrunk.  Thus you should alway use methods to interact with the array to ensure it is not destabilized.  You can change the `aggressiveness` to affect how much space is allocated when the array grows.
-```GML
-
-var _array = new ArrayList( 10, 0 );
-
-_array.insert( 5, 10 );
-_array.remove( 0 );
-
-show_debug_message( _array );
-```
-## Arguments
-|Name|Type|Purpose|
-|---|---|---|
-|array/size|`undef`|{mixed}	Either the starting array to use, or the size of the array to create.|
-|default|`undef`|{mixed}	optional: if provided, will fill the newly created array. Default: `undefined`|
+A wrapper for the built-in GML array data structure.
 
 ## Methods
-|Jump To|[`top`](#)|[**insert**](#insert-index-value-)|[**remove**](#remove-index-)|[**add**](#add-value-)|
-|---|---|---|---|---|
+|Jump To|[`top`](#)|[**index**](#index-index-)|[**next**](#next-)|[**previous**](#previous-)|[**push**](#push-values...-)|[**insert**](#insert-index-value-)|[**replace**](#replace-index-value-)|[**pop**](#pop-index-)|[**clear**](#clear-)|[**size**](#size-)|[**from_array**](#from_array-_a-)|
+|---|---|-|-|-|-|-|-|-|-|-|-|
+> ### index( index )
+*Returns:* `mixed`
+
+*Throws:* [IndexOutOfBounds](IndexOutOfBounds)
+|Name|Type|Purpose|
+|---|---|---|
+|index|`int`|The position to read from|
+
+Reads the value at the given index in the list.  If the index is out of range an IndexOutOfBounds will be thrown.
+***
+> ### next(  )
+*Returns:* `mixed` or [EOL](EOL)
+|Name|Type|Purpose|
+|---|---|---|
+|None|||
+
+No description.
+***
+> ### previous(  )
+*Returns:* `mixed` or [EOL](EOL)
+|Name|Type|Purpose|
+|---|---|---|
+|None|||
+
+No description.
+***
+> ### push( *values... )
+*Returns:* `self`
+|Name|Type|Purpose|
+|---|---|---|
+|*values...|`mixed`|One or more values|
+
+Adds the given values to the end of the list
+***
 > ### insert( index, value )
-*Returns:* `value`
+*Throws:* [IndexOutOfBounds](IndexOutOfBounds)
 |Name|Type|Purpose|
 |---|---|---|
-|index|`int`|The index to insert the value at, must be <= the size of the array|
-|value|`mixed`|The value to insert into the array|
+|index|`int`|The position to insert at|
+|value|`mixed`|The value to be inserted|
 
-
+Inserts the value at the given index in the list.  If the index is out of range an IndexOutOfBounds will be thrown.
 ***
-> ### remove( index )
-*Returns:* N/A `undefined`
+> ### replace( index, value )
+*Throws:* [IndexOutOfBounds](IndexOutOfBounds)
 |Name|Type|Purpose|
 |---|---|---|
-|index|`int`|The index to remove|
+|index|`int`|The position to write to|
+|value|[Mixed](mixed)|The value to write|
 
-Removes an index from the array, shrinking it.
+Writes the value to the given index in the list.  If the index is out of range an IndexOutOfBounds will be thrown.
 ***
-> ### add( value )
-*Returns:* `value`
+> ### pop( *index )
+*Returns:* `mixed`
+
+*Throws:* [IndexOutOfBounds](IndexOutOfBounds)
 |Name|Type|Purpose|
 |---|---|---|
-|value|`mixed`|The value to add to the array|
+|*index|`int`|If provided, the value will be 'popped' from this position|
 
-Adds a value to the end of the array, growing it if necessarry.
+Removes an entry from the list and returns its value.  If an index is provided it will remove and return that item, otherwise it will look for the last entry in the list. If the index is out of range, or the list is empty, an IndexOutOfBounds will be thrown.
+***
+> ### clear(  )
+|Name|Type|Purpose|
+|---|---|---|
+|None|||
+
+Clears the list
+***
+> ### size(  )
+*Returns:* `int`
+|Name|Type|Purpose|
+|---|---|---|
+|None|||
+
+Returns the size of the list
+***
+> ### from_array( _a )
+|Name|Type|Purpose|
+|---|---|---|
+|_a|undef|No description|
+
+No description.
 ***
 
 ## Variables
 |Jump To|[`top`](#)|
 |---|---|
-* aggression - A multiplier for many extra elements will be allocated when the array resizes. Default: 1.33
+
+|Name|Type|Initial|Purpose|
+|---|---|---|---|
+|__Content|`undef`| []|No description.|
+|__Index|`undef`| 0|No description.|
