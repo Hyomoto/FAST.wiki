@@ -10,6 +10,10 @@ The Core module of FAST is what all other modules build on top of.  It contains 
 * [Files](#file-handling)
 * [Macros](#macros)
 
+### Lists
+
+### Maps
+
 ### Creating [Events](https://github.com/Hyomoto/FASTv33/wiki/Core-Index#events)
 Events are essentially methods that are bound to a specific timing. You can create events that will happen once after a number of frames, repeat after so many frames, or even ones that should happen 10 seconds from now.  There are two event types [FrameEvent](https://github.com/Hyomoto/FASTv33/wiki/FrameEvent) and [DeltaEvent](https://github.com/Hyomoto/FASTv33/wiki/DeltaEvent).  The two are identical except for how they measure when they should activate. Unsurprisingly, FrameEvents are based on frame-timing, and DeltaEvents are delta-timing. You can create an event by calling `new` on one of these constructors:
 ```GML
