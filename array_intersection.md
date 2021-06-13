@@ -1,4 +1,4 @@
-|Jump To|[`Go Back`](undefined)|[Arguments](#arguments)|
+|Jump To|[`Go Back`](Core-Index)|[Arguments](#arguments)|
 |---|---|---|
 >## array_intersection( array1, array2 )
 *Returns:* [`array`](`array`)

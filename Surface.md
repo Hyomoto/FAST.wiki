@@ -1,4 +1,4 @@
-|Jump To|[`Go Back`](undefined)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#Variables)|
+|Jump To|[`Go Back`](Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#Variables)|
 |---|---|-|-|-|
 >## Surface( width, height )
 A wrapper for the built-in GML surface type. Provides several quality of life improvements such as automatic recreation of the surface should it goes missing, as well as reduced syntax verbosity.  The surface can also be made to only update when requested by the user by using the update function to check if it should be redrawn.  The example demonstrates this feature.

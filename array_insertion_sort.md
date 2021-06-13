@@ -1,4 +1,4 @@
-|Jump To|[`Go Back`](undefined)|[Arguments](#arguments)|
+|Jump To|[`Go Back`](Core-Index)|[Arguments](#arguments)|
 |---|---|---|
 >## array_insertion_sort( array, *sort_or_func )
 *Returns:* [N/A `undefined`](N/A `undefined`)

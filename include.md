@@ -1,4 +1,4 @@
-|Jump To|[`Go Back`](undefined)|[Arguments](#arguments)|
+|Jump To|[`Go Back`](Core-Index)|[Arguments](#arguments)|
 |---|---|---|
 >## include( object_index )
 *Returns:* [N/A `undefined`](N/A `undefined`)

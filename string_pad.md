@@ -1,4 +1,4 @@
-|Jump To|[`Go Back`](undefined)|[Arguments](#arguments)|
+|Jump To|[`Go Back`](Core-Index)|[Arguments](#arguments)|
 |---|---|---|
 >## string_pad( string, spaces, left?, *character )
 *Returns:* [`string`](`string`)

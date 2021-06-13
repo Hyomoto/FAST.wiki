@@ -1,4 +1,4 @@
-|Jump To|[`Go Back`](undefined)|[Arguments](#arguments)|
+|Jump To|[`Go Back`](Core-Index)|[Arguments](#arguments)|
 |---|---|---|
 >## error_type( error )
 *Returns:* [[undefined](undefined) or [__Error__](__Error__)]([undefined](undefined) or [__Error__](__Error__))

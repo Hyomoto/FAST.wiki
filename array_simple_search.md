@@ -1,4 +1,4 @@
-|Jump To|[`Go Back`](undefined)|[Arguments](#arguments)|
+|Jump To|[`Go Back`](Core-Index)|[Arguments](#arguments)|
 |---|---|---|
 >## array_simple_search( array, value, *func )
 *Returns:* [`mixed` or [ValueNotFound](ValueNotFound)](`mixed` or [ValueNotFound](ValueNotFound))

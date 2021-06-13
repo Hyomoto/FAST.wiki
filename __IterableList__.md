@@ -1,4 +1,4 @@
-|Jump To|[`Go Back`](undefined)|[Methods](#methods)|[Abstract](#abstract)|[Variables](#Variables)|
+|Jump To|[`Go Back`](Core-Index)|[Methods](#methods)|[Abstract](#abstract)|[Variables](#Variables)|
 |---|---|-|-|-|
 >## __IterableList__(  )
 *Implements:* [__Struct__](__Struct__)
