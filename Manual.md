@@ -6,11 +6,10 @@
 Welcome to the Flexible Assistant Toolkit (FAST) user manual! This document is divided into sections covering each of the modules available in FAST. Each section includes a brief overview, descriptions of each structure or function and examples. The manual exposes the inner workings of every piece of FAST to help you get the most out of it, but users should find it very easy to use even if you only glance over the documentation!
 ## Contents
 * [Core](Core)
-* [Database](Database)
-* [Input Handling](Input-Handling)
-* Pointer
-* [Render](Render)
-* [Scripting](Scripting)
+* Input-Handling
+* Render
+* Database
+* Scripting
 ## A Brief Overview
 I like to call FAST "structure-oriented programming" as it makes heavy use of GMS2.3's structs. If you aren't familiar with them, you'll want to read up on how to use the `new` keyword in the manual. This keeps the library lightweight, avoids difficult dependencies and allows you to use all of its features the same as you would an object without all the overhead and management that comes with them. There are a few things that will make using FAST more intuitive.
 
