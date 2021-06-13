@@ -11,6 +11,7 @@ The Core module of FAST is what all other modules build on top of.  It contains 
 * [Macros](#macros)
 
 ### Lists
+The first of two primary data structures in Core are the [IterableLists](__IterableList__).
 
 ### Maps
 
