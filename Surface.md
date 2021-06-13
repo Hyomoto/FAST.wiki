@@ -95,6 +95,6 @@ Frees the internal surface.  Note, if you attempt to use the surface again it wi
 |Name|Type|Initial|Purpose|
 |---|---|---|---|
 |__Surface|``int``| -1|A pointer to the internal surface|
-|__Redraw|`undef`| false|No description.|
+|__Redraw|``bool``| false|when set to `true`, will trigger a surface redraw on the next frame|
 |width|``int``| _width|The width of the surface.  Changing this will not resize the surface, use resize() instead.|
 |height|``int``| _height|The height of the surface.  Changing this will not resize the surface, use resize() instead.|

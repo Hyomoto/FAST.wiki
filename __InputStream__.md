@@ -13,35 +13,35 @@ An input stream is a generic wrapper for functions that need to read from a sour
 |---|---|---|
 |None|||
 
-No description.
+Opens the stream
 ***
 > ### read(  )
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-No description.
+Reads the next chunk of data from the stream
 ***
 > ### finished(  )
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-No description.
+Returns true if the end of the stream has been reached
 ***
 > ### close(  )
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-No description.
+Closes the stream
 ***
 > ### buffer(  )
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-No description.
+Returns the last chunk of data that was read from the stream
 ***
 
 ## Variables

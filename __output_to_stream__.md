@@ -1,4 +1,4 @@
-|Jump To|[`Go Back`](Core-Index)|[Arguments](#arguments)|
+|Jump To|[`Go Back`](undefined)|[Arguments](#arguments)|
 |---|---|---|
 >## __output_to_stream__(  )
 *Returns:* [N/A `undefined`](N/A `undefined`)

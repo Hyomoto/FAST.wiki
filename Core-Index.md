@@ -2,6 +2,11 @@
 |---|---|
 
 
+### Data Structures
+* [ArrayList(  )](ArrayList)
+* [Dictionary(  )](Dictionary)
+* [HashMap(  )](HashMap)
+* [LinkedList(  )](LinkedList)
 ### Functions
 * [array_binary_search( array, value, *func )](array_binary_search)
 * [array_combine( arrays... )](array_combine)
@@ -19,27 +24,22 @@
 * [array_unique( array )](array_unique)
 * [error_type( error )](error_type)
 * [include( object_index )](include)
+* [string_break( string, width, *chars )](string_break)
 * [string_con(  )](string_con)
 * [string_explode( string, divider, *trim )](string_explode)
 * [string_find_first( chars, string, *start_at )](string_find_first)
+* [string_from_time( seconds, format )](string_from_time)
 * [string_pad( string, spaces, left?, *character )](string_pad)
 * [string_to_real( value )](string_to_real)
 * [string_trim( string, *chars )](string_trim)
-### Events
+* [struct_type( struct, type )](struct_type)
+### Constructors
 * [DeltaEvent( FAST.event, delay, function )](DeltaEvent)
 * [FrameEvent( event, delay, function )](FrameEvent)
-### Data Structures
-* [Dictionary(  )](Dictionary)
-* [HashMap(  )](HashMap)
-### Default
-* [Feature( name, version, date, struct )](Feature)
-* [Surface( width, height )](Surface)
-* [Timer( *format )](Timer)
-* [__output_to_stream__(  )](__output_to_stream__)
-### Parsing
 * [Parser(  )](Parser)
-### IO
+* [Surface( width, height )](Surface)
 * [TextFile(  )](TextFile)
+* [Timer( *format )](Timer)
 ### Abstract
 * [__Error__(  )](__Error__)
 * [__File__(  )](__File__)
@@ -47,3 +47,10 @@
 * [__IterableList__(  )](__IterableList__)
 * [__OutputStream__(  )](__OutputStream__)
 * [__Struct__(  )](__Struct__)
+### Errors
+* [BadValueFormat( _call, _type, _extra )](BadValueFormat)
+* [BadJSONFormat( _call )](BadJSONFormat)
+* [UnexpectedTypeMismatch( _call, _value, _expected )](UnexpectedTypeMismatch)
+* [InvalidArgumentType( _call, _arg, _value, _expected )](InvalidArgumentType)
+* [ValueNotFound( _call, _value, _index )](ValueNotFound)
+* [IndexOutOfBounds( _call, _index, _bounds )](IndexOutOfBounds)

@@ -6,28 +6,28 @@
 __Error__ is an inheritable type for building Errors.  It provides a convenient point of entry and formatting for GML errors and is used by all errors thrown by FAST.
 
 ## Methods
-|Jump To|[`top`](#)|[**from_error**](#from_error-_err-)|[**conc**](#conc-)|[**toString**](#tostring-)|
+|Jump To|[`top`](#)|[**from_error**](#from_error-error-)|[**conc**](#conc-values...-)|[**toString**](#tostring-)|
 |---|---|-|-|-|
-> ### from_error( _err )
+> ### from_error( error )
 |Name|Type|Purpose|
 |---|---|---|
-|_err|undef|No description|
+|error|`struct`|A previously generated error|
 
-No description.
+Can be used to inject one error into another.  This is to allow injecting GMS-thrown exceptions into FAST's error handling.
 ***
-> ### conc(  )
+> ### conc( values... )
 |Name|Type|Purpose|
 |---|---|---|
-|None|||
+|values...|`mixed`|No description|
 
-No description.
+Concantates the provided values into a message string.
 ***
 > ### toString(  )
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-No description.
+Returns the error message formatted for the unhandled exception handler.
 ***
 
 ## Variables
@@ -36,8 +36,8 @@ No description.
 
 |Name|Type|Initial|Purpose|
 |---|---|---|---|
-|__Width__|`undef`| 92|No description.|
-|message|`undef`| ""|No description.|
-|longMessage|`undef`| ""|No description.|
-|stacktrace|`undef`| []|No description.|
-|script|`undef`| ""|No description.|
+|__Width__|``int``| 92|Determines where line breaks should be inserted into error messages|
+|message|``string``| ""|A short, descriptive error message that will be displayed to the user|
+|longMessage|``string``| ""|Unused, a full more descriptive error message|
+|stacktrace|``array``| []|The stack trace that caused the error|
+|script|``string``| ""|The script that caused the error|

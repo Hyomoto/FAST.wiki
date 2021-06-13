@@ -3,7 +3,7 @@
 >## FrameEvent( event, delay, function )
 *Implements:* [__Struct__](__Struct__)
 
-Creates a new event that will be updated based on delta time.  After the time has elapsed the event will be triggered.  If the event is flagged to only happen once, it will be discarded afterwards, otherwise it will start the counter over again.
+Creates a new event that will be updated based on delta time.  After the time has elapsed the event will be triggered.  If the event is flagged to only happen once, it will be discarded afterwards, otherwise it will start the counter over again.\n FAST.CREATE FAST.GAME_END FAST.ROOM_START FAST.ROOM_END FAST.STEP_BEGIN FAST.STEP FAST.STEP_END FAST.ASYNC_SYSTEM
 ```GML
 event = new FrameEvent( FAST.STEP, 30, function() {
     show_debug_message( "Hello World!" );
@@ -28,7 +28,7 @@ Output: Hello World! is written to the console after 30 frames.
 |---|---|---|
 |None|||
 
-Called to update the event during the event it was assigned to.
+Called to update the event.
 ***
 > ### trigger(  )
 *Returns:* `self`

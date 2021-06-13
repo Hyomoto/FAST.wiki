@@ -13,28 +13,28 @@ An output stream provides a generic wrapper for functions that can write to file
 |---|---|---|
 |None|||
 
-No description.
+Opens the stream
 ***
 > ### write(  )
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-No description.
+Writes a chunk of data to the stream
 ***
 > ### close(  )
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-No description.
+Closes the stream
 ***
 > ### buffer(  )
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-No description.
+Returns the last chunk of data written to the stream
 ***
 
 ## Variables

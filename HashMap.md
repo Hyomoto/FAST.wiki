@@ -3,7 +3,7 @@
 >## HashMap(  )
 *Implements:* [__Struct__](__Struct__)
 
-Creates a hash table-type structure.
+Creates a hash table-type structure.  Can be used a garbage-collected replacement for ds_map.
 
 ## Methods
 |Jump To|[`top`](#)|[**set**](#set-key-value-)|[**unset**](#unset-key-)|[**lookup**](#lookup-key-)|[**lookup_by_array**](#lookup_by_array-order-)|[**key_exists**](#key_exists-key-)|[**keys_to_array**](#keys_to_array-)|[**from_JSON**](#from_json-JSON_string-)|[**to_JSON**](#to_json-)|[**clear**](#clear-)|[**is_empty**](#is_empty-)|[**size**](#size-)|
@@ -115,4 +115,4 @@ Returns the number of entries in the dictionary.
 
 |Name|Type|Initial|Purpose|
 |---|---|---|---|
-|__Content|`undef`| {}|No description.|
+|__Content|``struct``| {}|The internal struct which holds the key/value pairs.|

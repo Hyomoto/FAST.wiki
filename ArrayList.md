@@ -1,12 +1,12 @@
-|Jump To|[`Go Back`](undefined)|[Methods](#methods)|[Variables](#Variables)|
+|Jump To|[`Go Back`](Core-Index)|[Methods](#methods)|[Variables](#Variables)|
 |---|---|-|-|
 >## ArrayList(  )
 *Implements:* [__IterableList__](__IterableList__)
 
-A wrapper for the built-in GML array data structure.
+An array-based list-type data structure.
 
 ## Methods
-|Jump To|[`top`](#)|[**index**](#index-index-)|[**next**](#next-)|[**previous**](#previous-)|[**push**](#push-values...-)|[**insert**](#insert-index-value-)|[**replace**](#replace-index-value-)|[**pop**](#pop-index-)|[**clear**](#clear-)|[**size**](#size-)|[**from_array**](#from_array-_a-)|
+|Jump To|[`top`](#)|[**index**](#index-index-)|[**next**](#next-)|[**previous**](#previous-)|[**push**](#push-values...-)|[**insert**](#insert-index-value-)|[**replace**](#replace-index-value-)|[**pop**](#pop-index-)|[**clear**](#clear-)|[**size**](#size-)|[**from_array**](#from_array-array-)|
 |---|---|-|-|-|-|-|-|-|-|-|-|
 > ### index( index )
 *Returns:* `mixed`
@@ -24,7 +24,7 @@ Reads the value at the given index in the list.  If the index is out of range an
 |---|---|---|
 |None|||
 
-No description.
+Seeks the next value in the list after the last read position, or EOL if the list has been fully traversed.  Can use index() to set the next read position.
 ***
 > ### previous(  )
 *Returns:* `mixed` or [EOL](EOL)
@@ -32,7 +32,7 @@ No description.
 |---|---|---|
 |None|||
 
-No description.
+Seeks the previous value in the list before the last read position, or EOL if the front of the list has been reached.  Can use index() to set the next read position.
 ***
 > ### push( *values... )
 *Returns:* `self`
@@ -85,12 +85,15 @@ Clears the list
 
 Returns the size of the list
 ***
-> ### from_array( _a )
+> ### from_array( array )
+*Returns:* `self`
+
+*Throws:* [InvalidArgumentType](InvalidArgumentType)
 |Name|Type|Purpose|
 |---|---|---|
-|_a|undef|No description|
+|array|`array`|An array to retrieve values from|
 
-No description.
+Traverses the array and adds those values to this list.  If array is not an array, InvalidArgumentType is thrown.
 ***
 
 ## Variables
@@ -99,5 +102,5 @@ No description.
 
 |Name|Type|Initial|Purpose|
 |---|---|---|---|
-|__Content|`undef`| []|No description.|
-|__Index|`undef`| 0|No description.|
+|__Content|``array``| []|The internal array of data|
+|__Index|``int``| 0|The last traversed index|

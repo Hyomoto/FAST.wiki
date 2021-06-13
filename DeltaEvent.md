@@ -28,7 +28,7 @@ Output: Hello World! is written to the console every one seconds.
 |---|---|---|
 |None|||
 
-No description.
+Called to update the event.
 ***
 
 ## Variables

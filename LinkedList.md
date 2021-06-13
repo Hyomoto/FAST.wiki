@@ -1,9 +1,9 @@
-|Jump To|[`Go Back`](undefined)|[Methods](#methods)|[Variables](#Variables)|
+|Jump To|[`Go Back`](Core-Index)|[Methods](#methods)|[Variables](#Variables)|
 |---|---|-|-|
 >## LinkedList(  )
 *Implements:* [__IterableList__](__IterableList__)
 
-A GML-based linked list data structure.
+A GML-based linked list data structure.  Can be used as a garbage-collected replacement for the built-in ds_list.
 
 ## Methods
 |Jump To|[`top`](#)|[**index**](#index-index-)|[**next**](#next-)|[**previous**](#previous-)|[**push**](#push-values...-)|[**insert**](#insert-index-value-)|[**replace**](#replace-index-value-)|[**pop**](#pop-index-)|[**clear**](#clear-)|[**size**](#size-)|
@@ -24,7 +24,7 @@ Reads the value at the given index in the list.  If the index is out of range an
 |---|---|---|
 |None|||
 
-No description.
+Seeks the next value in the list after the last read position, or EOL if the list has been fully traversed.  Can use index() to set the next read position.
 ***
 > ### previous(  )
 *Returns:* [value](value) or [EOL](EOL)
@@ -32,7 +32,7 @@ No description.
 |---|---|---|
 |None|||
 
-No description.
+Seeks the previous value in the list before the last read position, or EOL if the front of the list has been reached.  Can use index() to set the next read position.
 ***
 > ### push( *values... )
 *Returns:* `self`
@@ -94,7 +94,7 @@ Returns the size of the list
 
 |Name|Type|Initial|Purpose|
 |---|---|---|---|
-|__First|`undef`| undefined|No description.|
-|__Last|`undef`| undefined|No description.|
-|__Index|`undef`| undefined|No description.|
-|__Size|`undef`| 0|No description.|
+|__First|``struct``| undefined|A pointer to the first item in the list|
+|__Last|``struct``| undefined|A pointer to the last item in the list|
+|__Index|``struct``| undefined|A pointer to the last item traversed in the list|
+|__Size|``int``| 0|The size of the list|

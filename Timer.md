@@ -57,5 +57,5 @@ Returns the elapsed time as a formatted StringTime-formatted string.
 
 |Name|Type|Initial|Purpose|
 |---|---|---|---|
-|__Format|``string``| ( argument_count > 0 ? argument[ 0 ] : "$S" )|The format string to use to display the elapsed time|
+|__Format|``string``|"$S"|The format string to use to display the elapsed time|
 |__Start|``int``| get_timer()|The time at which the timer was started|

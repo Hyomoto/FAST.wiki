@@ -1,4 +1,4 @@
-|Jump To|[`Go Back`](undefined)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#Variables)|
+|Jump To|[`Go Back`](Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#Variables)|
 |---|---|-|-|-|
 >## InvalidArgumentType( _call, _arg, _value, _expected )
 *Implements:* [__Error__](__Error__)

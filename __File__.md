@@ -13,35 +13,35 @@ The file struct provides a framework for building new file types.  It's importan
 |---|---|---|
 |None|||
 
-No description.
+Reads the next chunk of data from the file
 ***
 > ### write(  )
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-No description.
+Writes a chunk of data to the file
 ***
 > ### open( _filename )
 |Name|Type|Purpose|
 |---|---|---|
 |_filename|undef|No description|
 
-No description.
+Opens the file.  This should facilitate re-opening a closed file if no arguments are provided.
 ***
 > ### close(  )
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-No description.
+Closes the file.
 ***
 > ### finished(  )
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-No description.
+Returns true if reading the file has reached the end.
 ***
 > ### buffer(  )
 |Name|Type|Purpose|

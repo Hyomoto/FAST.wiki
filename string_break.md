@@ -1,6 +1,6 @@
-|Jump To|[`Go Back`](undefined)|[Arguments](#arguments)|
+|Jump To|[`Go Back`](Core-Index)|[Arguments](#arguments)|
 |---|---|---|
->## string_break( _string, _width, _chars )
+>## string_break( string, width, *chars )
 *Returns:* [N/A `undefined`](N/A `undefined`)
 
 
@@ -8,6 +8,6 @@ No description.
 ## Arguments
 |Name|Type|Purpose|
 |---|---|---|
-|_string|`undef`|No description|
-|_width|`undef`|No description|
-|_chars|`undef`|No description|
+|string|``string``|The string to break apart|
+|width|``int``|The number of characters to break at|
+|*chars|``string``|The character to search for|

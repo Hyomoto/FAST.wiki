@@ -6,7 +6,7 @@
 Creates a dictionary-type structure. Unlike a hash table, a dictionary can be searched for a nearest match as well as specific entries, as well as iterate through entries forwards or backwards.
 
 ## Methods
-|Jump To|[`top`](#)|[**set**](#set-key-value-)|[**unset**](#unset-key-)|[**lookup**](#lookup-key-)|[**peek**](#peek-)|[**poke**](#poke-value-)|[**first**](#first-)|[**last**](#last-)|[**next**](#next-)|[**previous**](#previous-)|[**search**](#search-null-)|[**keys_to_array**](#keys_to_array-)|[**from_JSON**](#from_json-JSON_string-)|[**size**](#size-)|[**clear**](#clear-)|
+|Jump To|[`top`](#)|[**set**](#set-key-value-)|[**unset**](#unset-key-)|[**lookup**](#lookup-key-)|[**peek**](#peek-)|[**poke**](#poke-value-)|[**first**](#first-)|[**last**](#last-)|[**next**](#next-)|[**previous**](#previous-)|[**search**](#search-pattern-)|[**keys_to_array**](#keys_to_array-)|[**from_JSON**](#from_json-JSON_string-)|[**size**](#size-)|[**clear**](#clear-)|
 |---|---|-|-|-|-|-|-|-|-|-|-|-|-|-|-|
 > ### set( key, value )
 *Returns:* `self`
@@ -89,12 +89,13 @@ Returns the next key after the last key searched, or ValueNotFound if it doesn't
 
 Returns the previous key after the last key searched, or ValueNotFound if it doesn't exist.
 ***
-> ### search( null )
+> ### search( pattern )
+*Returns:* `string` or [ValueNotFound](ValueNotFound)
 |Name|Type|Purpose|
 |---|---|---|
-|null|undef|No description|
+|pattern|`string`|The search pattern to look for|
 
-No description.
+Searches for the nearest key to the given search pattern.
 ***
 > ### keys_to_array(  )
 *Returns:* `array`
@@ -136,6 +137,6 @@ Empties the hash table
 
 |Name|Type|Initial|Purpose|
 |---|---|---|---|
-|__Content|`undef`| {}|No description.|
-|__Keys|`undef`| new ArrayList().order()|No description.|
-|__Last|`undef`| undefined|No description.|
+|__Content|``struct``| {}|The internal struct which holds the key/value pairs.|
+|__Keys|`[ArrayList](arraylist)`| new ArrayList().order()|An ordered list of all the keys in the dictionary.|
+|__Last|``int``| undefined|The last key that was looked up in the dictionary.|
