@@ -11,12 +11,13 @@ The Core module of FAST is what all other modules build on top of.  It contains 
 * [Macros](#macros)
 
 ### Lists
-The first of two primary data structures in Core are the [IterableLists](__IterableList__).
+The first of two primary data structures in Core are the [IterableLists](__IterableList__).  These are garbage-collected, pythonic list structures built for data manipulation.  FAST includes a large number of array-based functions that do many of the same tasks if you need to operate on arrays.  The properties of these lists are they are traversable, meaning they can be walked without knowledge of their size or contents, and can be ordered or unordered.  Ordered lists will use a binary search for find and insertion operations, but both the search and ordering logic can be overwritten.
 
 ### Maps
+There are two types of map structures. The HashMap is a replacement for ds_map.
 
 ### Creating [Events](https://github.com/Hyomoto/FASTv33/wiki/Core-Index#events)
-Events are essentially methods that are bound to a specific timing. You can create events that will happen once after a number of frames, repeat after so many frames, or even ones that should happen 10 seconds from now.  There are two event types [FrameEvent](https://github.com/Hyomoto/FASTv33/wiki/FrameEvent) and [DeltaEvent](https://github.com/Hyomoto/FASTv33/wiki/DeltaEvent).  The two are identical except for how they measure when they should activate. Unsurprisingly, FrameEvents are based on frame-timing, and DeltaEvents are delta-timing. You can create an event by calling `new` on one of these constructors:
+Events are essentially methods that are bound to a specific timing. You can create events that will happen once after a number of frames, repeat after so many frames, or even ones that should happen 10 seconds from now.  There are two event types [FrameEvent](FrameEvent) and [DeltaEvent](DeltaEvent).  The two are identical except for how they measure when they should activate. Unsurprisingly, FrameEvents are based on frame-timing, and DeltaEvents are delta-timing. You can create an event by calling `new` on one of these constructors:
 ```GML
 event = new FrameEvent( FAST.STEP, 1, undefined, function() {
   show_debug_message( "Hello World!" );
