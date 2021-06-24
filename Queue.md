@@ -1,4 +1,4 @@
-|Jump To|[`Go Back`](undefined)|[Methods](#methods)|[Variables](#Variables)|
+|Jump To|[`Go Back`](Core-Index)|[Methods](#methods)|[Variables](#Variables)|
 |---|---|-|-|
 >## Queue(  )
 *Implements:* [__Struct__](__Struct__)

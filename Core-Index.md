@@ -7,6 +7,9 @@
 * [Dictionary(  )](Dictionary)
 * [HashMap(  )](HashMap)
 * [LinkedList(  )](LinkedList)
+* [ObjectPool( new )](ObjectPool)
+* [Queue(  )](Queue)
+* [Stack(  )](Stack)
 ### Default
 * [Vec2( x, y )](Vec2)
 ### Functions
@@ -25,6 +28,7 @@
 * [array_union( array1, array2 )](array_union)
 * [array_unique( array )](array_unique)
 * [error_type( error )](error_type)
+* [file_search( filetype, directory, *sub, output )](file_search)
 * [include( object_index )](include)
 * [int_wrap( value, min, max )](int_wrap)
 * [string_break( string, width, *chars )](string_break)
@@ -62,5 +66,3 @@
 * [Surface( width, height )](Surface)
 * [TextFile( _new )](TextFile)
 * [Timer( *format )](Timer)
-### Files
-* [file_get_directory( directory, mask, *sub )](file_get_directory)
