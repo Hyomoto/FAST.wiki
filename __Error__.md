@@ -6,14 +6,21 @@
 __Error__ is an inheritable type for building Errors.  It provides a convenient point of entry and formatting for GML errors and is used by all errors thrown by FAST.
 
 ## Methods
-|Jump To|[`top`](#)|[**from_error**](#from_error-error-)|[**conc**](#conc-values...-)|[**toString**](#tostring-)|
-|---|---|-|-|-|
+|Jump To|[`top`](#)|[**from_error**](#from_error-error-)|[**from_string**](#from_string-error-)|[**conc**](#conc-values...-)|[**toString**](#tostring-)|
+|---|---|-|-|-|-|
 > ### from_error( error )
 |Name|Type|Purpose|
 |---|---|---|
 |error|`struct`|A previously generated error|
 
 Can be used to inject one error into another.  This is to allow injecting GMS-thrown exceptions into FAST's error handling.
+***
+> ### from_string( error )
+|Name|Type|Purpose|
+|---|---|---|
+|error|`struct`|A previously generated error|
+
+Can be used to create a generic error from a string.  This is to allow injecting GMS-thrown one-off errors into FAST's error handling.
 ***
 > ### conc( values... )
 |Name|Type|Purpose|

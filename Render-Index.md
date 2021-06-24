@@ -3,5 +3,5 @@
 
 
 ### Default
-* [RenderList()](https://github.com/Hyomoto/FAST/wiki/RenderList)
-* [RenderManager( *render_object )](https://github.com/Hyomoto/FAST/wiki/RenderManager)
+* [RenderList(  )](RenderList)
+* [__FAST_render_config__( *render_object )](__FAST_render_config__)

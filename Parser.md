@@ -1,6 +1,6 @@
-|Jump To|[`Go Back`](Core-Index)|[Methods](#methods)|[Variables](#Variables)|
-|---|---|-|-|
->## Parser(  )
+|Jump To|[`Go Back`](Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#Variables)|
+|---|---|-|-|-|
+>## Parser( _divider )
 *Implements:* [__Struct__](__Struct__)
 
 The parser is used to break apart strings based on character runs.  By default, it will uses spaces and tabs to break apart strings, but this can be changed by using the divider method.
@@ -15,6 +15,10 @@ _parser.next();
 ```
 Output: "Hello"
 ```
+## Arguments
+|Name|Type|Purpose|
+|---|---|---|
+|_divider|`undef`|No description|
 
 ## Methods
 |Jump To|[`top`](#)|[**parse**](#parse-string-)|[**clear**](#clear-)|[**restart**](#restart-)|[**has_next**](#has_next-)|[**next**](#next-)|[**remaining**](#remaining-)|[**peek**](#peek-)|[**load**](#load-data-)|[**save**](#save-)|[**to_array**](#to_array-)|[**size**](#size-)|[**toString**](#tostring-remaining?-)|

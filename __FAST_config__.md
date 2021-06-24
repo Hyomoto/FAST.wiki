@@ -4,7 +4,7 @@
 *Returns:* [N/A `undefined`](N/A `undefined`)
 
 
-FASTManager is a wrapper for internal FAST system functions.  It provides hooks for the event system.
+No description.
 ## Arguments
 |Name|Type|Purpose|
 |---|---|---|

@@ -7,6 +7,8 @@
 * [Dictionary(  )](Dictionary)
 * [HashMap(  )](HashMap)
 * [LinkedList(  )](LinkedList)
+### Default
+* [Vec2( x, y )](Vec2)
 ### Functions
 * [array_binary_search( array, value, *func )](array_binary_search)
 * [array_combine( arrays... )](array_combine)
@@ -24,6 +26,7 @@
 * [array_unique( array )](array_unique)
 * [error_type( error )](error_type)
 * [include( object_index )](include)
+* [int_wrap( value, min, max )](int_wrap)
 * [string_break( string, width, *chars )](string_break)
 * [string_con(  )](string_con)
 * [string_explode( string, divider, *trim )](string_explode)
@@ -33,24 +36,31 @@
 * [string_to_real( value )](string_to_real)
 * [string_trim( string, *chars )](string_trim)
 * [struct_type( struct, type )](struct_type)
-### Constructors
-* [DeltaEvent( FAST.event, delay, function )](DeltaEvent)
-* [FrameEvent( event, delay, function )](FrameEvent)
-* [Parser(  )](Parser)
-* [Surface( width, height )](Surface)
-* [TextFile(  )](TextFile)
-* [Timer( *format )](Timer)
 ### Abstract
 * [__Error__(  )](__Error__)
-* [__File__(  )](__File__)
-* [__InputStream__(  )](__InputStream__)
 * [__IterableList__(  )](__IterableList__)
 * [__OutputStream__(  )](__OutputStream__)
+* [__Stream__( type )](__Stream__)
 * [__Struct__(  )](__Struct__)
 ### Errors
+* [ReservedKeyword( _call, _value )](ReservedKeyword)
 * [BadValueFormat( _call, _type, _extra )](BadValueFormat)
 * [BadJSONFormat( _call )](BadJSONFormat)
 * [UnexpectedTypeMismatch( _call, _value, _expected )](UnexpectedTypeMismatch)
 * [InvalidArgumentType( _call, _arg, _value, _expected )](InvalidArgumentType)
 * [ValueNotFound( _call, _value, _index )](ValueNotFound)
 * [IndexOutOfBounds( _call, _index, _bounds )](IndexOutOfBounds)
+* [NoGamepadVirtualPortAvailable( _type )](NoGamepadVirtualPortAvailable)
+* [BadScriptFormat( _type, _source, _line_number, _line )](BadScriptFormat)
+### Publisher
+* [Publisher( channels... )](Publisher)
+* [PublisherChannel(  )](PublisherChannel)
+### Constructors
+* [DeltaEvent( FAST.event, delay, function )](DeltaEvent)
+* [FrameEvent( event, delay, function )](FrameEvent)
+* [Parser( _divider )](Parser)
+* [Surface( width, height )](Surface)
+* [TextFile( _new )](TextFile)
+* [Timer( *format )](Timer)
+### Files
+* [file_get_directory( directory, mask, *sub )](file_get_directory)

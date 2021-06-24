@@ -1,43 +1,106 @@
-|Jump To|[`Go Back`](Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
-|---|---|---|---|---|
->## StringFormatter( format_rules, _functions )
-*Implements:* None
-
-Used to define a set of rules that can be used to format strings, such as stripping off uneccessary characters, and adding line breaks. By default the formatter accepts a few rules, but it is also possible to write your own rule libraries which can then be used instead. The built-in rules are:\n ##### strip, push, pull, ignore, pre_indent, post_indent\n >*NOTE: StringFormatter makes use of dynamic resources, and so should always be destroyed when no longer needed to prevent memory leaks which will slow down and eventually crash your game.*
+|Jump To|[`Go Back`](undefined)|[Methods](#methods)|[Variables](#Variables)|
+|---|---|-|-|
+>## StringFormatter(  )
+Used to store a set of rules than can then be applied to strings to return a formatted result.  For example, if you wanted to remove all the white space from a given string, or convert it to lower case letters.  While GML does have built-in functions for this, StringFormatter can apply multiple rules to a string.  It is generally designed for working with external files to produce a format that is easier for someone writing a parser.
 ```GML
+var _formatter = new StringFormatter();
 
-var _formatter = new StringFormatter( " :strip,\t:strip" );
+_formatter.set_rule( "\t ", "remove" );
 
-show_debug_message( _formatter.format( "  Hello	World!" ) );
+var _string = _formatter.format( "Hel	lo	W o r ld!" );
+
+show_debug_message( _string );
+
 ```
-## Arguments
-|Name|Type|Purpose|
-|---|---|---|
-|format_rules|`string`|The rules to use when formatting strings|
-|_functions|`undef`|none provided|
+```
+Output: HelloWorld! is written to the output console.
+```
 
 ## Methods
-|Jump To|[`top`](#)|[**rules**](#rules-rules-)|[**format**](#format-input-)|
-|---|---|---|---|
-> ### rules( rules )
-*Returns:* N/A `undefined`
+|Jump To|[`top`](#)|[**format**](#format-string-)|[**set_rule**](#set_rule-chars-func-)|[**toString**](#tostring-)|[**remove**](#remove-)|[**insert**](#insert-string-)|[**replace**](#replace-string-)|[**advance**](#advance-)|[**safexor**](#safexor-)|[**safe**](#safe-)|[**unsafe**](#unsafe-)|
+|---|---|-|-|-|-|-|-|-|-|-|-|
+> ### format( string )
+*Returns:* `string`
 |Name|Type|Purpose|
 |---|---|---|
-|rules|`string`|A comma-separated list of rules to use when formatting the string. The rules are defined as part of the rules library.|
+|string|[String](string)|A string to format|
 
-Processes the format into a set of rules the formatter can then use.
+Formats the given string and returns it.
 ***
-> ### format( input )
-*Returns:* string (`"string"`)
+> ### set_rule( chars, func )
+*Throws:* [ValueNotFound](ValueNotFound), [InvalidArgumentType](InvalidArgumentType)
 |Name|Type|Purpose|
 |---|---|---|
-|input|`string`|The string to format|
+|chars|[String](string)|A string containing the characters you would like to apply the rule to|
+|func|[Mixed](mixed)|Either a string, the name of the rule to apply, or a function to apply|
 
-Takes the input, applies the ruleset, and returns the modified string.
+Each character in the string will have the provided rule applied to it. There are a number of pre-made rules that can be applied: advance, remove, safe, unsafe, safexor.  Otherwise, the provided function will be bound to the character.  If a string is provided, but the rule does not exist, ValueNotFound is thrown.  Otherwise InvalidArgumentType will be thrown if a method was not provided.
+***
+> ### toString(  )
+*Returns:* `string`
+|Name|Type|Purpose|
+|---|---|---|
+|None|||
+
+Returns the last formatted string.
+***
+> ### remove(  )
+|Name|Type|Purpose|
+|---|---|---|
+|None|||
+
+Removes the last character read from the string
+***
+> ### insert( string )
+|Name|Type|Purpose|
+|---|---|---|
+|string|[String](string)|The string to insert|
+
+No description.
+***
+> ### replace( string )
+|Name|Type|Purpose|
+|---|---|---|
+|string|[String](string)|The string to insert|
+
+No description.
+***
+> ### advance(  )
+|Name|Type|Purpose|
+|---|---|---|
+|None|||
+
+Advances the read position. Can be used to skip a character, or to find a position to insert at.
+***
+> ### safexor(  )
+|Name|Type|Purpose|
+|---|---|---|
+|None|||
+
+Toggles the ignore state. When ignoring, remove, insert and replace do not work.  Can be used to preserve text between quotation marks, for example.
+***
+> ### safe(  )
+|Name|Type|Purpose|
+|---|---|---|
+|None|||
+
+Toggles the ignore state to true. When ignoring, remove, insert and replace do not work.
+***
+> ### unsafe(  )
+|Name|Type|Purpose|
+|---|---|---|
+|None|||
+
+Toggles the ignore state to false. When ignoring, remove, insert and replace do not work.
 ***
 
 ## Variables
 |Jump To|[`top`](#)|
 |---|---|
 
-No variables defined.
+|Name|Type|Initial|Purpose|
+|---|---|---|---|
+|__Rules|`undef`| {}|No description.|
+|__String|`undef`| ""|No description.|
+|__Ignore|`undef`| false|No description.|
+|__Read|`undef`| 0|No description.|

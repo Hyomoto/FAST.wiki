@@ -94,6 +94,7 @@ Returns the size of the list
 
 |Name|Type|Initial|Purpose|
 |---|---|---|---|
+|__pool__|`undef`| new ObjectPool()|No description.|
 |__First|``struct``| undefined|A pointer to the first item in the list|
 |__Last|``struct``| undefined|A pointer to the last item in the list|
 |__Index|``struct``| undefined|A pointer to the last item traversed in the list|

@@ -1,41 +1,35 @@
-|Jump To|[`Go Back`](Input-Handling-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
-|---|---|---|---|---|
->## GamepadPlaystation()
-*Implements:* [Gamepad](https://github.com/Hyomoto/FAST/wiki/Gamepad)
+|Jump To|[`Go Back`](Input-Handling-Index)|[Methods](#methods)|[Variables](#Variables)|
+|---|---|-|-|
+>## GamepadPlaystation(  )
+*Implements:* [__Gamepad__](__Gamepad__)
 
 provides a Gamepad interface that reflects the playstation controller layout.
-```GML
-// no example
-```
-## Arguments
-|Name|Type|Purpose|
-|---|---|---|
-|None|||
 
 ## Methods
 |Jump To|[`top`](#)|
 |---|---|
 
-
-No methods defined.
 ## Variables
 |Jump To|[`top`](#)|
 |---|---|
-* left - none provided
-* right - none provided
-* up - none provided
-* down - none provided
-* x - none provided
-* circle - none provided
-* square - none provided
-* triangle - none provided
-* r1 - none provided
-* l1 - none provided
-* lclick - none provided
-* rclick - none provided
-* share - none provided
-* option - none provided
-* r2 - none provided
-* l2 - none provided
-* lstick - none provided
-* rstick - none provided
+
+|Name|Type|Initial|Purpose|
+|---|---|---|---|
+|left|`undef`| new input( gp_padl, self )|No description.|
+|right|`undef`| new input( gp_padr, self )|No description.|
+|up|`undef`| new input( gp_padu, self )|No description.|
+|down|`undef`| new input( gp_padd, self )|No description.|
+|x|`undef`| new input( gp_face1, self )|No description.|
+|circle|`undef`| new input( gp_face2, self )|No description.|
+|square|`undef`| new input( gp_face3, self )|No description.|
+|triangle=|`undef`| input( gp_face4, self )|No description.|
+|r1|`undef`| new input( gp_shoulderr, self )|No description.|
+|l1|`undef`| new input( gp_shoulderl, self )|No description.|
+|lclick|`undef`| new input( gp_stickr, self )|No description.|
+|rclick|`undef`| new input( gp_stickl, self )|No description.|
+|share|`undef`| new input( gp_select, self )|No description.|
+|option|`undef`| new input( gp_start, self )|No description.|
+|r2|`undef`| new input( gp_shoulderrb, self )|No description.|
+|l2|`undef`| new input( gp_shoulderlb, self )|No description.|
+|lstick|`undef`| new inputAxis( gp_axislh, gp_axislv, self )|No description.|
+|rstick|`undef`| new inputAxis( gp_axisrh, gp_axisrv, self )|No description.|

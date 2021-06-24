@@ -1,7 +1,7 @@
-|Jump To|[`Go Back`](Core-Index)|[Methods](#methods)|[Variables](#Variables)|
-|---|---|-|-|
->## TextFile(  )
-*Implements:* [__File__](__File__)
+|Jump To|[`Go Back`](Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#Variables)|
+|---|---|-|-|-|
+>## TextFile( _new )
+*Implements:* [__Stream__](__Stream__)
 
 A wrapper for text file handling.
 ```GML
@@ -13,6 +13,10 @@ list.from_input( _file );
 ```
 Output: Will open text.txt and read its contents into list
 ```
+## Arguments
+|Name|Type|Purpose|
+|---|---|---|
+|_new|`undef`|No description|
 
 ## Methods
 |Jump To|[`top`](#)|[**read**](#read-)|[**write**](#write-values...-)|[**open**](#open-filename-action-)|[**close**](#close-)|[**finished**](#finished-)|

@@ -1,111 +1,56 @@
-|Jump To|[`Go Back`](Scripting-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
-|---|---|---|---|---|
->## Script()
-*Implements:* [DsChain](https://github.com/Hyomoto/FAST/wiki/DsChain)
+|Jump To|[`Go Back`](undefined)|[Methods](#methods)|[Variables](#Variables)|
+|---|---|-|-|
+>## Script(  )
+*Implements:* [__Struct__](__Struct__)
 
 No description.
-```GML
-// no example
-```
-## Arguments
-|Name|Type|Purpose|
-|---|---|---|
-|None|||
 
 ## Methods
-|Jump To|[`top`](#)|[**execute**](#execute-_engine-)|[**validate**](#validate-_engine-_quiet-)|[**toString**](#toString)|[**first**](#first)|[**has_next**](#has_next-_last-)|[**next**](#next-_last-)|[**find**](#find-_value-)|[**add**](#add-_value-)|[**clear**](#clear)|
-|---|---|---|---|---|---|---|---|---|---|---|
-[**is**](#is-type-)|
-> ### execute( _engine )
-*Returns:* N/A `undefined`
+|Jump To|[`top`](#)|[**execute**](#execute-vars-start-)|[**from_input**](#from_input-An-)|[**timeout**](#timeout-_value-)|[**size**](#size-)|
+|---|---|-|-|-|-|
+> ### execute( vars, start )
+*Returns:* `mixed`
 |Name|Type|Purpose|
 |---|---|---|
-|_engine|`undef`|none provided|
+|vars|`struct`|A struct containing variables|
+|start|`int`|A line to start execution at|
 
-
+Executes the given script with the provided variables at the stated line.
 ***
-> ### validate( _engine, _quiet )
-*Returns:* N/A `undefined`
+> ### from_input( An )
+*Returns:* `self`
 |Name|Type|Purpose|
 |---|---|---|
-|_engine|`undef`|none provided|
-|_quiet|`undef`|none provided|
+|An|[__InputStream__](__inputstream__)|input source|
 
-
+Populates the script using the given input source.
 ***
-> ### toString()
-*Returns:* string (`"string"`)
+> ### timeout( _value )
+|Name|Type|Purpose|
+|---|---|---|
+|_value|undef|No description|
+
+No description.
+***
+> ### size(  )
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-Returns the structure as a string.
-***
-> ### first()
-*Returns:* N/A `undefined`
-|Name|Type|Purpose|
-|---|---|---|
-|None|||
-
-
-***
-> ### has_next( _last )
-*Returns:* N/A `undefined`
-|Name|Type|Purpose|
-|---|---|---|
-|_last|`undef`|none provided|
-
-
-***
-> ### next( _last )
-*Returns:* N/A `undefined`
-|Name|Type|Purpose|
-|---|---|---|
-|_last|`undef`|none provided|
-
-
-***
-> ### find( _value )
-*Returns:* N/A `undefined`
-|Name|Type|Purpose|
-|---|---|---|
-|_value|`undef`|none provided|
-
-
-***
-> ### add( _value )
-*Returns:* N/A `undefined`
-|Name|Type|Purpose|
-|---|---|---|
-|_value|`undef`|none provided|
-
-
-***
-> ### clear()
-*Returns:* N/A `undefined`
-|Name|Type|Purpose|
-|---|---|---|
-|None|||
-
-
-***
-> ### is( type )
-*Returns:* boolean (`true` or `false`)
-|Name|Type|Purpose|
-|---|---|---|
-|type|`Constructor`|The Constructor to compare this against.|
-
-Returns `true` if the provided type is Script.
+No description.
 ***
 
 ## Variables
 |Jump To|[`top`](#)|
 |---|---|
-* clearSuper - none provided
-* name - none provided
-* source - none provided
-* final - none provided
-* args - none provided
-* errors - none provided
-* lines - none provided
-* isFunction - none provided
+
+|Name|Type|Initial|Purpose|
+|---|---|---|---|
+|__pool__|`undef`| new ObjectPool()|No description.|
+|__Source|`undef`| "unknown"|No description.|
+|__Timer|`undef`| new Timer()|No description.|
+|__Timeout|`undef`| 250000|No description.|
+|__Header|`undef`| []|No description.|
+|__Base|`undef`| []|No description.|
+|__Size|`undef`| 0|No description.|
+|__Content|`undef`| undefined|No description.|

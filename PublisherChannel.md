@@ -1,53 +1,56 @@
-|Jump To|[`Go Back`](Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
-|---|---|---|---|---|
->## PublisherChannel()
-*Implements:* [DsLinkedList](https://github.com/Hyomoto/FAST/wiki/DsLinkedList)
-
+|Jump To|[`Go Back`](Core-Index)|[Methods](#methods)|[Variables](#Variables)|
+|---|---|-|-|
+>## PublisherChannel(  )
 A simple publisher-subscriber framework. Methods are bound to the PublisherChannel, and called with the supplied parameters when a channel is notified they belong to.  These methods are called at the scope they are bound, which means they are run as if they were a part of the subscribing instance.  Thus any number of instances can subscribe to a single PublisherChannel, or even the same one multiple times if desired.
 ```GML
-
 var _channel	= new PublisherChannel()
 
 _channel.add( function( _message ) {
   show_debug_message( _message );
 }
 _channel.notify( "Hello World!" );
+
 ```
-## Arguments
-|Name|Type|Purpose|
-|---|---|---|
-|None|||
 
 ## Methods
-|Jump To|[`top`](#)|[**add**](#add-method-)|[**notify**](#notify-message-)|[**is**](#is-type-)|
-|---|---|---|---|---|
+|Jump To|[`top`](#)|[**add**](#add-method-)|[**remove**](#remove-method-)|[**notify**](#notify-message-)|[**size**](#size-)|
+|---|---|-|-|-|-|
 > ### add( method )
-*Returns:* ChainLink
+*Returns:* [method](method)
+
+*Throws:* [InvalidArgumentType](InvalidArgumentType)
 |Name|Type|Purpose|
 |---|---|---|
-|method|`func`|The method to add to the list.|
+|method|[func](func)|The method to add to the list.|
 
-Adds the given method to the list, and returns the link that contains it. If the provided argument is not a method, an error will be logged and the method will not be added.
+Adds the specified method to the list of listeners.  If the provided argument was not a method, InvalidArgumentType will be thrown.
+***
+> ### remove( method )
+|Name|Type|Purpose|
+|---|---|---|
+|method|`method`|The method to remove fromt he list.|
+
+Removes the specified listener from the channel.
 ***
 > ### notify( message )
-*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |message|`mixed`|The message to pass to the subscribers.|
 
 Calls each of the subscriber methods with `message` as an argument.
 ***
-> ### is( type )
-*Returns:* boolean (`true` or `false`)
+> ### size(  )
 |Name|Type|Purpose|
 |---|---|---|
-|type|`Constructor`|The Constructor to compare this against.|
+|None|||
 
-Returns `true` if the provided type is PublisherChannel.
+Returns the number of subscribers in the channel
 ***
 
 ## Variables
 |Jump To|[`top`](#)|
 |---|---|
 
-No variables defined.
+|Name|Type|Initial|Purpose|
+|---|---|---|---|
+|__Subscribers|`undef`| []|No description.|

@@ -1,31 +1,25 @@
-|Jump To|[`Go Back`](Input-Handling-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
-|---|---|---|---|---|
->## MouseWheelDown()
-*Implements:* [InputGeneric](https://github.com/Hyomoto/FAST/wiki/InputGeneric)
+|Jump To|[`Go Back`](Input-Handling-Index)|[Methods](#methods)|[Variables](#Variables)|
+|---|---|-|-|
+>## MouseWheelDown(  )
+*Implements:* [__InputSource__](__InputSource__)
 
-Converts scrolling the mouse wheel down into a format used by [InputDevice](https://github.com/Hyomoto/FAST/wiki/InputDevice).
-```GML
-// no example
-```
-## Arguments
-|Name|Type|Purpose|
-|---|---|---|
-|None|||
+Converts scrolling the mouse wheel down into a format used by (#InputDevice).
 
 ## Methods
-|Jump To|[`top`](#)|[**down**](#down)|
-|---|---|---|
-> ### down()
-*Returns:* N/A `undefined`
+|Jump To|[`top`](#)|[**down**](#down-)|
+|---|---|-|
+> ### down(  )
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
-
+No description.
 ***
 
 ## Variables
 |Jump To|[`top`](#)|
 |---|---|
 
-No variables defined.
+|Name|Type|Initial|Purpose|
+|---|---|---|---|
+|None|||

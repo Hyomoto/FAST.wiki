@@ -126,7 +126,7 @@ Returns a new __IterableList__ containing all the elements of this list reversed
 *Returns:* [__IterableList__](__IterableList__)
 |Name|Type|Purpose|
 |---|---|---|
-|random|[Randomizer](randomizer)|optional: A randomizer to use for shuffling|
+|random|[__Randomizer__](__randomizer__)|optional: A randomizer to use for shuffling|
 
 Returns a new __IterableList__ with the elements of the list randomized using a Fischer-Yates shuffle. If a randomizer is provided, that will be used instead of the GMS random functions.
 ***
@@ -188,7 +188,7 @@ If sort_or_func is true, or no argument is provided, the list will be ordered in
 |input|[__InputStream__](__inputstream__)|An InputStream to read from.|
 |close|`bool`|If false, the stream will not be closed after reading|
 
-Populates this structure with values from the provided input stream.  By default, the stream will be closed afterwards.  If close is false, however, this behavior will be overridden.  If input is not an (#__InputStream__), InvalidArgumentType will be thrown.
+Populates this structure with values from the provided input stream.  By default, the stream will be closed afterwards.  If close is false, however, this behavior will be overridden.  If input is not an [__InputStream__](__InputStream__), InvalidArgumentType will be thrown.
 ***
 > ### to_output( output, close, *func )
 *Returns:* [output](output)
@@ -196,11 +196,11 @@ Populates this structure with values from the provided input stream.  By default
 *Throws:* [InvalidArgumentType](InvalidArgumentType)
 |Name|Type|Purpose|
 |---|---|---|
-|output|[__OutputStream__](__outputstream__)|An OutputStream to write to|
+|output|[__Stream__](__stream__)|An stream to write to|
 |close|`bool`|If false, the stream will not be closed after writing|
-|*func|`method`|If provided, is used to determine what is sent to the stream.|
+|*func|`method`|If provided, is used to determine what is sent to the stream|
 
-Writes this data structure to the provided output stream. By default, the stream will be closed after writing.  If close is false, however, this behavior will be overridden. If output is not an (#__OutputStream__) or func is not a method, InvalidArgumentType will be thrown.
+Writes this data structure to the provided output stream. By default, the stream will be closed after writing.  If close is false, however, this behavior will be overridden. If output is not a [__Stream__](__Stream__) or func is not a method, InvalidArgumentType will be thrown.
 ***
 > ### from_array( array )
 |Name|Type|Purpose|

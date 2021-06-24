@@ -1,11 +1,8 @@
-|Jump To|[`Go Back`](Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#variables)|
-|---|---|---|---|---|
+|Jump To|[`Go Back`](Core-Index)|[Arguments](#arguments)|[Methods](#methods)|[Variables](#Variables)|
+|---|---|-|-|-|
 >## Publisher( channels... )
-*Implements:* None
-
-Publishers are message processing backends.  Methods are bound to the channels, and called with the supplied parameters when a channel is notified they belong to.  These methods are called at the scope they are bound, which means they are run as if they were a part of the subscribing instance.  Thus a single instance can subscribe to multiple channels, or even the same channel multiple times if desired. >*NOTE: Publisher makes use of dynamic resources, and so should always be destroyed when no longer needed to prevent memory leaks which will slow down and eventually crash your game.*
+Publishers are message processing backends.  Methods are bound to the channels, and called with the supplied parameters when a channel is notified they belong to.  These methods are called at the scope they are bound, which means they are run as if they were a part of the subscribing instance.  Thus a single instance can subscribe to multiple channels, or even the same channel multiple times if desired. *NOTE: Publisher makes use of dynamic resources, and so should always be destroyed when no longer needed to prevent memory leaks which will slow down and eventually crash your game.*
 ```GML
-
 var _achievement	= new Publisher()
 
 _publisher.subscriber_add( "kills", function( _number ) {
@@ -16,17 +13,17 @@ _publisher.subscriber_add( "kills", function( _number ) {
   }
 });
 _achivement.channel_notify( "kills", 1 );
+
 ```
 ## Arguments
 |Name|Type|Purpose|
 |---|---|---|
-|channels...|`string`|optional: If provided, will create channels with the given names.|
+|channels...|``string``|optional: If provided, will create channels with the given names.|
 
 ## Methods
-|Jump To|[`top`](#)|[**channel_notify**](#channel_notify-channel-message-)|[**channel_add**](#channel_add-channel-)|[**channel_remove**](#channel_remove-channel-)|[**subscriber_add**](#subscriber_add-channel-method-)|[**subscriber_remove**](#subscriber_remove-channel-subscriber-)|[**destroy**](#destroy)|[**toString**](#toString)|
-|---|---|---|---|---|---|---|---|---|
+|Jump To|[`top`](#)|[**channel_notify**](#channel_notify-channel-message-)|[**channel_add**](#channel_add-channel-)|[**channel_remove**](#channel_remove-channel-)|[**subscriber_add**](#subscriber_add-channel-method-)|[**subscriber_remove**](#subscriber_remove-channel-subscriber-)|[**destroy**](#destroy-)|[**toString**](#tostring-)|
+|---|---|-|-|-|-|-|-|-|
 > ### channel_notify( channel, message )
-*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |channel|`string`|The name of the channel to notify.|
@@ -35,7 +32,6 @@ _achivement.channel_notify( "kills", 1 );
 The channel, if it exists, will call all of its subscriber functions with message as an argument.
 ***
 > ### channel_add( channel )
-*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |channel|`string`|The name of the channel to create.|
@@ -43,7 +39,6 @@ The channel, if it exists, will call all of its subscriber functions with messag
 Creates a new channel if it doesn't exist, and ignores this if it does.
 ***
 > ### channel_remove( channel )
-*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |channel|`string`|The name of the channel to remove.|
@@ -51,33 +46,30 @@ Creates a new channel if it doesn't exist, and ignores this if it does.
 Destroys a channel if it exists, and ignores this if it does not.
 ***
 > ### subscriber_add( channel, method )
-*Returns:* Subscriber
+*Returns:* [Subscriber](Subscriber)
 |Name|Type|Purpose|
 |---|---|---|
 |channel|`string`|The channel to subscribe to.|
-|method|`func`|The method that will be called when this channel is alerted.|
+|method|[func](func)|The method that will be called when this channel is alerted.|
 
 Adds the given method to the specified channel.  If the channel doesn't exist, it will be created.
 ***
 > ### subscriber_remove( channel, subscriber )
-*Returns:* N/A `undefined`
 |Name|Type|Purpose|
 |---|---|---|
 |channel|`string`|The channel to remove the subscriber from.|
-|subscriber|`Subscriber`|The subscriber to remove from the channel.|
+|subscriber|[Subscriber](subscriber)|The subscriber to remove from the channel.|
 
-Removes the given subscriber from the specified channel. The Subscriber is what is returned when the channel is subscribed to. > Note: It is good practice to remove a subscriber when they are destroyed. Failure to do so could cause the program to crash unexpectedly.
+Removes the given subscriber from the specified channel. The Subscriber is what is returned when the channel is subscribed to. ote: It is good practice to remove a subscriber when they are destroyed. Failure to do so could cause the program to crash unexpectedly.
 ***
-> ### destroy()
-*Returns:* N/A `undefined`
+> ### destroy(  )
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
 
 Cleans up the internal structures this Publisher can be safely garbage-collected.
 ***
-> ### toString()
-*Returns:* string (`"string"`)
+> ### toString(  )
 |Name|Type|Purpose|
 |---|---|---|
 |None|||
@@ -88,4 +80,7 @@ Returns a string showing all the channels and their number of subscribers.  Used
 ## Variables
 |Jump To|[`top`](#)|
 |---|---|
-* channels - The internal map of channels.
+
+|Name|Type|Initial|Purpose|
+|---|---|---|---|
+|channels|`undef`| ds_map_create()|No description.|
