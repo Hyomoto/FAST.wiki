@@ -8,7 +8,7 @@ The FAST scripting system can read in strings and external files to compile code
 Dependencies: [Core](https://github.com/Hyomoto/FASTv33/wiki/Core)
 
 ## Contents
-### ScriptEngine( name, \*filepath, \*debug )
+### ScriptEngine
 ```GML
 var _engine = new ScriptEngine();
 ```
@@ -27,7 +27,7 @@ While GML does not support true parallel execution, you can make multiple engine
 |`load_async(stream,[function])`|none|An input stream of files to be loaded.  The engine will then load them over time as to not hold up processing of the game and call, if provided, the function upon completion.|
 |`load(filename,[name])`|none|Loads the given filename as a script.  If name is provided, that will be used, otherwise the filename sans extension will be used.|
 
-#### Writing Scripts
+### Scripts
 Scripts use a human-readable syntax.  They are written with an emphasis on simplicity, and thus do not use brackets.  Instead, indentation is used to determine code blocks much like Python.  There are nine commands, and only one command can be on each line, and comments and block comments are supported using the familiar `//` and `/**/` syntax.  This is an example of a script that takes a single argument and will reduce the amount by 1 each frame until it reaches 0.  After which, "Done!" will be written to the output stream.
 ```
 func a
@@ -44,7 +44,7 @@ if 10 > 0
   trace "Possible!"
 trace "Done!"
 ```
-##### Keywords
+#### Keywords
 * `if expression`, `else expression` - Used to create conditional branches.  Else must follow on from an if block, but can be otherwise chained as much as required.
 ```
 temp x
